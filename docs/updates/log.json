@@ -1,8 +1,26 @@
 {
  "since": "2026-10-13",
- "builtAt": "2026-12-01T17:59:14+00:00",
- "added": 74,
+ "builtAt": "2026-12-01T19:20:27+00:00",
+ "added": 233,
  "entries": [
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-79-d-246-2021",
+   "symbol": "E/C.12/79/D/246/2021",
+   "title": "J.J.T.V. et al. v. Italy",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-79-d-209-2021",
+   "symbol": "E/C.12/79/D/209/2021",
+   "title": "A.R. et al. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
   {
    "date": "2026-12-01",
    "status": "added",
@@ -61,6 +79,60 @@
    "date": "2026-12-01",
    "status": "added",
    "type": "jur",
+   "docId": "crc-c-99-d-150-2021",
+   "symbol": "CRC/C/99/D/150/2021",
+   "title": "D.P. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-98-d-231-2023",
+   "symbol": "CRC/C/98/D/231/2023",
+   "title": "V.Q. and E.Q. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-98-d-214-2023",
+   "symbol": "CRC/C/98/D/214/2023",
+   "title": "M.R.K., Z.A., M.A., T.A. and O.A. v. Finland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-98-d-209-2023",
+   "symbol": "CRC/C/98/D/209/2023",
+   "title": "A.D.H.L. v. Ecuador",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-98-d-203-2022",
+   "symbol": "CRC/C/98/D/203/2022",
+   "title": "M.S. and Z.A.S. v. Finland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-98-d-187-2022",
+   "symbol": "CRC/C/98/D/187/2022",
+   "title": "S.H., R.Y., Z.H., S.H. and A.M.H. v. Finland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
    "docId": "crc-c-98-d-153-2021",
    "symbol": "CRC/C/98/D/153/2021",
    "title": "A.M. and E.P. v. Switzerland",
@@ -79,9 +151,81 @@
    "date": "2026-12-01",
    "status": "added",
    "type": "jur",
+   "docId": "crc-c-98-d-143-2021",
+   "symbol": "CRC/C/98/D/143/2021",
+   "title": "S.M. and A.T.M. v. Belgium",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-97-d-208-2022",
+   "symbol": "CRC/C/97/D/208/2022",
+   "title": "C.E.B.F. v. Argentina",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-97-d-179-2022",
+   "symbol": "CRC/C/97/D/179/2022",
+   "title": "G.M.O. and J.U.M.P. v. Spain",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-97-d-175-2022",
+   "symbol": "CRC/C/97/D/175/2022",
+   "title": "M.E.A.K. v. Spain",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
    "docId": "crc-c-97-d-172-2022",
    "symbol": "CRC/C/97/D/172/2022",
    "title": "M.E.V., S.E.V. and B.I.V. v. Finland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-97-d-168-2021",
+   "symbol": "CRC/C/97/D/168/2021",
+   "title": "A.F. v. Finland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-97-d-137-2021",
+   "symbol": "CRC/C/97/D/137/2021",
+   "title": "T.X. v. France",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-97-d-135-2021",
+   "symbol": "CRC/C/97/D/135/2021",
+   "title": "N.P. v. France",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-97-d-103-2019",
+   "symbol": "CRC/C/97/D/103/2019",
+   "title": "S.K.M. v. Denmark",
    "body": "Committee on the Rights of the Child"
   },
   {
@@ -109,6 +253,33 @@
    "docId": "crc-c-96-d-132-2020",
    "symbol": "CRC/C/96/D/132/2020",
    "title": "U.A. v. France",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-247-2024",
+   "symbol": "CRC/C/101/D/247/2024",
+   "title": "R.K. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-241-2024",
+   "symbol": "CRC/C/101/D/241/2024",
+   "title": "A.J. v. Spain",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-224-2023",
+   "symbol": "CRC/C/101/D/224/2023",
+   "title": "O.S.L. and O.L. v. Switzerland",
    "body": "Committee on the Rights of the Child"
   },
   {
@@ -160,6 +331,15 @@
    "date": "2026-12-01",
    "status": "added",
    "type": "jur",
+   "docId": "crc-c-101-d-186-2022",
+   "symbol": "CRC/C/101/D/186/2022",
+   "title": "Parents A et al. v. Türkiye",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
    "docId": "crc-c-101-d-146-2021",
    "symbol": "CRC/C/101/D/146/2021",
    "title": "A.B. v. Italy",
@@ -178,9 +358,72 @@
    "date": "2026-12-01",
    "status": "added",
    "type": "jur",
+   "docId": "crc-c-100-d-253-2024",
+   "symbol": "CRC/C/100/D/253/2024",
+   "title": "Ma.B., A.B. and Mo.B. v. Luxembourg",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-239-2024",
+   "symbol": "CRC/C/100/D/239/2024",
+   "title": "J.I.P.G. v. France",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-235-2023",
+   "symbol": "CRC/C/100/D/235/2023",
+   "title": "S.R.H.P., C.O.C.G., A.R.C.H. and A.O.C.H. v. Lithuania",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-225-2023",
+   "symbol": "CRC/C/100/D/225/2023",
+   "title": "Z.B. and H.B. v. Finland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-218-2023",
+   "symbol": "CRC/C/100/D/218/2023",
+   "title": "P.A.B.M. v. Chile",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
    "docId": "crc-c-100-d-205-2022",
    "symbol": "CRC/C/100/D/205/2022",
    "title": "C.M.V.G. v. Chile",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-202-2022",
+   "symbol": "CRC/C/100/D/202/2022",
+   "title": "A.H.A. and M.A.A. v. Finland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-198-2022",
+   "symbol": "CRC/C/100/D/198/2022",
+   "title": "S.M. and A.M. v. Finland",
    "body": "Committee on the Rights of the Child"
   },
   {
@@ -205,6 +448,15 @@
    "date": "2026-12-01",
    "status": "added",
    "type": "jur",
+   "docId": "crc-c-100-d-159-2021",
+   "symbol": "CRC/C/100/D/159/2021",
+   "title": "N.A.H and A.A.H. v. Finland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
    "docId": "crc-c-100-d-155-2021",
    "symbol": "CRC/C/100/D/155/2021",
    "title": "M.K. and F.H. v. Switzerland",
@@ -217,6 +469,15 @@
    "docId": "crc-c-100-d-149-2021",
    "symbol": "CRC/C/100/D/149/2021",
    "title": "C.B. et al. v. France",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-131-2020",
+   "symbol": "CRC/C/100/D/131/2020",
+   "title": "S.H.S.M. and J.H.S.M. v. Finland",
    "body": "Committee on the Rights of the Child"
   },
   {
@@ -241,6 +502,15 @@
    "date": "2026-12-01",
    "status": "added",
    "type": "jur",
+   "docId": "cerd-c-117-d-72-2020",
+   "symbol": "CERD/C/117/D/72/2020",
+   "title": "X and Y v. Switzerland",
+   "body": "Committee on the Elimination of Racial Discrimination"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
    "docId": "cerd-c-116-d-71-2020",
    "symbol": "CERD/C/116/D/71/2020",
    "title": "Senad Salim et al. v. North Macedonia",
@@ -250,10 +520,172 @@
    "date": "2026-12-01",
    "status": "added",
    "type": "jur",
+   "docId": "cedaw-c-89-d-224-2024",
+   "symbol": "CEDAW/C/89/D/224/2024",
+   "title": "Z.G. and M.M. v. Sweden",
+   "body": "Committee on the Elimination of Discrimination against Women"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cedaw-c-89-d-147-2019",
+   "symbol": "CEDAW/C/89/D/147/2019",
+   "title": "F.M.A. v. Denmark",
+   "body": "Committee on the Elimination of Discrimination against Women"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
    "docId": "ced-c-28-d-5-2021",
    "symbol": "CED/C/28/D/5/2021",
    "title": "Rosa Ramírez Barrios and Pedro Ramírez Barrios v. Mexico",
    "body": "Committee on Enforced Disappearances"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4862-2025",
+   "symbol": "CCPR/C/146/D/4862/2025",
+   "title": "S.S.C. v. Finland",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4761-2025",
+   "symbol": "CCPR/C/146/D/4761/2025",
+   "title": "Ö.T. v. Türkiye",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4735-2025",
+   "symbol": "CCPR/C/146/D/4735/2025",
+   "title": "Y.J.Q. et al. v. Malta",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4419-2023",
+   "symbol": "CCPR/C/146/D/4419/2023",
+   "title": "O.D.A. and A.H. v. Canada",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4230-2022",
+   "symbol": "CCPR/C/146/D/4230/2022",
+   "title": "M.A.B. v. Finland",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4202-2022",
+   "symbol": "CCPR/C/146/D/4202/2022",
+   "title": "R.M.G. v. Canada",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4195-2022",
+   "symbol": "CCPR/C/146/D/4195/2022",
+   "title": "A.Sh.S. v. Denmark",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4148-2022",
+   "symbol": "CCPR/C/146/D/4148/2022",
+   "title": "F.B.K. v. Democratic Republic of the Congo",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4126-2022",
+   "symbol": "CCPR/C/146/D/4126/2022",
+   "title": "T.Z. v. Poland",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4095-2022",
+   "symbol": "CCPR/C/146/D/4095/2022",
+   "title": "D.T. and M.T. v. Finland",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4012-2021",
+   "symbol": "CCPR/C/146/D/4012/2021",
+   "title": "P.T. v. Bulgaria",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-3698-2020",
+   "symbol": "CCPR/C/146/D/3698/2020",
+   "title": "S.S. v. Albania",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-3281-2018",
+   "symbol": "CCPR/C/146/D/3281/2018",
+   "title": "S.H. et al. v. Netherlands",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-145-d-4294-2023",
+   "symbol": "CCPR/C/145/D/4294/2023",
+   "title": "S.R. v. Morocco",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-145-d-3846-2020",
+   "symbol": "CCPR/C/145/D/3846/2020",
+   "title": "A.A. v. Belarus",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-145-d-3727-2020",
+   "symbol": "CCPR/C/145/D/3727/2020",
+   "title": "R v. Sweden",
+   "body": "Human Rights Committee"
   },
   {
    "date": "2026-12-01",
@@ -277,6 +709,15 @@
    "date": "2026-12-01",
    "status": "added",
    "type": "jur",
+   "docId": "ccpr-c-145-d-3080-2017",
+   "symbol": "CCPR/C/145/D/3080/2017",
+   "title": "J.F.A.G. v. Spain",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
    "docId": "ccpr-c-142-d-3157-2018",
    "symbol": "CCPR/C/142/D/3157/2018",
    "title": "Elnora Maksutova et al. v. Uzbekistan",
@@ -290,6 +731,996 @@
    "symbol": "CCPR/C/142/D/3155/2018",
    "title": "Ulyana Tsoy et al. v. Uzbekistan",
    "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1282-2025",
+   "symbol": "CAT/C/84/D/1282/2025",
+   "title": "Y.Z. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1225-2024",
+   "symbol": "CAT/C/84/D/1225/2024",
+   "title": "M.M. v. Australia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1202-2023",
+   "symbol": "CAT/C/84/D/1202/2023",
+   "title": "D.G. v. Kazakhstan",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1189-2023",
+   "symbol": "CAT/C/84/D/1189/2023",
+   "title": "T.S. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1176-2023",
+   "symbol": "CAT/C/84/D/1176/2023",
+   "title": "V.R. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1174-2023",
+   "symbol": "CAT/C/84/D/1174/2023",
+   "title": "B.J. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1166-2023",
+   "symbol": "CAT/C/84/D/1166/2023",
+   "title": "Sidi Ahmed Lemjiyed v. Morocco",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1162-2022",
+   "symbol": "CAT/C/84/D/1162/2022",
+   "title": "S.U. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1156-2022",
+   "symbol": "CAT/C/84/D/1156/2022",
+   "title": "Ahmed Sbaï v. Morocco",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1152-2022",
+   "symbol": "CAT/C/84/D/1152/2022",
+   "title": "L v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1150-2022",
+   "symbol": "CAT/C/84/D/1150/2022",
+   "title": "H.H. v. Denmark",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1149-2022",
+   "symbol": "CAT/C/84/D/1149/2022",
+   "title": "A v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1145-2022",
+   "symbol": "CAT/C/84/D/1145/2022",
+   "title": "A.S. v. Serbia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1135-2022",
+   "symbol": "CAT/C/84/D/1135/2022",
+   "title": "Hassan Dah v. Morocco",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1133-2022",
+   "symbol": "CAT/C/84/D/1133/2022",
+   "title": "A. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1127-2022",
+   "symbol": "CAT/C/84/D/1127/2022",
+   "title": "R and B v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1112-2021",
+   "symbol": "CAT/C/84/D/1112/2021",
+   "title": "A.B. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-84-d-1103-2021",
+   "symbol": "CAT/C/84/D/1103/2021",
+   "title": "X v. Netherlands",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1155-2022",
+   "symbol": "CAT/C/83/D/1155/2022",
+   "title": "K.K. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1153-2022",
+   "symbol": "CAT/C/83/D/1153/2022",
+   "title": "V.K. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1147-2022",
+   "symbol": "CAT/C/83/D/1147/2022",
+   "title": "M.N. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1146-2022",
+   "symbol": "CAT/C/83/D/1146/2022",
+   "title": "Amédée Niyonkuru v. Burundi",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1141-2022",
+   "symbol": "CAT/C/83/D/1141/2022",
+   "title": "Dieudonné Bashirahishize et al. v. Burundi",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1140-2022",
+   "symbol": "CAT/C/83/D/1140/2022",
+   "title": "Donatien Ndabigeze v. Burundi",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1131-2022",
+   "symbol": "CAT/C/83/D/1131/2022",
+   "title": "K.S. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1130-2022",
+   "symbol": "CAT/C/83/D/1130/2022",
+   "title": "E.P. v. Serbia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1128-2022",
+   "symbol": "CAT/C/83/D/1128/2022",
+   "title": "O.C. v. Serbia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1121-2022",
+   "symbol": "CAT/C/83/D/1121/2022",
+   "title": "H.D. v. Germany",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1091-2021",
+   "symbol": "CAT/C/83/D/1091/2021",
+   "title": "T.J. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1087-2021",
+   "symbol": "CAT/C/83/D/1087/2021",
+   "title": "F.N. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1082-2021",
+   "symbol": "CAT/C/83/D/1082/2021",
+   "title": "I.K. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1079-2021",
+   "symbol": "CAT/C/83/D/1079/2021",
+   "title": "A.A. v. Australia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1078-2021",
+   "symbol": "CAT/C/83/D/1078/2021",
+   "title": "Z v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1069-2021",
+   "symbol": "CAT/C/83/D/1069/2021",
+   "title": "Z v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1050-2021",
+   "symbol": "CAT/C/83/D/1050/2021",
+   "title": "A.R. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1030-2020",
+   "symbol": "CAT/C/83/D/1030/2020",
+   "title": "L.J., A.J., B.J., C.J. and D.J. v. Australia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1029-2020",
+   "symbol": "CAT/C/83/D/1029/2020",
+   "title": "M.O. v. Russian Federation",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-83-d-1026-2020",
+   "symbol": "CAT/C/83/D/1026/2020",
+   "title": "Tharcisse Nikobambereye v. Burundi",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-967-2019",
+   "symbol": "CAT/C/82/D/967/2019",
+   "title": "Jean-Berchimas Nkurunziza v. Burundi",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-957-2019",
+   "symbol": "CAT/C/82/D/957/2019",
+   "title": "Egide Nkunzimana v. Burundi",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-937-2019",
+   "symbol": "CAT/C/82/D/937/2019",
+   "title": "A.A.S., N.S., S.S., S.S., S.H. and H.S. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-911-2019",
+   "symbol": "CAT/C/82/D/911/2019",
+   "title": "Alexis Turikukiye v. Burundi",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1230-2024",
+   "symbol": "CAT/C/82/D/1230/2024",
+   "title": "M.H. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1223-2024",
+   "symbol": "CAT/C/82/D/1223/2024",
+   "title": "T.H. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1181-2023",
+   "symbol": "CAT/C/82/D/1181/2023",
+   "title": "H.M.A. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1165-2022",
+   "symbol": "CAT/C/82/D/1165/2022",
+   "title": "A.A. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1157-2022",
+   "symbol": "CAT/C/82/D/1157/2022",
+   "title": "Y.N. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1114-2021",
+   "symbol": "CAT/C/82/D/1114/2021",
+   "title": "Jacqueline Castillo Ortiz v. Mexico",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1107-2021",
+   "symbol": "CAT/C/82/D/1107/2021",
+   "title": "M.H. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1105-2021",
+   "symbol": "CAT/C/82/D/1105/2021",
+   "title": "E.N. v. Burundi",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1102-2021",
+   "symbol": "CAT/C/82/D/1102/2021",
+   "title": "Ángel Daniel Bautista Vásquez v. Mexico",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1100-2021",
+   "symbol": "CAT/C/82/D/1100/2021",
+   "title": "Déogratias Hatungimana v. Burundi",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1093-2021",
+   "symbol": "CAT/C/82/D/1093/2021",
+   "title": "M.M. and A.M. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1060-2021",
+   "symbol": "CAT/C/82/D/1060/2021",
+   "title": "S.M., E.D., S.M., M.M., A.M., M.M. and A.M. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1056-2021",
+   "symbol": "CAT/C/82/D/1056/2021",
+   "title": "A.M.H. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1024-2020",
+   "symbol": "CAT/C/82/D/1024/2020",
+   "title": "N.H. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-82-d-1007-2020",
+   "symbol": "CAT/C/82/D/1007/2020",
+   "title": "Adolphe Niyongabo v. Burundi",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-997-2020",
+   "symbol": "CAT/C/81/D/997/2020",
+   "title": "M.T. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1144-2022",
+   "symbol": "CAT/C/81/D/1144/2022",
+   "title": "A.A. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1138-2022",
+   "symbol": "CAT/C/81/D/1138/2022",
+   "title": "Z.A., S.A., M.A., S.A. and A.A. v. Germany",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1129-2022",
+   "symbol": "CAT/C/81/D/1129/2022",
+   "title": "S.T. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1122-2022",
+   "symbol": "CAT/C/81/D/1122/2022",
+   "title": "R.R.M. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1113-2021",
+   "symbol": "CAT/C/81/D/1113/2021",
+   "title": "A.M.A.F. v. Denmark",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1110-2021",
+   "symbol": "CAT/C/81/D/1110/2021",
+   "title": "J.T. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1099-2021",
+   "symbol": "CAT/C/81/D/1099/2021",
+   "title": "X v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1097-2021",
+   "symbol": "CAT/C/81/D/1097/2021",
+   "title": "O.S. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1089-2021",
+   "symbol": "CAT/C/81/D/1089/2021",
+   "title": "A.K. and A.K. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1084-2021",
+   "symbol": "CAT/C/81/D/1084/2021",
+   "title": "P.M. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1075-2021",
+   "symbol": "CAT/C/81/D/1075/2021",
+   "title": "D.B. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1058-2021",
+   "symbol": "CAT/C/81/D/1058/2021",
+   "title": "B.S. v. Canada",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1051-2021",
+   "symbol": "CAT/C/81/D/1051/2021",
+   "title": "J.V. v. Australia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1046-2020",
+   "symbol": "CAT/C/81/D/1046/2020",
+   "title": "J.S. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1036-2020",
+   "symbol": "CAT/C/81/D/1036/2020",
+   "title": "L.S. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1033-2020",
+   "symbol": "CAT/C/81/D/1033/2020",
+   "title": "Iratxe Sorzabal Diaz v. France",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1022-2020",
+   "symbol": "CAT/C/81/D/1022/2020",
+   "title": "H.K. v. Australia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1010-2020",
+   "symbol": "CAT/C/81/D/1010/2020",
+   "title": "L.S. v. Australia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-81-d-1009-2020",
+   "symbol": "CAT/C/81/D/1009/2020",
+   "title": "T.V. v. Australia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-985-2020",
+   "symbol": "CAT/C/80/D/985/2020",
+   "title": "A.H.M. v. Denmark",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-620-2014",
+   "symbol": "CAT/C/80/D/620/2014",
+   "title": "T.T. v. Australia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1193-2023",
+   "symbol": "CAT/C/80/D/1193/2023",
+   "title": "B.N. et al. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1182-2023",
+   "symbol": "CAT/C/80/D/1182/2023",
+   "title": "S.K. v. Bulgaria",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1171-2023",
+   "symbol": "CAT/C/80/D/1171/2023",
+   "title": "M.L.M.W. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1154-2022",
+   "symbol": "CAT/C/80/D/1154/2022",
+   "title": "B.I. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1139-2022",
+   "symbol": "CAT/C/80/D/1139/2022",
+   "title": "A.B. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1125-2022",
+   "symbol": "CAT/C/80/D/1125/2022",
+   "title": "A.T.T. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1124-2022",
+   "symbol": "CAT/C/80/D/1124/2022",
+   "title": "P.K. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1119-2022",
+   "symbol": "CAT/C/80/D/1119/2022",
+   "title": "R.G. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1115-2021",
+   "symbol": "CAT/C/80/D/1115/2021",
+   "title": "A.S.H. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1111-2021",
+   "symbol": "CAT/C/80/D/1111/2021",
+   "title": "Zikrullah Hasan and Buzainer Wubuli v. Morocco",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1106-2021",
+   "symbol": "CAT/C/80/D/1106/2021",
+   "title": "I.A. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1104-2021",
+   "symbol": "CAT/C/80/D/1104/2021",
+   "title": "S.S. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1095-2021",
+   "symbol": "CAT/C/80/D/1095/2021",
+   "title": "M.N. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1094-2021",
+   "symbol": "CAT/C/80/D/1094/2021",
+   "title": "F.A.M., I.A.M., E.A.M. and M.A.M. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1090-2021",
+   "symbol": "CAT/C/80/D/1090/2021",
+   "title": "T.B. v. Australia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1088-2021",
+   "symbol": "CAT/C/80/D/1088/2021",
+   "title": "P.S. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1086-2021",
+   "symbol": "CAT/C/80/D/1086/2021",
+   "title": "S.P. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1083-2021",
+   "symbol": "CAT/C/80/D/1083/2021",
+   "title": "R.H. v. Australia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1080-2021",
+   "symbol": "CAT/C/80/D/1080/2021",
+   "title": "T.M. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1074-2021",
+   "symbol": "CAT/C/80/D/1074/2021",
+   "title": "H.R. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1073-2021",
+   "symbol": "CAT/C/80/D/1073/2021",
+   "title": "R and K v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1068-2021",
+   "symbol": "CAT/C/80/D/1068/2021",
+   "title": "A.A. v. Denmark",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1067-2021",
+   "symbol": "CAT/C/80/D/1067/2021",
+   "title": "N.A. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1064-2021",
+   "symbol": "CAT/C/80/D/1064/2021",
+   "title": "K.A. v. Switzerland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1062-2021",
+   "symbol": "CAT/C/80/D/1062/2021",
+   "title": "Hana Al Hasani v. Morocco",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1057-2021",
+   "symbol": "CAT/C/80/D/1057/2021",
+   "title": "M.K. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1042-2020",
+   "symbol": "CAT/C/80/D/1042/2020",
+   "title": "S.A. et al. v. Sweden",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1020-2020",
+   "symbol": "CAT/C/80/D/1020/2020",
+   "title": "A.M. v. Finland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-80-d-1019-2020",
+   "symbol": "CAT/C/80/D/1019/2020",
+   "title": "K.A. v. Finland",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-79-d-958-2019",
+   "symbol": "CAT/C/79/D/958/2019",
+   "title": "R.T. v. Australia",
+   "body": "Committee against Torture"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cat-c-79-d-1054-2021",
+   "symbol": "CAT/C/79/D/1054/2021",
+   "title": "M.S. v. Switzerland",
+   "body": "Committee against Torture"
   },
   {
    "date": "2026-11-05",

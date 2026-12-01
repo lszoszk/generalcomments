@@ -8,6 +8,24 @@
   <author><name>UN Human Rights Database</name></author>
   <subtitle>Documents newly added to the paragraph-level corpus of UN treaty-body general comments, individual-communication decisions and Special Procedures thematic reports.</subtitle>
   <entry>
+    <title>J.J.T.V. et al. v. Italy</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-79-d-246-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-79-d-246-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · E/C.12/79/D/246/2021 · Committee on Economic, Social and Cultural Rights · Italy · 2026</summary>
+  </entry>
+  <entry>
+    <title>A.R. et al. et al. v. Spain</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-79-d-209-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-79-d-209-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · E/C.12/79/D/209/2021 · Committee on Economic, Social and Cultural Rights · Spain · 2026</summary>
+  </entry>
+  <entry>
     <title>Esteban Ruiz Suárez v. Spain</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/crpd-c-31-d-69-2019" />
     <id>https://lszoszk.github.io/generalcomments/#documents/crpd-c-31-d-69-2019</id>
@@ -24,6 +42,60 @@
     <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
     <summary>Treaty-body decision · CRC/C/99/D/161/2021 · Committee on the Rights of the Child · Switzerland · 2025</summary>
+  </entry>
+  <entry>
+    <title>D.P. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-99-d-150-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-99-d-150-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/99/D/150/2021 · Committee on the Rights of the Child · Switzerland · 2025</summary>
+  </entry>
+  <entry>
+    <title>V.Q. and E.Q. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-231-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-231-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/98/D/231/2023 · Committee on the Rights of the Child · Switzerland · 2025</summary>
+  </entry>
+  <entry>
+    <title>M.R.K., Z.A., M.A., T.A. and O.A. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-214-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-214-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/98/D/214/2023 · Committee on the Rights of the Child · Finland · 2025</summary>
+  </entry>
+  <entry>
+    <title>A.D.H.L. v. Ecuador</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-209-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-209-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/98/D/209/2023 · Committee on the Rights of the Child · Ecuador · 2025</summary>
+  </entry>
+  <entry>
+    <title>M.S. and Z.A.S. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-203-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-203-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/98/D/203/2022 · Committee on the Rights of the Child · Finland · 2025</summary>
+  </entry>
+  <entry>
+    <title>S.H., R.Y., Z.H., S.H. and A.M.H. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-187-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-187-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/98/D/187/2022 · Committee on the Rights of the Child · Finland · 2025</summary>
   </entry>
   <entry>
     <title>A.M. and E.P. v. Switzerland</title>
@@ -44,6 +116,42 @@
     <summary>Treaty-body decision · CRC/C/98/D/148/2021 · Committee on the Rights of the Child · Switzerland · 2025</summary>
   </entry>
   <entry>
+    <title>S.M. and A.T.M. v. Belgium</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-143-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-98-d-143-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/98/D/143/2021 · Committee on the Rights of the Child · Belgium · 2025</summary>
+  </entry>
+  <entry>
+    <title>C.E.B.F. v. Argentina</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-208-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-208-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/97/D/208/2022 · Committee on the Rights of the Child · Argentina · 2024</summary>
+  </entry>
+  <entry>
+    <title>G.M.O. and J.U.M.P. v. Spain</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-179-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-179-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/97/D/179/2022 · Committee on the Rights of the Child · Spain · 2024</summary>
+  </entry>
+  <entry>
+    <title>M.E.A.K. v. Spain</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-175-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-175-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/97/D/175/2022 · Committee on the Rights of the Child · Spain · 2024</summary>
+  </entry>
+  <entry>
     <title>M.E.V., S.E.V. and B.I.V. v. Finland</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-172-2022" />
     <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-172-2022</id>
@@ -51,6 +159,42 @@
     <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
     <summary>Treaty-body decision · CRC/C/97/D/172/2022 · Committee on the Rights of the Child · Finland · 2024</summary>
+  </entry>
+  <entry>
+    <title>A.F. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-168-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-168-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/97/D/168/2021 · Committee on the Rights of the Child · Finland · 2024</summary>
+  </entry>
+  <entry>
+    <title>T.X. v. France</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-137-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-137-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/97/D/137/2021 · Committee on the Rights of the Child · France · 2024</summary>
+  </entry>
+  <entry>
+    <title>N.P. v. France</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-135-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-135-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/97/D/135/2021 · Committee on the Rights of the Child · France · 2024</summary>
+  </entry>
+  <entry>
+    <title>S.K.M. v. Denmark</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-103-2019" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-97-d-103-2019</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/97/D/103/2019 · Committee on the Rights of the Child · Denmark · 2024</summary>
   </entry>
   <entry>
     <title>H.H. v. Denmark</title>
@@ -78,6 +222,33 @@
     <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
     <summary>Treaty-body decision · CRC/C/96/D/132/2020 · Committee on the Rights of the Child · France · 2024</summary>
+  </entry>
+  <entry>
+    <title>R.K. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-247-2024" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-247-2024</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/101/D/247/2024 · Committee on the Rights of the Child · Switzerland · 2026</summary>
+  </entry>
+  <entry>
+    <title>A.J. v. Spain</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-241-2024" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-241-2024</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/101/D/241/2024 · Committee on the Rights of the Child · Spain · 2026</summary>
+  </entry>
+  <entry>
+    <title>O.S.L. and O.L. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-224-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-224-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/101/D/224/2023 · Committee on the Rights of the Child · Switzerland · 2026</summary>
   </entry>
   <entry>
     <title>L.N. and E.B. v. Switzerland</title>
@@ -125,6 +296,15 @@
     <summary>Treaty-body decision · CRC/C/101/D/193/2022 · Committee on the Rights of the Child · Czech Republic · 2026</summary>
   </entry>
   <entry>
+    <title>Parents A et al. v. Türkiye</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-186-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-186-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/101/D/186/2022 · Committee on the Rights of the Child · Türkiye · 2026</summary>
+  </entry>
+  <entry>
     <title>A.B. v. Italy</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-146-2021" />
     <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-146-2021</id>
@@ -143,6 +323,51 @@
     <summary>Treaty-body decision · CRC/C/100/D/97/2019 · Committee on the Rights of the Child · Denmark · 2026</summary>
   </entry>
   <entry>
+    <title>Ma.B., A.B. and Mo.B. v. Luxembourg</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-253-2024" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-253-2024</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/100/D/253/2024 · Committee on the Rights of the Child · Luxembourg · 2026</summary>
+  </entry>
+  <entry>
+    <title>J.I.P.G. v. France</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-239-2024" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-239-2024</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/100/D/239/2024 · Committee on the Rights of the Child · France · 2026</summary>
+  </entry>
+  <entry>
+    <title>S.R.H.P., C.O.C.G., A.R.C.H. and A.O.C.H. v. Lithuania</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-235-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-235-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/100/D/235/2023 · Committee on the Rights of the Child · Lithuania · 2026</summary>
+  </entry>
+  <entry>
+    <title>Z.B. and H.B. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-225-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-225-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/100/D/225/2023 · Committee on the Rights of the Child · Finland · 2026</summary>
+  </entry>
+  <entry>
+    <title>P.A.B.M. v. Chile</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-218-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-218-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/100/D/218/2023 · Committee on the Rights of the Child · Chile · 2026</summary>
+  </entry>
+  <entry>
     <title>C.M.V.G. v. Chile</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-205-2022" />
     <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-205-2022</id>
@@ -150,6 +375,24 @@
     <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
     <summary>Treaty-body decision · CRC/C/100/D/205/2022 · Committee on the Rights of the Child · Chile · 2026</summary>
+  </entry>
+  <entry>
+    <title>A.H.A. and M.A.A. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-202-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-202-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/100/D/202/2022 · Committee on the Rights of the Child · Finland · 2026</summary>
+  </entry>
+  <entry>
+    <title>S.M. and A.M. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-198-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-198-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/100/D/198/2022 · Committee on the Rights of the Child · Finland · 2026</summary>
   </entry>
   <entry>
     <title>M.J.K. v. France</title>
@@ -170,6 +413,15 @@
     <summary>Treaty-body decision · CRC/C/100/D/163/2021 · Committee on the Rights of the Child · Switzerland · 2026</summary>
   </entry>
   <entry>
+    <title>N.A.H and A.A.H. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-159-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-159-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/100/D/159/2021 · Committee on the Rights of the Child · Finland · 2026</summary>
+  </entry>
+  <entry>
     <title>M.K. and F.H. v. Switzerland</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-155-2021" />
     <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-155-2021</id>
@@ -186,6 +438,15 @@
     <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
     <summary>Treaty-body decision · CRC/C/100/D/149/2021 · Committee on the Rights of the Child · France · 2026</summary>
+  </entry>
+  <entry>
+    <title>S.H.S.M. and J.H.S.M. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-131-2020" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-100-d-131-2020</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/100/D/131/2020 · Committee on the Rights of the Child · Finland · 2026</summary>
   </entry>
   <entry>
     <title>Mohamad Shikh Mohamad and Fatima Cheik Omar v. Germany</title>
@@ -206,6 +467,15 @@
     <summary>Treaty-body decision · CERD/C/117/D/85/2023 · Committee on the Elimination of Racial Discrimination · Russian Federation · 2026</summary>
   </entry>
   <entry>
+    <title>X and Y v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cerd-c-117-d-72-2020" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cerd-c-117-d-72-2020</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CERD/C/117/D/72/2020 · Committee on the Elimination of Racial Discrimination · Switzerland · 2026</summary>
+  </entry>
+  <entry>
     <title>Senad Salim et al. v. North Macedonia</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/cerd-c-116-d-71-2020" />
     <id>https://lszoszk.github.io/generalcomments/#documents/cerd-c-116-d-71-2020</id>
@@ -215,6 +485,24 @@
     <summary>Treaty-body decision · CERD/C/116/D/71/2020 · Committee on the Elimination of Racial Discrimination · North Macedonia · 2025</summary>
   </entry>
   <entry>
+    <title>Z.G. and M.M. v. Sweden</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cedaw-c-89-d-224-2024" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cedaw-c-89-d-224-2024</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CEDAW/C/89/D/224/2024 · Committee on the Elimination of Discrimination against Women · Sweden · 2024</summary>
+  </entry>
+  <entry>
+    <title>F.M.A. v. Denmark</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cedaw-c-89-d-147-2019" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cedaw-c-89-d-147-2019</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CEDAW/C/89/D/147/2019 · Committee on the Elimination of Discrimination against Women · Denmark · 2024</summary>
+  </entry>
+  <entry>
     <title>Rosa Ramírez Barrios and Pedro Ramírez Barrios v. Mexico</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/ced-c-28-d-5-2021" />
     <id>https://lszoszk.github.io/generalcomments/#documents/ced-c-28-d-5-2021</id>
@@ -222,6 +510,150 @@
     <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
     <summary>Treaty-body decision · CED/C/28/D/5/2021 · Committee on Enforced Disappearances · Mexico · 2025</summary>
+  </entry>
+  <entry>
+    <title>S.S.C. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4862-2025" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4862-2025</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/4862/2025 · Human Rights Committee · Finland · 2026</summary>
+  </entry>
+  <entry>
+    <title>Ö.T. v. Türkiye</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4761-2025" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4761-2025</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/4761/2025 · Human Rights Committee · Türkiye · 2026</summary>
+  </entry>
+  <entry>
+    <title>Y.J.Q. et al. v. Malta</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4735-2025" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4735-2025</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/4735/2025 · Human Rights Committee · Malta · 2026</summary>
+  </entry>
+  <entry>
+    <title>O.D.A. and A.H. v. Canada</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4419-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4419-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/4419/2023 · Human Rights Committee · Canada · 2026</summary>
+  </entry>
+  <entry>
+    <title>M.A.B. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4230-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4230-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/4230/2022 · Human Rights Committee · Finland · 2026</summary>
+  </entry>
+  <entry>
+    <title>R.M.G. v. Canada</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4202-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4202-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/4202/2022 · Human Rights Committee · Canada · 2026</summary>
+  </entry>
+  <entry>
+    <title>A.Sh.S. v. Denmark</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4195-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4195-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/4195/2022 · Human Rights Committee · Denmark · 2026</summary>
+  </entry>
+  <entry>
+    <title>F.B.K. v. Democratic Republic of the Congo</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4148-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4148-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/4148/2022 · Human Rights Committee · Democratic Republic of the Congo · 2026</summary>
+  </entry>
+  <entry>
+    <title>T.Z. v. Poland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4126-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4126-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/4126/2022 · Human Rights Committee · Poland · 2026</summary>
+  </entry>
+  <entry>
+    <title>D.T. and M.T. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4095-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4095-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/4095/2022 · Human Rights Committee · Finland · 2026</summary>
+  </entry>
+  <entry>
+    <title>P.T. v. Bulgaria</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4012-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-4012-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/4012/2021 · Human Rights Committee · Bulgaria · 2026</summary>
+  </entry>
+  <entry>
+    <title>S.S. v. Albania</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-3698-2020" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-3698-2020</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/3698/2020 · Human Rights Committee · Albania · 2026</summary>
+  </entry>
+  <entry>
+    <title>S.H. et al. v. Netherlands</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-3281-2018" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-146-d-3281-2018</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/146/D/3281/2018 · Human Rights Committee · Netherlands · 2026</summary>
+  </entry>
+  <entry>
+    <title>S.R. v. Morocco</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-145-d-4294-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-145-d-4294-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/145/D/4294/2023 · Human Rights Committee · Morocco · 2026</summary>
+  </entry>
+  <entry>
+    <title>A.A. v. Belarus</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-145-d-3846-2020" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-145-d-3846-2020</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/145/D/3846/2020 · Human Rights Committee · Belarus · 2026</summary>
+  </entry>
+  <entry>
+    <title>R v. Sweden</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-145-d-3727-2020" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-145-d-3727-2020</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/145/D/3727/2020 · Human Rights Committee · Sweden · 2026</summary>
   </entry>
   <entry>
     <title>Akmuhamed Baykhanov v. Turkmenistan</title>
@@ -242,6 +674,15 @@
     <summary>Treaty-body decision · CCPR/C/145/D/3167/2018 · Human Rights Committee · South Africa · 2026</summary>
   </entry>
   <entry>
+    <title>J.F.A.G. v. Spain</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-145-d-3080-2017" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-145-d-3080-2017</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CCPR/C/145/D/3080/2017 · Human Rights Committee · Spain · 2026</summary>
+  </entry>
+  <entry>
     <title>Elnora Maksutova et al. v. Uzbekistan</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/ccpr-c-142-d-3157-2018" />
     <id>https://lszoszk.github.io/generalcomments/#documents/ccpr-c-142-d-3157-2018</id>
@@ -260,651 +701,210 @@
     <summary>Treaty-body decision · CCPR/C/142/D/3155/2018 · Human Rights Committee · Uzbekistan · 2024</summary>
   </entry>
   <entry>
-    <title>Follow-up report v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-72-3" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-72-3</id>
-    <updated>2026-05-13T00:00:00Z</updated>
-    <published>2026-05-13T00:00:00Z</published>
+    <title>Y.Z. v. Sweden</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1282-2025" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1282-2025</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · E/C.12/72/3 · Committee on Economic, Social and Cultural Rights · Spain · 2022</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1282/2025 · Committee against Torture · Sweden · 2026</summary>
   </entry>
   <entry>
-    <title>Follow-up report v. Finland,Spain,Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-90-2" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-90-2</id>
-    <updated>2026-05-13T00:00:00Z</updated>
-    <published>2026-05-13T00:00:00Z</published>
+    <title>M.M. v. Australia</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1225-2024" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1225-2024</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/90/2 · Committee on the Rights of the Child · Finland,Spain,Switzerland · 2022</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1225/2024 · Committee against Torture · Australia · 2026</summary>
   </entry>
   <entry>
-    <title>Follow-up report v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-88-2" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-88-2</id>
-    <updated>2026-05-13T00:00:00Z</updated>
-    <published>2026-05-13T00:00:00Z</published>
+    <title>D.G. v. Kazakhstan</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1202-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1202-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/88/2 · Committee on the Rights of the Child · Spain · 2021</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1202/2023 · Committee against Torture · Kazakhstan · 2026</summary>
   </entry>
   <entry>
-    <title>Follow-up report v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-85-2" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-85-2</id>
-    <updated>2026-05-13T00:00:00Z</updated>
-    <published>2026-05-13T00:00:00Z</published>
+    <title>T.S. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1189-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1189-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/85/2 · Committee on the Rights of the Child · Spain · 2020</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1189/2023 · Committee against Torture · Switzerland · 2026</summary>
   </entry>
   <entry>
-    <title>Follow-up report v. Algeria,Australia,Bulgaria,Burundi,Germany,Kazakhstan,Russian Federation,Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-54-3" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-54-3</id>
-    <updated>2026-05-13T00:00:00Z</updated>
-    <published>2026-05-13T00:00:00Z</published>
+    <title>V.R. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1176-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1176-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CAT/C/54/3 · Committee against Torture · Algeria,Australia,Bulgaria,Burundi,Germany,Kazakhstan,Russian Federation,Switzerland · 2015</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1176/2023 · Committee against Torture · Switzerland · 2026</summary>
   </entry>
   <entry>
-    <title>R. D. v. Sweden</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-34-d-220-2002" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-34-d-220-2002</id>
-    <updated>2026-05-13T00:00:00Z</updated>
-    <published>2026-05-13T00:00:00Z</published>
+    <title>B.J. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1174-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1174-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CAT/C/34/D/220/2002 · Committee against Torture · Sweden · 2005</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1174/2023 · Committee against Torture · Switzerland · 2026</summary>
   </entry>
   <entry>
-    <title>R. C. v. Sweden</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-33-d-218-2002" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-33-d-218-2002</id>
-    <updated>2026-05-13T00:00:00Z</updated>
-    <published>2026-05-13T00:00:00Z</published>
+    <title>Sidi Ahmed Lemjiyed v. Morocco</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1166-2023" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1166-2023</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CAT/C/33/D/218/2002 · Committee against Torture · Sweden · 2004</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1166/2023 · Committee against Torture · Morocco · 2026</summary>
   </entry>
   <entry>
-    <title>C.T.R.R. et al. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-76-d-197-2020-e-c-12-76-d-198-2020" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-76-d-197-2020-e-c-12-76-d-198-2020</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>S.U. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1162-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1162-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · E/C.12/76/D/197/2020, E/C.12/76/D/198/2020 · Committee on Economic, Social and Cultural Rights · Spain · 2024</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1162/2022 · Committee against Torture · Switzerland · 2026</summary>
   </entry>
   <entry>
-    <title>V.G.H. et al. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-76-d-182-2020-e-c-12-76-d-183-2020" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-76-d-182-2020-e-c-12-76-d-183-2020</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>Ahmed Sbaï v. Morocco</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1156-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1156-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · E/C.12/76/D/182/2020, E/C.12/76/D/183/2020 · Committee on Economic, Social and Cultural Rights · Spain · 2024</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1156/2022 · Committee against Torture · Morocco · 2026</summary>
   </entry>
   <entry>
-    <title>C.A.G.J. et al. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-76-d-167-2019-e-c-12-76-d-172-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-76-d-167-2019-e-c-12-76-d-172-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>L v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1152-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1152-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · E/C.12/76/D/167/2019, E/C.12/76/D/172/2019 · Committee on Economic, Social and Cultural Rights · Spain · 2024</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1152/2022 · Committee against Torture · Switzerland · 2026</summary>
   </entry>
   <entry>
-    <title>J.C.C.M.,L.E.G. et al., S.P.A., E.M.H. et al., M.S.A. et al., R.S.M. et al. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-76-d-109-2019-e-c-12-76-d-151-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-76-d-109-2019-e-c-12-76-d-151-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>H.H. v. Denmark</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1150-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1150-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · E/C.12/76/D/109/2019, E/C.12/76/D/151/2019 · Committee on Economic, Social and Cultural Rights · Spain · 2024</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1150/2022 · Committee against Torture · Denmark · 2026</summary>
   </entry>
   <entry>
-    <title>T.B. et al. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-75-d-121-2019-e-c-12-75-d-132-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-75-d-121-2019-e-c-12-75-d-132-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>A v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1149-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1149-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · E/C.12/75/D/121/2019, E/C.12/75/D/132/2019 · Committee on Economic, Social and Cultural Rights · Spain · 2024</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1149/2022 · Committee against Torture · Switzerland · 2026</summary>
   </entry>
   <entry>
-    <title>M. M. A. y otros v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-66-d-53-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-66-d-53-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>A.S. v. Serbia</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1145-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1145-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · E/C.12/66/D/53/2018 · Committee on Economic, Social and Cultural Rights · Spain · 2019</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1145/2022 · Committee against Torture · Serbia · 2026</summary>
   </entry>
   <entry>
-    <title>Follow-up report v. Lithuania,Mexico,Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crpd-c-23-3" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crpd-c-23-3</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>Hassan Dah v. Morocco</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1135-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1135-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRPD/C/23/3 · Committee on the Rights of Persons with Disabilities · Lithuania,Mexico,Spain · 2020</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1135/2022 · Committee against Torture · Morocco · 2026</summary>
   </entry>
   <entry>
-    <title>Follow-up report v. Austria,Hungary</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crpd-c-22-4" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crpd-c-22-4</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>A. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1133-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1133-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRPD/C/22/4 · Committee on the Rights of Persons with Disabilities · Austria,Hungary · 2019</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1133/2022 · Committee against Torture · Switzerland · 2026</summary>
   </entry>
   <entry>
-    <title>Follow-up report v. Australia,Austria,Hungary,Lithuania</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crpd-c-21-3" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crpd-c-21-3</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>R and B v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1127-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1127-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRPD/C/21/3 · Committee on the Rights of Persons with Disabilities · Australia,Austria,Hungary,Lithuania · 2019</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1127/2022 · Committee against Torture · Switzerland · 2026</summary>
   </entry>
   <entry>
-    <title>Follow-up report v. Argentina,Australia,Austria,Hungary</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crpd-c-19-4" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crpd-c-19-4</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>A.B. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1112-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1112-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRPD/C/19/4 · Committee on the Rights of Persons with Disabilities · Argentina,Australia,Austria,Hungary · 2018</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1112/2021 · Committee against Torture · Switzerland · 2026</summary>
   </entry>
   <entry>
-    <title>Follow-up report v. Austria,Hungary</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crpd-c-17-3" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crpd-c-17-3</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>X v. Netherlands</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1103-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-84-d-1103-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRPD/C/17/3 · Committee on the Rights of Persons with Disabilities · Austria,Hungary · 2017</summary>
+    <summary>Treaty-body decision · CAT/C/84/D/1103/2021 · Committee against Torture · Netherlands · 2026</summary>
   </entry>
   <entry>
-    <title>Sh.N., A.A.N. and S.N. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-99-d-236-2023" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-99-d-236-2023</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>K.K. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-83-d-1155-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-83-d-1155-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/99/D/236/2023 · Committee on the Rights of the Child · Switzerland · 2025</summary>
+    <summary>Treaty-body decision · CAT/C/83/D/1155/2022 · Committee against Torture · Switzerland · 2025</summary>
   </entry>
   <entry>
-    <title>M.D.S. and M.S. v. Finland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-99-d-201-2022" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-99-d-201-2022</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>V.K. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-83-d-1153-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-83-d-1153-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/99/D/201/2022 · Committee on the Rights of the Child · Finland · 2025</summary>
+    <summary>Treaty-body decision · CAT/C/83/D/1153/2022 · Committee against Torture · Switzerland · 2025</summary>
   </entry>
   <entry>
-    <title>A.O. and N.H. v. Finland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-99-d-188-2022" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-99-d-188-2022</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>M.N. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-83-d-1147-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-83-d-1147-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/99/D/188/2022 · Committee on the Rights of the Child · Finland · 2025</summary>
+    <summary>Treaty-body decision · CAT/C/83/D/1147/2022 · Committee against Torture · Switzerland · 2025</summary>
   </entry>
   <entry>
-    <title>B.Z., L.Z. and E.Z. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-99-d-151-2021" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-99-d-151-2021</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>Amédée Niyonkuru v. Burundi</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-83-d-1146-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-83-d-1146-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/99/D/151/2021 · Committee on the Rights of the Child · Switzerland · 2025</summary>
+    <summary>Treaty-body decision · CAT/C/83/D/1146/2022 · Committee against Torture · Burundi · 2025</summary>
   </entry>
   <entry>
-    <title>v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-96-d-204-2022" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-96-d-204-2022</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
+    <title>Dieudonné Bashirahishize et al. v. Burundi</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cat-c-83-d-1141-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cat-c-83-d-1141-2022</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
     <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/96/D/204/2022 · Committee on the Rights of the Child · Switzerland · 2024</summary>
-  </entry>
-  <entry>
-    <title>Y.M. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-96-d-164-2021" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-96-d-164-2021</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/96/D/164/2021 · Committee on the Rights of the Child · Switzerland · 2024</summary>
-  </entry>
-  <entry>
-    <title>I.A. v. Georgia</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-96-d-112-2020" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-96-d-112-2020</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/96/D/112/2020 · Committee on the Rights of the Child · Georgia · 2024</summary>
-  </entry>
-  <entry>
-    <title>S.S. v. Türkiye</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-212-2023" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-212-2023</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/95/D/212/2023 · Committee on the Rights of the Child · Türkiye · 2024</summary>
-  </entry>
-  <entry>
-    <title>R. K. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-211-2023" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-211-2023</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/95/D/211/2023 · Committee on the Rights of the Child · Switzerland · 2024</summary>
-  </entry>
-  <entry>
-    <title>T. H. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-210-2023" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-210-2023</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/95/D/210/2023 · Committee on the Rights of the Child · Switzerland · 2024</summary>
-  </entry>
-  <entry>
-    <title>M.A. and Z.A. v. Finland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-206-2022" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-206-2022</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/95/D/206/2022 · Committee on the Rights of the Child · Finland · 2024</summary>
-  </entry>
-  <entry>
-    <title>B.M. v. Finland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-199-2022" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-199-2022</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/95/D/199/2022 · Committee on the Rights of the Child · Finland · 2024</summary>
-  </entry>
-  <entry>
-    <title>B.W. v. Argentina</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-190-2022" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-95-d-190-2022</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/95/D/190/2022 · Committee on the Rights of the Child · Argentina · 2024</summary>
-  </entry>
-  <entry>
-    <title>A.J.A. and S.A.J. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-94-d-181-2022" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-94-d-181-2022</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/94/D/181/2022 · Committee on the Rights of the Child · Switzerland · 2023</summary>
-  </entry>
-  <entry>
-    <title>F.R.B. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-94-d-142-2021" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-94-d-142-2021</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/94/D/142/2021 · Committee on the Rights of the Child · Spain · 2023</summary>
-  </entry>
-  <entry>
-    <title>K.X.B.R. and A.R.U. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-94-d-120-2020" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-94-d-120-2020</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/94/D/120/2020 · Committee on the Rights of the Child · Switzerland · 2023</summary>
-  </entry>
-  <entry>
-    <title>F.A.M. v. Finland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-93-d-194-2022" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-93-d-194-2022</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/93/D/194/2022 · Committee on the Rights of the Child · Finland · 2023</summary>
-  </entry>
-  <entry>
-    <title>S.S.S. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-93-d-192-2022" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-93-d-192-2022</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/93/D/192/2022 · Committee on the Rights of the Child · Switzerland · 2023</summary>
-  </entry>
-  <entry>
-    <title>G.F. v. Ireland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-93-d-158-2021" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-93-d-158-2021</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/93/D/158/2021 · Committee on the Rights of the Child · Ireland · 2023</summary>
-  </entry>
-  <entry>
-    <title>K.E.Y. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-92-d-147-2021" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-92-d-147-2021</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/92/D/147/2021 · Committee on the Rights of the Child · Spain · 2023</summary>
-  </entry>
-  <entry>
-    <title>M. F. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-92-d-126-2020" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-92-d-126-2020</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/92/D/126/2020 · Committee on the Rights of the Child · Switzerland · 2023</summary>
-  </entry>
-  <entry>
-    <title>M.M. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-92-d-102-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-92-d-102-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/92/D/102/2019 · Committee on the Rights of the Child · Switzerland · 2023</summary>
-  </entry>
-  <entry>
-    <title>A.S.A.M. v. Denmark</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-91-d-85-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-91-d-85-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/91/D/85/2019 · Committee on the Rights of the Child · Denmark · 2022</summary>
-  </entry>
-  <entry>
-    <title>M.A.M. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-91-d-141-2021" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-91-d-141-2021</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/91/D/141/2021 · Committee on the Rights of the Child · Switzerland · 2022</summary>
-  </entry>
-  <entry>
-    <title>F.A. v. Slovakia</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-90-d-93-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-90-d-93-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/90/D/93/2019 · Committee on the Rights of the Child · Slovakia · 2022</summary>
-  </entry>
-  <entry>
-    <title>M.D.B. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-90-d-42-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-90-d-42-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/90/D/42/2018 · Committee on the Rights of the Child · Spain · 2022</summary>
-  </entry>
-  <entry>
-    <title>M.S.B. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-90-d-20-2017" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-90-d-20-2017</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/90/D/20/2017 · Committee on the Rights of the Child · Spain · 2022</summary>
-  </entry>
-  <entry>
-    <title>M.E. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-78-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-78-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/89/D/78/2019 · Committee on the Rights of the Child · Spain · 2022</summary>
-  </entry>
-  <entry>
-    <title>T.E.A. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-50-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-50-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/89/D/50/2018 · Committee on the Rights of the Child · Spain · 2022</summary>
-  </entry>
-  <entry>
-    <title>O.A.A. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-44-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-44-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/89/D/44/2018 · Committee on the Rights of the Child · Spain · 2022</summary>
-  </entry>
-  <entry>
-    <title>M.A.B. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-41-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-41-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/89/D/41/2018 · Committee on the Rights of the Child · Spain · 2022</summary>
-  </entry>
-  <entry>
-    <title>S.T.P. v. France</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-127-2020" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-127-2020</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/89/D/127/2020 · Committee on the Rights of the Child · France · 2022</summary>
-  </entry>
-  <entry>
-    <title>M.S. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-122-2020" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-89-d-122-2020</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/89/D/122/2020 · Committee on the Rights of the Child · Spain · 2022</summary>
-  </entry>
-  <entry>
-    <title>A.E.A. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-87-d-88-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-87-d-88-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/87/D/88/2019 · Committee on the Rights of the Child · Spain · 2021</summary>
-  </entry>
-  <entry>
-    <title>S.D. et al v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-87-d-70-2019-crc-c-87-d-71-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-87-d-70-2019-crc-c-87-d-71-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/87/D/70/2019 - CRC/C/87/D/71/2019 · Committee on the Rights of the Child · Spain · 2021</summary>
-  </entry>
-  <entry>
-    <title>H.B. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-87-d-69-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-87-d-69-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/87/D/69/2018 · Committee on the Rights of the Child · Spain · 2021</summary>
-  </entry>
-  <entry>
-    <title>N.A.B. ; N.M.C. and K.A. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-87-d-66-2018-crc-c-87-d-67-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-87-d-66-2018-crc-c-87-d-67-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/87/D/66/2018 - CRC/C/87/D/67/2018 · Committee on the Rights of the Child · Spain · 2021</summary>
-  </entry>
-  <entry>
-    <title>A.C.D. , M.S. and M.N. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-87-d-62-2018-crc-c-87-d-64-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-87-d-62-2018-crc-c-87-d-64-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/87/D/62/2018 - CRC/C/87/D/64/2018 · Committee on the Rights of the Child · Spain · 2021</summary>
-  </entry>
-  <entry>
-    <title>Z.A. v. Germany</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-86-d-82-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-86-d-82-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/86/D/82/2019 · Committee on the Rights of the Child · Germany · 2021</summary>
-  </entry>
-  <entry>
-    <title>H.B., Y.B. and H.B. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-86-d-57-2018-crc-c-86-d-58-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-86-d-57-2018-crc-c-86-d-58-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/86/D/57/2018-CRC/C/86/D/58/2018 · Committee on the Rights of the Child · Spain · 2021</summary>
-  </entry>
-  <entry>
-    <title>A.G. et al v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-86-d-46-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-86-d-46-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/86/D/46/2018 · Committee on the Rights of the Child · Switzerland · 2021</summary>
-  </entry>
-  <entry>
-    <title>B.B. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-86-d-113-2020" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-86-d-113-2020</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/86/D/113/2020 · Committee on the Rights of the Child · Spain · 2021</summary>
-  </entry>
-  <entry>
-    <title>E.H.R.S., A.I.R.S., y A.H.R.S v. Argentina</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-85-d-90-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-85-d-90-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/85/D/90/2019 · Committee on the Rights of the Child · Argentina · 2020</summary>
-  </entry>
-  <entry>
-    <title>J.J. et al v. Finland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-85-d-87-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-85-d-87-2019</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/85/D/87/2019 · Committee on the Rights of the Child · Finland · 2020</summary>
-  </entry>
-  <entry>
-    <title>K.L. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-85-d-29-2017" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-85-d-29-2017</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/85/D/29/2017 · Committee on the Rights of the Child · Spain · 2020</summary>
-  </entry>
-  <entry>
-    <title>A.B v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-85-d-111-2020" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-85-d-111-2020</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/85/D/111/2020 · Committee on the Rights of the Child · Spain · 2020</summary>
-  </entry>
-  <entry>
-    <title>A.H.A. et al. v. Denmark</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-83-d-52-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-83-d-52-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/83/D/52/2018 · Committee on the Rights of the Child · Denmark · 2020</summary>
-  </entry>
-  <entry>
-    <title>Anna Arganashvilli v. Georgia</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-83-d-45-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-83-d-45-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/83/D/45/2018 · Committee on the Rights of the Child · Georgia · 2020</summary>
-  </entry>
-  <entry>
-    <title>M. I. M. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-82-d-54-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-82-d-54-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/82/D/54/2018 · Committee on the Rights of the Child · Spain · 2019</summary>
-  </entry>
-  <entry>
-    <title>Z.A.R.R. v. Denmark</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-82-d-43-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-82-d-43-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/82/D/43/2018 · Committee on the Rights of the Child · Denmark · 2019</summary>
-  </entry>
-  <entry>
-    <title>D.N. et al v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-81-d-61-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-81-d-61-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/81/D/61/2018 · Committee on the Rights of the Child · Switzerland · 2019</summary>
-  </entry>
-  <entry>
-    <title>J.G. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-81-d-47-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-81-d-47-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/81/D/47/2018 · Committee on the Rights of the Child · Switzerland · 2019</summary>
-  </entry>
-  <entry>
-    <title>M.B. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-78-d-39-2017" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-78-d-39-2017</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/78/D/39/2017 · Committee on the Rights of the Child · Spain · 2018</summary>
-  </entry>
-  <entry>
-    <title>K.A.B. v. Germany</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-78-d-35-2017" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-78-d-35-2017</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/78/D/35/2017 · Committee on the Rights of the Child · Germany · 2018</summary>
+    <summary>Treaty-body decision · CAT/C/83/D/1141/2022 · Committee against Torture · Burundi · 2025</summary>
   </entry>
 </feed>
