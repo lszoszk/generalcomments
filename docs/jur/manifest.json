@@ -16,12 +16,12 @@
   },
   "files": {
     "documents.json": {
-      "sha": "67d4bd351e944825",
-      "bytes": 21365772
+      "sha": "3c399e922d95fe27",
+      "bytes": 21368907
     },
     "documents-lite.json": {
-      "sha": "be4407782ff70aa1",
-      "bytes": 10645252
+      "sha": "99a3a9adfd80d601",
+      "bytes": 10648387
     },
     "facets.json": {
       "sha": "f4d8760c1e81e793",
