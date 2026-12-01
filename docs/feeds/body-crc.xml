@@ -4,9 +4,18 @@
   <link href="https://lszoszk.github.io/generalcomments/" />
   <link rel="self" href="https://lszoszk.github.io/generalcomments/feeds/body-crc.xml" />
   <id>https://lszoszk.github.io/generalcomments/feeds/body-crc</id>
-  <updated>2026-05-13T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <author><name>UN Human Rights Database</name></author>
   <subtitle>Documents newly added to the paragraph-level corpus of UN treaty-body general comments, individual-communication decisions and Special Procedures thematic reports.</subtitle>
+  <entry>
+    <title>General comment No. 27 (2026) on children’s right to access to justice and to an effective remedy</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-gc-27" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-gc-27</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="gc" />
+    <summary>General Comment / Recommendation · CRC/C/GC/27 · Committee on the Rights of the Child · 2026 — The Committee clarifies children’s right to access to justice and to an effective remedy, drawing on consultations with children, and sets out what a child rights-based approach requires: justice mechanisms that are available, accessible, adapted to children’s rights and needs and effective in achieving redress, and an enabling environment in which children can claim their rights.</summary>
+  </entry>
   <entry>
     <title>Follow-up report v. Finland,Spain,Switzerland</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-90-2" />
@@ -897,14 +906,5 @@
     <published>2026-05-11T00:00:00Z</published>
     <category term="jur" />
     <summary>Treaty-body decision · CRC/C/88/D/105/2019 · Committee on the Rights of the Child · Brazil · 2021</summary>
-  </entry>
-  <entry>
-    <title>Chiara Sacchi et al. v. Argentina</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-88-d-104-2019" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-88-d-104-2019</id>
-    <updated>2026-05-11T00:00:00Z</updated>
-    <published>2026-05-11T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/88/D/104/2019 · Committee on the Rights of the Child · Argentina · 2021</summary>
   </entry>
 </feed>

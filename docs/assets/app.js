@@ -636,7 +636,7 @@ function esApplies() {
 // .lang-banner-more and .lang-banner-en are hidden on phones (first sentence only).
 const LANG_BANNER = {
   gc: '<strong>Español:</strong> solo las observaciones y recomendaciones generales<span class="lang-banner-more"> '
-    + '(189 documentos). La jurisprudencia, los procedimientos especiales y las recomendaciones a los Estados están '
+    + '(189 de 193 documentos). La jurisprudencia, los procedimientos especiales y las recomendaciones a los Estados están '
     + 'en inglés</span>. <span class="lang-banner-en">Spanish texts cover the General Comments only.</span>',
   enOnly: '<strong>Español:</strong> esta colección solo está disponible en inglés<span class="lang-banner-more">; '
     + 'los textos en español abarcan las observaciones y recomendaciones generales</span>. '

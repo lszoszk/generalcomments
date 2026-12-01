@@ -1,8 +1,53 @@
 {
  "since": "2026-10-13",
- "builtAt": "2026-10-27T22:20:27+00:00",
- "added": 41,
+ "builtAt": "2026-12-01T17:45:26+00:00",
+ "added": 46,
  "entries": [
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "gc",
+   "docId": "crpd-c-gc-9",
+   "symbol": "CRPD/C/GC/9",
+   "title": "General comment No. 9 (2026) on the obligations of States Parties in situations of risk",
+   "body": "Committee on the Rights of Persons with Disabilities"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "gc",
+   "docId": "crpd-c-gc-11",
+   "symbol": "CRPD/C/GC/11",
+   "title": "General comment No. 11 (2026) on the participation of persons with disabilities in political and public life",
+   "body": "Committee on the Rights of Persons with Disabilities"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "gc",
+   "docId": "crpd-c-gc-10",
+   "symbol": "CRPD/C/GC/10",
+   "title": "General comment No. 10 (2026) addressing the impacts of situations of risk",
+   "body": "Committee on the Rights of Persons with Disabilities"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "gc",
+   "docId": "crc-c-gc-27",
+   "symbol": "CRC/C/GC/27",
+   "title": "General comment No. 27 (2026) on children’s right to access to justice and to an effective remedy",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-11-05",
+   "status": "added",
+   "type": "gc",
+   "docId": "ced-c-gc-2",
+   "symbol": "CED/C/GC/2",
+   "title": "General comment No. 2 (2026) on the impact of enforced disappearance on women and girls",
+   "body": "Committee on Enforced Disappearances"
+  },
   {
    "date": "2026-10-14",
    "status": "added",
