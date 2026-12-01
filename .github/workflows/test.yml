@@ -26,7 +26,8 @@ on:
 
 jobs:
   chromium:
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04 (Dec 2026), which Playwright 1.59 cannot install chromium on.
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
