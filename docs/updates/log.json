@@ -1,8 +1,44 @@
 {
  "since": "2026-10-13",
- "builtAt": "2026-12-01T19:20:27+00:00",
- "added": 233,
+ "builtAt": "2026-12-01T20:48:01+00:00",
+ "added": 250,
  "entries": [
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-79-d-287-2022-e-c-12-79-d-298-2023",
+   "symbol": "E/C.12/79/D/287/2022, E/C.12/79/D/298/2023",
+   "title": "A.R. et al. v. Italy",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-79-d-276-2022-e-c-12-79-d-280-2022",
+   "symbol": "E/C.12/79/D/276/2022, E/C.12/79/D/280/2022",
+   "title": "L.P.C. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-79-d-269-2022-e-c-12-79-d-278-2022",
+   "symbol": "E/C.12/79/D/269/2022, E/C.12/79/D/278/2022",
+   "title": "F.R. et al. v. Italy",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-79-d-258-2022-e-c-12-79-d-259-2022",
+   "symbol": "E/C.12/79/D/258/2022, E/C.12/79/D/259/2022",
+   "title": "V.A.P. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
   {
    "date": "2026-12-01",
    "status": "added",
@@ -19,6 +55,123 @@
    "docId": "e-c-12-79-d-209-2021",
    "symbol": "E/C.12/79/D/209/2021",
    "title": "A.R. et al. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-79-d-112-2019-e-c-12-79-d-195-2020",
+   "symbol": "E/C.12/79/D/112/2019, E/C.12/79/D/195/2020",
+   "title": "S.I. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-78-d-168-2019-e-c-12-78-d-169-2019",
+   "symbol": "E/C.12/78/D/168/2019, E/C.12/78/D/169/2019",
+   "title": "H.A. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-78-d-101-2019-e-c-12-78-d-104-2019",
+   "symbol": "E/C.12/78/D/101/2019, E/C.12/78/D/104/2019",
+   "title": "M.E.H. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-77-d-82-2018-e-c-12-77-d-118-2019",
+   "symbol": "E/C.12/77/D/82/2018, E/C.12/77/D/118/2019",
+   "title": "M.Y.I.R. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-77-d-237-2021-e-c-12-77-d-239-2021",
+   "symbol": "E/C.12/77/D/237/2021, E/C.12/77/D/239/2021",
+   "title": "A.M. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-77-d-219-2021-e-c-12-77-d-221-2021",
+   "symbol": "E/C.12/77/D/219/2021, E/C.12/77/D/221/2021",
+   "title": "L.D.S. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-77-d-216-2021-e-c-12-77-d-223-2021",
+   "symbol": "E/C.12/77/D/216/2021, E/C.12/77/D/223/2021",
+   "title": "Y.B.B. et al. v. Italy",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-77-d-115-2019-e-c-12-77-d-124-2019",
+   "symbol": "E/C.12/77/D/115/2019, E/C.12/77/D/124/2019",
+   "title": "S.C.D. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-75-d-144-2019-e-c-12-75-d-145-2019",
+   "symbol": "E/C.12/75/D/144/2019, E/C.12/75/D/145/2019",
+   "title": "K.H.S. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-75-d-136-2019-e-c-12-75-d-138-2019",
+   "symbol": "E/C.12/75/D/136/2019, E/C.12/75/D/138/2019",
+   "title": "M.H.T. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-75-d-126-2019-e-c-12-75-d-128-2019",
+   "symbol": "E/C.12/75/D/126/2019, E/C.12/75/D/128/2019",
+   "title": "R.L. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-75-d-119-2019-e-c-12-75-d-120-2019",
+   "symbol": "E/C.12/75/D/119/2019, E/C.12/75/D/120/2019",
+   "title": "M.H.M. et al. v. Spain",
+   "body": "Committee on Economic, Social and Cultural Rights"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "e-c-12-75-d-106-2019",
+   "symbol": "E/C.12/75/D/106/2019",
+   "title": "M.L. et al. v. Spain",
    "body": "Committee on Economic, Social and Cultural Rights"
   },
   {

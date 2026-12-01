@@ -3,8 +3,8 @@
   "builtAt": "2026-05-13T08:45:23+00:00",
   "scope": "all",
   "counts": {
-    "documents": 4446,
-    "paragraphs": 154895,
+    "documents": 4463,
+    "paragraphs": 154961,
     "shards": 41,
     "treaties": 8,
     "countries": 170,
@@ -16,15 +16,15 @@
   },
   "files": {
     "documents.json": {
-      "sha": "da513bb1e39aa30d",
-      "bytes": 21338587
+      "sha": "67d4bd351e944825",
+      "bytes": 21365772
     },
     "documents-lite.json": {
-      "sha": "bbe18dcef70cd114",
-      "bytes": 10620481
+      "sha": "be4407782ff70aa1",
+      "bytes": 10645252
     },
     "facets.json": {
-      "sha": "59ab8db515373343",
+      "sha": "f4d8760c1e81e793",
       "bytes": 9962
     },
     "shards/jur_CAT_1990-1994.json": {
@@ -238,10 +238,10 @@
       "paragraphs": 8743
     },
     "shards/jur_CESCR.json": {
-      "sha": "6bdec792d25f6952",
-      "bytes": 4548859,
-      "documents": 156,
-      "paragraphs": 4562
+      "sha": "1b100191768bcbbe",
+      "bytes": 4605572,
+      "documents": 173,
+      "paragraphs": 4628
     },
     "shards/jur_CESCR_unknown.json": {
       "sha": "24fc29ecb49f095a",
@@ -325,5 +325,5 @@
     ]
   },
   "diagnostics": [],
-  "note": "Incremental append (append_jur_docs.py): +159 decisions."
+  "note": "Incremental append (append_jur_docs.py): +17 decisions."
 }
