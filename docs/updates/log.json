@@ -1,7 +1,7 @@
 {
  "since": "2026-10-13",
- "builtAt": "2026-12-01T17:45:26+00:00",
- "added": 46,
+ "builtAt": "2026-12-01T17:59:14+00:00",
+ "added": 74,
  "entries": [
   {
    "date": "2026-12-01",
@@ -33,11 +33,263 @@
   {
    "date": "2026-12-01",
    "status": "added",
+   "type": "jur",
+   "docId": "crpd-c-31-d-69-2019",
+   "symbol": "CRPD/C/31/D/69/2019",
+   "title": "Esteban Ruiz Suárez v. Spain",
+   "body": "Committee on the Rights of Persons with Disabilities"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
    "type": "gc",
    "docId": "crc-c-gc-27",
    "symbol": "CRC/C/GC/27",
    "title": "General comment No. 27 (2026) on children’s right to access to justice and to an effective remedy",
    "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-99-d-161-2021",
+   "symbol": "CRC/C/99/D/161/2021",
+   "title": "A.S. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-98-d-153-2021",
+   "symbol": "CRC/C/98/D/153/2021",
+   "title": "A.M. and E.P. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-98-d-148-2021",
+   "symbol": "CRC/C/98/D/148/2021",
+   "title": "M.F. and L.B. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-97-d-172-2022",
+   "symbol": "CRC/C/97/D/172/2022",
+   "title": "M.E.V., S.E.V. and B.I.V. v. Finland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-96-d-169-2021",
+   "symbol": "CRC/C/96/D/169/2021",
+   "title": "H.H. v. Denmark",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-96-d-144-2021",
+   "symbol": "CRC/C/96/D/144/2021",
+   "title": "Anna Arganashvili (on behalf of M.L. et al.) v. Georgia",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-96-d-132-2020",
+   "symbol": "CRC/C/96/D/132/2020",
+   "title": "U.A. v. France",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-217-2023",
+   "symbol": "CRC/C/101/D/217/2023",
+   "title": "L.N. and E.B. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-216-2023",
+   "symbol": "CRC/C/101/D/216/2023",
+   "title": "A.B.I. and T.R. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-215-2023",
+   "symbol": "CRC/C/101/D/215/2023",
+   "title": "J.P.N. and S.N. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-200-2022",
+   "symbol": "CRC/C/101/D/200/2022",
+   "title": "G.N. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-193-2022",
+   "symbol": "CRC/C/101/D/193/2022",
+   "title": "Jas.K.B. et al. v. Czech Republic",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-146-2021",
+   "symbol": "CRC/C/101/D/146/2021",
+   "title": "A.B. v. Italy",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-97-2019",
+   "symbol": "CRC/C/100/D/97/2019",
+   "title": "N.M.I.A. and Nu.M.I.A. v. Denmark",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-205-2022",
+   "symbol": "CRC/C/100/D/205/2022",
+   "title": "C.M.V.G. v. Chile",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-189-2022",
+   "symbol": "CRC/C/100/D/189/2022",
+   "title": "M.J.K. v. France",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-163-2021",
+   "symbol": "CRC/C/100/D/163/2021",
+   "title": "J.S. and L.A. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-155-2021",
+   "symbol": "CRC/C/100/D/155/2021",
+   "title": "M.K. and F.H. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-100-d-149-2021",
+   "symbol": "CRC/C/100/D/149/2021",
+   "title": "C.B. et al. v. France",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cerd-c-118-d-68-2019",
+   "symbol": "CERD/C/118/D/68/2019",
+   "title": "Mohamad Shikh Mohamad and Fatima Cheik Omar v. Germany",
+   "body": "Committee on the Elimination of Racial Discrimination"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cerd-c-117-d-85-2023",
+   "symbol": "CERD/C/117/D/85/2023",
+   "title": "X, Y and Z v. Russian Federation",
+   "body": "Committee on the Elimination of Racial Discrimination"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "cerd-c-116-d-71-2020",
+   "symbol": "CERD/C/116/D/71/2020",
+   "title": "Senad Salim et al. v. North Macedonia",
+   "body": "Committee on the Elimination of Racial Discrimination"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ced-c-28-d-5-2021",
+   "symbol": "CED/C/28/D/5/2021",
+   "title": "Rosa Ramírez Barrios and Pedro Ramírez Barrios v. Mexico",
+   "body": "Committee on Enforced Disappearances"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-145-d-3268-2018",
+   "symbol": "CCPR/C/145/D/3268/2018",
+   "title": "Akmuhamed Baykhanov v. Turkmenistan",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-145-d-3167-2018",
+   "symbol": "CCPR/C/145/D/3167/2018",
+   "title": "Johan Lets Pretorius, Johan Pretorius and Wilhelm Pretorius v. South Africa",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-142-d-3157-2018",
+   "symbol": "CCPR/C/142/D/3157/2018",
+   "title": "Elnora Maksutova et al. v. Uzbekistan",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-142-d-3155-2018",
+   "symbol": "CCPR/C/142/D/3155/2018",
+   "title": "Ulyana Tsoy et al. v. Uzbekistan",
+   "body": "Human Rights Committee"
   },
   {
    "date": "2026-11-05",

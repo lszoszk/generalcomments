@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-01T17:45:26+00:00",
+  "builtAt": "2026-12-01T17:59:14+00:00",
   "feeds": [
     {
       "id": "all",
       "title": "UN Human Rights Database — new documents",
-      "documents": 6083,
+      "documents": 6111,
       "latest": "2026-12-01"
     },
     {
@@ -16,8 +16,8 @@
     {
       "id": "jur",
       "title": "UNHRDB — new treaty-body decisions",
-      "documents": 4259,
-      "latest": "2026-05-13"
+      "documents": 4287,
+      "latest": "2026-12-01"
     },
     {
       "id": "sp",
@@ -40,14 +40,14 @@
     {
       "id": "body-ccpr",
       "title": "UNHRDB — Human Rights Committee",
-      "documents": 2829,
-      "latest": "2026-04-30"
+      "documents": 2833,
+      "latest": "2026-12-01"
     },
     {
       "id": "body-ced",
       "title": "UNHRDB — Committee on Enforced Disappearances",
-      "documents": 9,
-      "latest": "2026-11-05"
+      "documents": 10,
+      "latest": "2026-12-01"
     },
     {
       "id": "body-cedaw",
@@ -58,8 +58,8 @@
     {
       "id": "body-cerd",
       "title": "UNHRDB — Committee on the Elimination of Racial Discrimination",
-      "documents": 96,
-      "latest": "2026-10-13"
+      "documents": 99,
+      "latest": "2026-12-01"
     },
     {
       "id": "body-cescr",
@@ -76,13 +76,13 @@
     {
       "id": "body-crc",
       "title": "UNHRDB — Committee on the Rights of the Child",
-      "documents": 177,
+      "documents": 196,
       "latest": "2026-12-01"
     },
     {
       "id": "body-crpd",
       "title": "UNHRDB — Committee on the Rights of Persons with Disabilities",
-      "documents": 105,
+      "documents": 106,
       "latest": "2026-12-01"
     },
     {
