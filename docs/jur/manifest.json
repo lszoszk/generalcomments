@@ -3,8 +3,8 @@
   "builtAt": "2026-05-13T08:45:23+00:00",
   "scope": "all",
   "counts": {
-    "documents": 4259,
-    "paragraphs": 149652,
+    "documents": 4287,
+    "paragraphs": 151352,
     "shards": 40,
     "treaties": 8,
     "countries": 170,
@@ -16,16 +16,16 @@
   },
   "files": {
     "documents.json": {
-      "sha": "e68a8089ea31e0c8",
-      "bytes": 21020858
+      "sha": "9ae8b982eff3569e",
+      "bytes": 21082458
     },
     "documents-lite.json": {
-      "sha": "5597529d699b85c4",
-      "bytes": 10325699
+      "sha": "1f970e7d38447aee",
+      "bytes": 10383323
     },
     "facets.json": {
-      "sha": "39570c2c4d435fab",
-      "bytes": 17125
+      "sha": "92a4729343c75bf8",
+      "bytes": 9959
     },
     "shards/jur_CAT_1990-1994.json": {
       "sha": "3338402f6cc8904c",
@@ -202,10 +202,10 @@
       "paragraphs": 13772
     },
     "shards/jur_CCPR_2018-2019.json": {
-      "sha": "f77ec5fc93808399",
-      "bytes": 9941410,
-      "documents": 186,
-      "paragraphs": 7586
+      "sha": "1d03fa4d49e608eb",
+      "bytes": 10155886,
+      "documents": 190,
+      "paragraphs": 7758
     },
     "shards/jur_CCPR_2020-2021.json": {
       "sha": "4c4351a975f3cd57",
@@ -250,10 +250,10 @@
       "paragraphs": 1
     },
     "shards/jur_CRC.json": {
-      "sha": "f82f58a21e15b086",
-      "bytes": 6463920,
-      "documents": 146,
-      "paragraphs": 5076
+      "sha": "de4161b48ee5f28c",
+      "bytes": 8100655,
+      "documents": 165,
+      "paragraphs": 6291
     },
     "shards/jur_CRC_unknown.json": {
       "sha": "d7a0e51401c96d24",
@@ -262,10 +262,10 @@
       "paragraphs": 115
     },
     "shards/jur_small_treaties.json": {
-      "sha": "ac1435b56122cbb2",
-      "bytes": 8399468,
-      "documents": 159,
-      "paragraphs": 6288
+      "sha": "9b26cff25cbbd797",
+      "bytes": 8828893,
+      "documents": 164,
+      "paragraphs": 6601
     }
   },
   "schema": {
@@ -318,5 +318,6 @@
       "outcome"
     ]
   },
-  "diagnostics": []
+  "diagnostics": [],
+  "note": "Incremental append (append_jur_docs.py): +28 decisions."
 }
