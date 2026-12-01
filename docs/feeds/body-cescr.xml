@@ -4,9 +4,27 @@
   <link href="https://lszoszk.github.io/generalcomments/" />
   <link rel="self" href="https://lszoszk.github.io/generalcomments/feeds/body-cescr.xml" />
   <id>https://lszoszk.github.io/generalcomments/feeds/body-cescr</id>
-  <updated>2026-05-13T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <author><name>UN Human Rights Database</name></author>
   <subtitle>Documents newly added to the paragraph-level corpus of UN treaty-body general comments, individual-communication decisions and Special Procedures thematic reports.</subtitle>
+  <entry>
+    <title>J.J.T.V. et al. v. Italy</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-79-d-246-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-79-d-246-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · E/C.12/79/D/246/2021 · Committee on Economic, Social and Cultural Rights · Italy · 2026</summary>
+  </entry>
+  <entry>
+    <title>A.R. et al. et al. v. Spain</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-79-d-209-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-79-d-209-2021</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · E/C.12/79/D/209/2021 · Committee on Economic, Social and Cultural Rights · Spain · 2026</summary>
+  </entry>
   <entry>
     <title>Follow-up report v. Spain</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-72-3" />
@@ -888,23 +906,5 @@
     <published>2026-05-08T00:00:00Z</published>
     <category term="jur" />
     <summary>Treaty-body decision · E/C.12/69/D/40/2018 · Committee on Economic, Social and Cultural Rights · Spain · 2018</summary>
-  </entry>
-  <entry>
-    <title>M.H. and I.M. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-69-d-36-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-69-d-36-2018</id>
-    <updated>2026-05-08T00:00:00Z</updated>
-    <published>2026-05-08T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · E/C.12/69/D/36/2018 · Committee on Economic, Social and Cultural Rights · Spain · 2018</summary>
-  </entry>
-  <entry>
-    <title>G.M.S. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/e-c-12-69-d-25-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/e-c-12-69-d-25-2018</id>
-    <updated>2026-05-08T00:00:00Z</updated>
-    <published>2026-05-08T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · E/C.12/69/D/25/2018 · Committee on Economic, Social and Cultural Rights · Spain · 2018</summary>
   </entry>
 </feed>

@@ -4,9 +4,27 @@
   <link href="https://lszoszk.github.io/generalcomments/" />
   <link rel="self" href="https://lszoszk.github.io/generalcomments/feeds/body-cedaw.xml" />
   <id>https://lszoszk.github.io/generalcomments/feeds/body-cedaw</id>
-  <updated>2026-05-12T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <author><name>UN Human Rights Database</name></author>
   <subtitle>Documents newly added to the paragraph-level corpus of UN treaty-body general comments, individual-communication decisions and Special Procedures thematic reports.</subtitle>
+  <entry>
+    <title>Z.G. and M.M. v. Sweden</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cedaw-c-89-d-224-2024" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cedaw-c-89-d-224-2024</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CEDAW/C/89/D/224/2024 · Committee on the Elimination of Discrimination against Women · Sweden · 2024</summary>
+  </entry>
+  <entry>
+    <title>F.M.A. v. Denmark</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/cedaw-c-89-d-147-2019" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/cedaw-c-89-d-147-2019</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CEDAW/C/89/D/147/2019 · Committee on the Elimination of Discrimination against Women · Denmark · 2024</summary>
+  </entry>
   <entry>
     <title>X v. Switzerland</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/cedaw-c-79-d-156-2020" />
@@ -888,23 +906,5 @@
     <published>2026-04-29T00:00:00Z</published>
     <category term="jur" />
     <summary>Treaty-body decision · CEDAW/C/70/D/76/2014 · Committee on the Elimination of Discrimination against Women · Denmark · 2018</summary>
-  </entry>
-  <entry>
-    <title>J.O. v. Switzerland</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/cedaw-c-70-d-115-2017" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/cedaw-c-70-d-115-2017</id>
-    <updated>2026-04-29T00:00:00Z</updated>
-    <published>2026-04-29T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CEDAW/C/70/D/115/2017 · Committee on the Elimination of Discrimination against Women · Switzerland · 2018</summary>
-  </entry>
-  <entry>
-    <title>H.S. v. Denmark</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/cedaw-c-70-d-113-2017" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/cedaw-c-70-d-113-2017</id>
-    <updated>2026-04-29T00:00:00Z</updated>
-    <published>2026-04-29T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CEDAW/C/70/D/113/2017 · Committee on the Elimination of Discrimination against Women · Denmark · 2018</summary>
   </entry>
 </feed>

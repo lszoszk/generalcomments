@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-01T17:59:14+00:00",
+  "builtAt": "2026-12-01T19:20:27+00:00",
   "feeds": [
     {
       "id": "all",
       "title": "UN Human Rights Database — new documents",
-      "documents": 6111,
+      "documents": 6270,
       "latest": "2026-12-01"
     },
     {
@@ -16,7 +16,7 @@
     {
       "id": "jur",
       "title": "UNHRDB — new treaty-body decisions",
-      "documents": 4287,
+      "documents": 4446,
       "latest": "2026-12-01"
     },
     {
@@ -28,8 +28,8 @@
     {
       "id": "body-cat",
       "title": "UNHRDB — Committee against Torture",
-      "documents": 838,
-      "latest": "2026-05-13"
+      "documents": 948,
+      "latest": "2026-12-01"
     },
     {
       "id": "body-cat-op",
@@ -40,7 +40,7 @@
     {
       "id": "body-ccpr",
       "title": "UNHRDB — Human Rights Committee",
-      "documents": 2833,
+      "documents": 2850,
       "latest": "2026-12-01"
     },
     {
@@ -52,20 +52,20 @@
     {
       "id": "body-cedaw",
       "title": "UNHRDB — Committee on the Elimination of Discrimination against Women",
-      "documents": 209,
-      "latest": "2026-05-12"
+      "documents": 211,
+      "latest": "2026-12-01"
     },
     {
       "id": "body-cerd",
       "title": "UNHRDB — Committee on the Elimination of Racial Discrimination",
-      "documents": 99,
+      "documents": 100,
       "latest": "2026-12-01"
     },
     {
       "id": "body-cescr",
       "title": "UNHRDB — Committee on Economic, Social and Cultural Rights",
-      "documents": 182,
-      "latest": "2026-05-13"
+      "documents": 184,
+      "latest": "2026-12-01"
     },
     {
       "id": "body-cmw",
@@ -76,7 +76,7 @@
     {
       "id": "body-crc",
       "title": "UNHRDB — Committee on the Rights of the Child",
-      "documents": 196,
+      "documents": 223,
       "latest": "2026-12-01"
     },
     {
