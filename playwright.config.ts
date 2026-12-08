@@ -43,6 +43,10 @@ export default defineConfig({
   retries: process.env.CI ? 2 : 1,
   workers: 1,
   reporter: process.env.CI ? 'github' : 'list',
+  // No git diff in the test metadata: a data PR that rewrites the one-line
+  // JSON shards produces a diff longer than Node's maximum string, and the
+  // run then dies before the first test ("RangeError: Invalid string length").
+  captureGitInfo: { commit: true, diff: false },
   // v19.19: raised from implicit 30 s to 60 s. The first test in each
   // browser project has to launch the browser cold; on this VM that
   // occasionally takes >30 s — the extra headroom prevents the P1
