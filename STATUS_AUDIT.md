@@ -1,6 +1,6 @@
 # General Comment status audit
 
-**Verified:** 13 July 2026  
+**Verified:** 13 July 2026 (CERD GR11 added 8 December 2026)  
 **Scope:** 187 General Comments and General Recommendations in the public UNHRDB catalogue
 
 ## Method
@@ -37,6 +37,7 @@ be run with `--check` in validation workflows.
 | HRC GC9 | HRC GC21 | [HRI/GEN/1/Rev.9 (Vol. I)](https://docs.un.org/en/HRI/GEN/1/Rev.9(Vol.I)) |
 | HRC GC10 | HRC GC34 | [CCPR/C/GC/34](https://docs.un.org/en/CCPR/C/GC/34) |
 | HRC GC13 | HRC GC32 | [CCPR/C/GC/32](https://docs.un.org/en/CCPR/C/GC/32) |
+| CERD GR11 | CERD GR30 | [CERD GR30, para. 39](https://docs.un.org/en/HRI/GEN/1/Rev.9%20%28Vol.%20II%29) (added 8 December 2026) |
 
 ## Other version relationships
 
@@ -50,6 +51,6 @@ be run with `--check` in validation workflows.
 
 ## Result
 
-The audited catalogue contains 13 `superseded`, 2 `revised`, 1 `corrected`,
-and 171 `final` records. `updatedBy` and `supplementedBy` are relationships on
+The audited catalogue contains 14 `superseded`, 2 `revised`, 1 `corrected`,
+and 176 `final` records (193 in all, December 2026). `updatedBy` and `supplementedBy` are relationships on
 otherwise current records and are not counted as supersessions.
