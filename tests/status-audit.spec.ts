@@ -15,18 +15,27 @@ test('S1. statusGraph · audited supersessions are complete and reciprocal', asy
   const expectedFinal = documents.filter((doc: any) => (doc.status ?? 'final') === 'final').length;
   expect(facets.statuses).toEqual([
     { value: 'final', count: expectedFinal },
-    { value: 'superseded', count: 13 },
+    { value: 'superseded', count: 14 },
     { value: 'revised', count: 2 },
     { value: 'corrected', count: 1 },
   ]);
 
   const superseded = documents.filter((doc: any) => doc.type === 'gc' && doc.status === 'superseded');
-  expect(superseded).toHaveLength(13);
+  expect(superseded).toHaveLength(14);
   for (const doc of superseded) {
     expect(doc.supersededBy, `${doc.docId} needs a replacement`).toBeTruthy();
     expect(doc.statusSource, `${doc.docId} needs official evidence`).toMatch(/^https:\/\/(?:[^/]+\.)?(?:ohchr|un)\.org\//);
-    expect(doc.statusVerifiedAt).toBe('2026-07-13');
+    // CERD GR11 was added in the December 2026 metadata audit; the rest date from July.
+    expect(doc.statusVerifiedAt).toBe(doc.docId === 'annotated-cerd-gr11-non-citizens' ? '2026-12-08' : '2026-07-13');
   }
+
+  // GR11 shares A/48/18 with GR12-GR17; only GR11 is replaced (by GR30, para. 39).
+  expect(byId.get('annotated-cerd-gr11-non-citizens')).toMatchObject({
+    status: 'superseded',
+    supersededBy: 'CERD/C/64/Misc.11/rev.3',
+  });
+  expect(byId.get('annotated-cerd-gr12-successorstates')).toMatchObject({ status: 'final' });
+  expect(byId.get('cerd-c-64-misc-11-rev-3')).toMatchObject({ supersedes: 'A/48/18 (general recommendation XI)' });
 
   // GC1 and GC2 share a report/page signature; only GC2 is superseded.
   expect(byId.get('annotated-ccpr-gc1-reporting-obligation')).toMatchObject({ status: 'final' });

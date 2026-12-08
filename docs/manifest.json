@@ -19,23 +19,23 @@
   },
   "files": {
     "corpus.json": {
-      "sha": "4bc7f0016ce7aed9",
-      "bytes": 8965728
+      "sha": "a97dc2229a4d7515",
+      "bytes": 8965860
     },
     "documents.json": {
-      "sha": "fcb21402fad3fc59",
-      "bytes": 1546900
+      "sha": "16b7c96931f37ce2",
+      "bytes": 1553013
     },
     "facets.json": {
-      "sha": "d50a701a580b84dd",
+      "sha": "6b15eebd6c1ce79f",
       "bytes": 14390
     },
     "citations/graph.json": {
-      "sha": "9948fbf144e05f89",
+      "sha": "53757395386812a6",
       "bytes": 3793041
     },
     "citations/index.json": {
-      "sha": "9e817fbe6be1c9dd",
+      "sha": "c31074a9444d0fc9",
       "bytes": 3575902
     },
     "corpus.es.json": {
