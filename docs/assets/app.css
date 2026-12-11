@@ -7324,3 +7324,12 @@ mark.ck ins { color: var(--status-good, #2f6b3a); text-decoration: none; font-st
 @media (max-width: 640px) {
   .update-log-row { grid-template-columns: 1fr; gap: 2px; }
 }
+
+/* Citation errata (December 2026 audit) */
+.docs-errata { margin: 0 0 22px; padding: 10px 14px; background: var(--garnet-soft); border-left: 3px solid var(--garnet); border-radius: 2px; font-family: var(--body); font-size: 14px; color: var(--ink-2); }
+.docs-errata p { margin: 4px 0 6px; }
+.docs-errata ul { margin: 0; padding-left: 18px; }
+.docs-errata li { margin: 2px 0; }
+.docs-errata-where { font-family: var(--mono); font-size: 12px; color: var(--garnet); }
+.docs-errata-copy { color: var(--ink-3); font-style: italic; }
+.docs-reader-para.has-errata { box-shadow: inset 3px 0 0 var(--garnet-edge); }
