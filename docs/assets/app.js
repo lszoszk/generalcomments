@@ -3092,12 +3092,11 @@ async function loadCitationErrata() {
   } catch (e) { _errataByDoc = new Map(); }
   return _errataByDoc;
 }
-async function paintCitationErrata(doc) {
-  const docId = doc && doc.docId;
+async function paintCitationErrata(doc, docId) {
   if (!docId) return;
   const map = await loadCitationErrata();
   const rows = map.get(docId);
-  if (!rows || !rows.length || state.docsReaderDocId !== docId) return;
+  if (!rows || !rows.length || state.docsActiveDocId !== docId) return;
   const host = document.getElementById('docs-reader-body');
   if (!host || host.querySelector('.docs-errata')) return;
   const where = r => ['para. ' + r.paragraph, r.footnote ? 'footnote ' + r.footnote : ''].filter(Boolean).join(', ');
@@ -3256,7 +3255,7 @@ async function openDocReader(docId, { paraId = null, fromUrl = false } = {}) {
   }
 
   paintDocReaderBody(doc, paraId);
-  paintCitationErrata(doc);
+  paintCitationErrata(doc, docId);
   paintDocDrawer(doc);
   syncLangControl();
   // Keep rail row in sync (highlight new active row).
