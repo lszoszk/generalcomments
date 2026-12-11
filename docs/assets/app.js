@@ -3068,6 +3068,60 @@ function renderRailCommittee(committee, list, type) {
 // (e.g. user clicks doc B before A's shard load resolves) bumps the
 // counter; A's continuation bails on its next runId check instead of
 // clobbering B's docsActive* state with stale data.
+// Citation errata (December 2026 audit): wrong references to general comments found in this
+// document, from https://lszoszk.github.io/treaty-body-citation-network/errors.html . The document text is
+// not changed; a note above it lists the errors and marks the paragraphs.
+const ERRATA_URL = '/treaty-body-citation-network/data/errors.json';
+let _errataByDoc = null;
+async function loadCitationErrata() {
+  if (_errataByDoc) return _errataByDoc;
+  // Only on the public site, where the audit is published alongside (same origin).
+  if (location.hostname !== 'lszoszk.github.io') return (_errataByDoc = new Map());
+  try {
+    const rows = await fetch(ERRATA_URL, { cache: 'no-cache' }).then(r => r.ok ? r.json() : []);
+    _errataByDoc = new Map();
+    for (const r of rows) {
+      if (!r.unhrdb) continue;
+      const u = new URL(r.unhrdb);
+      const docId = decodeURIComponent((u.hash.match(/#documents\/(.+)$/) || [])[1] || '');
+      if (!docId) continue;
+      r._paraId = u.searchParams.get('p');
+      if (!_errataByDoc.has(docId)) _errataByDoc.set(docId, []);
+      _errataByDoc.get(docId).push(r);
+    }
+  } catch (e) { _errataByDoc = new Map(); }
+  return _errataByDoc;
+}
+async function paintCitationErrata(doc) {
+  const docId = doc && doc.docId;
+  if (!docId) return;
+  const map = await loadCitationErrata();
+  const rows = map.get(docId);
+  if (!rows || !rows.length || state.docsReaderDocId !== docId) return;
+  const host = document.getElementById('docs-reader-body');
+  if (!host || host.querySelector('.docs-errata')) return;
+  const where = r => ['para. ' + r.paragraph, r.footnote ? 'footnote ' + r.footnote : ''].filter(Boolean).join(', ');
+  const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
+  const items = rows.map(r => {
+    const copy = r.status === 'copy of the database only';
+    const href = r._paraId ? `?p=${encodeURIComponent(r._paraId)}#documents/${encodeURIComponent(docId)}` : `#documents/${encodeURIComponent(docId)}`;
+    return `<li><a href="${escape(href)}" class="docs-errata-where">${escape(where(r))}</a>: ${escape(cap(r.problem))}${copy ? ' <span class="docs-errata-copy">(error of this database copy only; the official text reads correctly)</span>' : ''}${r.status === 'same defect' ? ' <span class="docs-errata-copy">(same error again)</span>' : ''}</li>`;
+  }).join('');
+  const box = document.createElement('aside');
+  box.className = 'docs-errata';
+  box.setAttribute('role', 'note');
+  box.innerHTML = `<div class="folio garnet">Citation errata</div>
+    <p>${rows.length === 1 ? 'One reference to a general comment in this document was found to be wrong' : rows.length + ' references to general comments in this document were found to be wrong'} by the <a href="https://lszoszk.github.io/treaty-body-citation-network/errors.html#q=${encodeURIComponent(doc.signature || docId)}" target="_blank" rel="noopener">citation audit of December 2026</a>. The text below is unchanged.</p>
+    <ul>${items}</ul>`;
+  const head = host.querySelector('.docs-reader-head');
+  if (head) head.after(box); else host.prepend(box);
+  for (const r of rows) {
+    if (!r._paraId) continue;
+    const el = host.querySelector(`.docs-reader-para[data-para-id="${CSS.escape(r._paraId)}"]`);
+    if (el) { el.classList.add('has-errata'); el.title = 'Citation errata: ' + cap(r.problem); }
+  }
+}
+
 async function openDocReader(docId, { paraId = null, fromUrl = false } = {}) {
   const runId = ++state.docsOpenRun;
   let doc = state.documents.get(docId);
@@ -3202,6 +3256,7 @@ async function openDocReader(docId, { paraId = null, fromUrl = false } = {}) {
   }
 
   paintDocReaderBody(doc, paraId);
+  paintCitationErrata(doc);
   paintDocDrawer(doc);
   syncLangControl();
   // Keep rail row in sync (highlight new active row).

@@ -156,7 +156,7 @@
 </script>
 
 <link rel="stylesheet" href="assets/tokens.css?v=20261201-edd85b0" />
-<link rel="stylesheet" href="assets/app.css?v=20261201-edd85b0" />
+<link rel="stylesheet" href="assets/app.css?v=20261211-errata" />
 
 <!-- Google Analytics 4 is loaded LAZILY, only after the visitor opts in
      via the consent banner — see initConsent()/loadAnalytics() in app.js.
@@ -272,6 +272,7 @@
       <a href="#documents">Documents</a>
       <a href="#workspace" id="workspace-nav-link">Workspace<span class="workspace-badge" id="workspace-badge" hidden></span></a>
       <a href="#check" id="check-nav-link" title="Paste a text: every UN citation is resolved, pinpoints checked, quotations compared with the source">Check</a>
+      <a href="https://lszoszk.github.io/treaty-body-citation-network/" id="citations-nav-link" title="Which general comments the treaty bodies rely on: citation network of ~25,700 references, and the references found to be wrong">Citations</a>
       <a href="#about">About</a>
       <button id="tour-launch" class="btn btn-ghost mast-tour-btn" type="button" title="Take a 30-second tour of the dashboard">
         Tour
@@ -1496,6 +1497,21 @@
           </details>
         </div>
 
+        <div class="about-block" id="about-errata">
+          <h3 class="folio">Citation network &amp; errata</h3>
+          <p class="serif">
+            The <a href="https://lszoszk.github.io/treaty-body-citation-network/" target="_blank" rel="noopener">Treaty Body Citation Network</a>
+            maps which general comments the treaty bodies rely on: about 25,700 references in the decisions,
+            general comments, concluding observations, UPR and Special Procedures documents of this database,
+            how comments cite one another across committees, and the citing decisions by State.
+            Every reference was also checked, and about 0.4 % turned out to be wrong (a wrong year, a comment
+            cited after it was replaced, a paragraph that does not exist, words attributed to the wrong comment):
+            see the <a href="https://lszoszk.github.io/treaty-body-citation-network/errors.html" target="_blank" rel="noopener">list of citation errors</a>.
+            The documents are not changed: where a document has such an error, the reader shows a
+            <em>Citation errata</em> note above its text.
+          </p>
+        </div>
+
         <div class="about-block">
           <h3 class="folio">How to cite</h3>
           <p class="serif">
@@ -1785,7 +1801,7 @@ ds = load_dataset(
 <div class="diff-tray" id="diff-tray" hidden></div>
 <div class="diff-modal" id="diff-modal" hidden></div>
 
-<script type="module" src="assets/app.js?v=20261201-edd85b0"></script>
+<script type="module" src="assets/app.js?v=20261211-errata"></script>
 <script src="assets/who.js?v=20261013" data-tool="unhrdb" data-endpoint="https://lszoszk.goatcounter.com/count" defer></script>
   <script src="assets/service-notice.js?v=20261022" charset="utf-8" data-app="UNHRDB"
           data-effect="Until access is restored, the parts of this site that depend on the server, such as search, are unavailable."
