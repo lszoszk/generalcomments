@@ -3069,9 +3069,9 @@ function renderRailCommittee(committee, list, type) {
 // counter; A's continuation bails on its next runId check instead of
 // clobbering B's docsActive* state with stale data.
 // Citation errata (December 2026 audit): wrong references to general comments found in this
-// document, from https://lszoszk.github.io/treaty-body-citation-audit/ . The document text is
+// document, from https://lszoszk.github.io/treaty-body-citation-network/errors.html . The document text is
 // not changed; a note above it lists the errors and marks the paragraphs.
-const ERRATA_URL = '/treaty-body-citation-audit/data/errors.json';
+const ERRATA_URL = '/treaty-body-citation-network/data/errors.json';
 let _errataByDoc = null;
 async function loadCitationErrata() {
   if (_errataByDoc) return _errataByDoc;
@@ -3109,7 +3109,7 @@ async function paintCitationErrata(doc) {
   box.className = 'docs-errata';
   box.setAttribute('role', 'note');
   box.innerHTML = `<div class="folio garnet">Citation errata</div>
-    <p>${rows.length === 1 ? 'One reference to a general comment in this document was found to be wrong' : rows.length + ' references to general comments in this document were found to be wrong'} by the <a href="https://lszoszk.github.io/treaty-body-citation-audit/#q=${encodeURIComponent(doc.signature || docId)}" target="_blank" rel="noopener">citation audit of December 2026</a>. The text below is unchanged.</p>
+    <p>${rows.length === 1 ? 'One reference to a general comment in this document was found to be wrong' : rows.length + ' references to general comments in this document were found to be wrong'} by the <a href="https://lszoszk.github.io/treaty-body-citation-network/errors.html#q=${encodeURIComponent(doc.signature || docId)}" target="_blank" rel="noopener">citation audit of December 2026</a>. The text below is unchanged.</p>
     <ul>${items}</ul>`;
   const head = host.querySelector('.docs-reader-head');
   if (head) head.after(box); else host.prepend(box);
