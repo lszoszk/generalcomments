@@ -3075,6 +3075,8 @@ const ERRATA_URL = '/treaty-body-citation-network/data/errors.json';
 let _errataByDoc = null;
 async function loadCitationErrata() {
   if (_errataByDoc) return _errataByDoc;
+  // Only on the public site, where the audit is published alongside (same origin).
+  if (location.hostname !== 'lszoszk.github.io') return (_errataByDoc = new Map());
   try {
     const rows = await fetch(ERRATA_URL, { cache: 'no-cache' }).then(r => r.ok ? r.json() : []);
     _errataByDoc = new Map();
