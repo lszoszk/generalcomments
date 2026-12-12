@@ -1896,7 +1896,7 @@ function paintMastFolio(m) {
   // footer build line and the (empty) search placeholder.
   const totParas = (m.counts.paragraphs + jurParas).toLocaleString();
   const totDocs = (m.counts.documents + jurDocs).toLocaleString();
-  $('#foot-version').textContent = `Build ${m.version} · ${m.builtAt.split('T')[0]} · ${totParas} ¶ · ${totDocs} docs`;
+  $('#foot-version').textContent = `Build ${m.version} · ${totParas} ¶ · ${totDocs} docs`;
   const q = $('#q');
   if (q) q.placeholder = `Search ${totParas} paragraphs across ${totDocs} UN documents…`;
   paintFreshnessCard(m);

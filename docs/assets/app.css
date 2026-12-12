@@ -3062,14 +3062,23 @@ body.is-resizing-dossier .dossier { pointer-events: none; }
    from 13→11 px, link font from 13→11 px. Recovers ~26 px of
    viewport for the results pane. The folio "BUILD …" + colophon
    line remains readable but stops eating premium real estate. */
+/* One line on desktop: nothing wraps. When the row is too wide, the build
+   line gives way first (ellipsis), then the affiliation; the other items
+   keep their width. Below 900px the row wraps again (see the media query). */
 .foot-inner {
   padding: 6px 40px;
   display: flex;
   align-items: center;
   gap: 10px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  overflow: hidden;
   font-size: 11px;
 }
+.foot-inner > * { flex-shrink: 0; }
+/* The huge weight keeps the affiliation's share of the shrink below a layout
+   unit while the build line still has width to give (no stray ellipsis). */
+#foot-version { flex-shrink: 100000; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .foot-link {
   font-size: 11px;
   font-style: italic;
@@ -3086,6 +3095,10 @@ body.is-resizing-dossier .dossier { pointer-events: none; }
   margin-left: auto;
   font-style: italic;
   color: var(--ink-3);
+  flex-shrink: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 /* v19.3: keep the report link visually identical to the GitHub link
    even though it's a <button>. */
@@ -5492,11 +5505,6 @@ body.is-corpus-loading #q { cursor: progress; }
     border-radius: 3px;
     color: var(--garnet);
   }
-  .mast-nav .nav-beta-badge {
-    margin-left: 0.15em;
-    padding: 0 0.25em;
-    font-size: 0.6rem;
-  }
   /* v19.61: hide the workspace counter pill on mobile — it could push
      the nav past the viewport when the count grows to 2+ digits, and
      the count is already visible inside the Workspace view itself. */
@@ -5515,7 +5523,7 @@ body.is-corpus-loading #q { cursor: progress; }
   }
   .searchbar { padding: 12px 20px; }
   .searchbar-inner { gap: 8px; flex-wrap: wrap; }
-  .foot-inner { padding: 8px 20px; font-size: 10px; }
+  .foot-inner { padding: 8px 20px; font-size: 10px; flex-wrap: wrap; white-space: normal; }
 
   /* v19.44-fix24: collapse the entire filter pane behind a single
      toggle on mobile. Researchers land → see results immediately
@@ -6322,27 +6330,7 @@ body[data-active-view="ask"] section[data-view="ask"] {
   line-height: 1.5;
 }
 
-/* BETA / experimental tagging.  Two surfaces:
-   1. nav badge next to "Ask" link — small inline pill
-   2. tab-level banner above the ask form — wider, more visible */
-.nav-beta-badge {
-  display: inline-block;
-  margin-left: 0.25em;
-  padding: 0.05em 0.3em;
-  background: var(--garnet, #9b1d1d);
-  color: var(--paper);   /* was hard-coded white; --garnet inverts to light in dark mode, so white-on-light failed contrast (audit Medium) */
-  font-family: var(--mono, monospace);
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0;
-  border-radius: 3px;
-  vertical-align: super;
-  line-height: 1.4;
-}
-.about-method-toc .nav-beta-badge,
-.about-method-summary-title .nav-beta-badge {
-  vertical-align: baseline;
-}
+/* Note banner above the ask form. */
 .ask-beta-banner {
   display: flex;
   align-items: flex-start;
@@ -6359,25 +6347,6 @@ body[data-active-view="ask"] section[data-view="ask"] {
   font-size: 0.86rem;
   line-height: 1.5;
   color: var(--ink);
-}
-.ask-beta-tag {
-  display: inline-block;
-  flex-shrink: 0;
-  padding: 0.18rem 0.55rem;
-  /* v19.56.14 (a11y audit): was #b8861f — white text on it gave only
-     3.24:1, below the WCAG AA 4.5:1 floor. Darkened the gold to
-     #8a6410 (white now ~5.4:1) — still recognisably the amber BETA
-     accent, just a shade deeper. The banner's 4px border-left accent
-     keeps the lighter #b8861f (non-text, no contrast requirement). */
-  background: #8a6410;
-  color: white;
-  font-family: var(--mono, monospace);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  border-radius: 3px;
-  white-space: nowrap;
-  margin-top: 0.1rem;
 }
 .ask-beta-text {
   flex-grow: 1;
