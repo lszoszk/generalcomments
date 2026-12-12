@@ -6330,8 +6330,8 @@ body[data-active-view="ask"] section[data-view="ask"] {
   line-height: 1.5;
 }
 
-/* BETA / experimental tagging: the badge on the Ask pipeline in About and the
-   tab-level banner above the ask form. */
+/* BETA badge on the Ask pipeline in About; below it, the note banner above
+   the ask form. */
 .nav-beta-badge {
   display: inline-block;
   margin-left: 0.25em;
@@ -6366,25 +6366,6 @@ body[data-active-view="ask"] section[data-view="ask"] {
   font-size: 0.86rem;
   line-height: 1.5;
   color: var(--ink);
-}
-.ask-beta-tag {
-  display: inline-block;
-  flex-shrink: 0;
-  padding: 0.18rem 0.55rem;
-  /* v19.56.14 (a11y audit): was #b8861f — white text on it gave only
-     3.24:1, below the WCAG AA 4.5:1 floor. Darkened the gold to
-     #8a6410 (white now ~5.4:1) — still recognisably the amber BETA
-     accent, just a shade deeper. The banner's 4px border-left accent
-     keeps the lighter #b8861f (non-text, no contrast requirement). */
-  background: #8a6410;
-  color: white;
-  font-family: var(--mono, monospace);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  border-radius: 3px;
-  white-space: nowrap;
-  margin-top: 0.1rem;
 }
 .ask-beta-text {
   flex-grow: 1;
