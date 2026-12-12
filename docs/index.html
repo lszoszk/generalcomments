@@ -155,8 +155,8 @@
 }
 </script>
 
-<link rel="stylesheet" href="assets/tokens.css?v=20261201-edd85b0" />
-<link rel="stylesheet" href="assets/app.css?v=20261211-errata" />
+<link rel="stylesheet" href="assets/tokens.css?v=20261212-461693b" />
+<link rel="stylesheet" href="assets/app.css?v=20261212-461693b" />
 
 <!-- Google Analytics 4 is loaded LAZILY, only after the visitor opts in
      via the consent banner — see initConsent()/loadAnalytics() in app.js.
@@ -748,10 +748,10 @@
   <div class="searchbar-inner">
     <span class="serif search-prompt">Ask<span class="garnet">.</span></span>
     <input id="ask-q" type="search" class="serif search-input"
-           placeholder="Ask in your own words — system surfaces matching paragraphs from General Comments."
-           aria-label="Ask General Comments — type your question"
+           placeholder="Ask in your own words: finds matching paragraphs in General Comments and case law."
+           aria-label="Ask in your own words: finds matching paragraphs in General Comments and case law"
            autocomplete="off" autocapitalize="off" spellcheck="false" />
-    <button id="ask-go" class="btn">Ask General Comments</button>
+    <button id="ask-go" class="btn">Ask</button>
   </div>
 </section>
 
@@ -798,8 +798,9 @@
   <span class="ask-beta-tag">BETA</span>
   <div class="ask-beta-text">
     <p>
-      Surfaces <strong>verbatim</strong> sentences from UN Treaty Body
-      General Comments using neural retrieval and
+      Surfaces <strong>verbatim</strong> paragraphs from UN Treaty Body
+      General Comments and, in a separate section, from the Committees' Views
+      and decisions on individual complaints, using neural retrieval and
       cross-encoder reranking. No language model writes or rewrites
       anything: <strong>returned paragraphs are verbatim from the Committees</strong> —
       no paraphrase, no AI-generated answer text, no hallucination.
@@ -808,7 +809,7 @@
     <p class="ask-beta-meta">
       Active development; quality gates cleared on a 30-question
       commentary-grounded eval (100% docHit@5, 81% paraHit@5,
-      <a href="#about" class="about-link">0.91 answerScore@1</a>). You
+      <a href="#about" class="about-link">0.91 answerScore@1</a>, measured on General Comments). You
       may still see wrong-treaty links or off-by-one paragraph matches
       — verify against the source GC before quoting. Need exact wording
       or Boolean operators? Use
@@ -829,7 +830,7 @@
   <summary>Advanced controls</summary>
   <div class="ask-controls">
     <label for="ask-limit">Top results:
-      <input id="ask-limit" type="number" min="1" max="50" step="1" value="10" />
+      <input id="ask-limit" type="number" min="1" max="50" step="1" value="15" />
     </label>
     <span class="ask-controls-hint">(1–50; rerank scores all 50 candidates regardless)</span>
   </div>
@@ -1801,7 +1802,7 @@ ds = load_dataset(
 <div class="diff-tray" id="diff-tray" hidden></div>
 <div class="diff-modal" id="diff-modal" hidden></div>
 
-<script type="module" src="assets/app.js?v=20261211-errata2"></script>
+<script type="module" src="assets/app.js?v=20261212-461693b"></script>
 <script src="assets/who.js?v=20261013" data-tool="unhrdb" data-endpoint="https://lszoszk.goatcounter.com/count" defer></script>
   <script src="assets/service-notice.js?v=20261022" charset="utf-8" data-app="UNHRDB"
           data-effect="Until access is restored, the parts of this site that depend on the server, such as search, are unavailable."

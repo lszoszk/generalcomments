@@ -15342,7 +15342,7 @@ function _askRenderWhyMatched(query, source, articleBoost) {
 function _askRenderSourceCards(data, userQuery, opts = {}) {
   const ret = data?.retrieval || {};
   const excludeIds = opts.excludeIds || null;
-  return (data?.sources || [])
+  const cards = (data?.sources || [])
     .filter(s => !excludeIds || !excludeIds.has(s.paraId))
     .map(s => {
       const m = s.match || {};
@@ -15380,7 +15380,58 @@ function _askRenderSourceCards(data, userQuery, opts = {}) {
           ${actions}
         </div>
       `;
-    }).join('');
+    });
+  return opts.asArray ? cards : cards.join('');
+}
+
+// Ask case law: outcome badge labels (classes .outcome-badge / .outcome-* are the Documents ones).
+const ASK_JUR_OUTCOME = {
+  violation_found: 'Violation', merits_no_violation: 'No violation', inadmissible: 'Inadmissible',
+  views: 'Views', decision: 'Decision',
+};
+// Ask case law: cards for the Views / decisions group. Same .ask-source structure and
+// action toolbar as the General Comment cards, plus .is-jur.
+function _askRenderJurCards(list) {
+  return (list || []).map(s => {
+    const m = s.match || {};
+    const band = askBandClass(m.bandLabel);
+    const outcome = ASK_JUR_OUTCOME[s.outcome]
+      ? `<span class="outcome-badge outcome-${askEscape(s.outcome)}">${askEscape(ASK_JUR_OUTCOME[s.outcome])}</span>` : '';
+    const where = [s.committee, s.year, s.country].filter(Boolean).map(askEscape).join(' · ');
+    const headBits = [s.headerText ? askEscape(s.headerText) : '', s.n ? `para. ${askEscape(s.n)}` : ''].filter(Boolean);
+    const head = headBits.length ? `<div class="ask-source-header">↳ ${headBits.join(' · ')}</div>` : '';
+    const opinion = s.role === 'opinion'
+      ? `<div class="ask-jur-opinion">Individual opinion: a member's view, not the Committee's</div>` : '';
+    const local = state.paragraphById?.get(s.paraId);
+    const text = local ? renderParagraphHtml(local.text, local.footnotes)
+      : (s.footnotes && s.footnotes.length) ? renderParagraphHtml(s.text || '', s.footnotes)
+      : askEscape(stripFnMarkers(s.text || ''));
+    const cite = [s.title, s.signature, s.year, s.n ? `para. ${s.n}` : '', s.role === 'opinion' ? 'individual opinion' : ''].filter(Boolean).join(', ');
+    return `
+      <div class="ask-source is-jur" data-kind="jur" data-role="${askEscape(s.role || '')}" data-cite="${askEscape(cite)}" data-para-id="${askEscape(s.paraId || '')}" data-doc-id="${askEscape(s.docId || '')}" tabindex="0" role="button" title="Open in dossier">
+        <div class="ask-source-meta">
+          <span class="ask-citation">${askEscape(s.signature || '')}</span>
+          <span>${where}</span>
+          ${outcome}
+          <span class="ask-score ask-score-${band}" title="Relevance band based on cross-encoder rerank">${askEscape(m.bandLabel || '')}</span>
+        </div>
+        <div class="ask-source-title">${askEscape(s.title || '')}</div>
+        ${head}
+        ${opinion}
+        <div class="ask-source-text">${text}</div>
+        ${_askRenderSourceActions({ ...s, type: 'jur' })}
+      </div>`;
+  });
+}
+
+// Ask case law: first 5 cards visible, the rest behind a toggle.
+const ASK_VISIBLE_CARDS = 5;
+function _askCardsWithMore(cards, moreLabel) {
+  const head = cards.slice(0, ASK_VISIBLE_CARDS).join('');
+  const rest = cards.slice(ASK_VISIBLE_CARDS);
+  if (!rest.length) return head;
+  return `${head}<div class="ask-more" hidden>${rest.join('')}</div>
+    <button type="button" class="ask-more-toggle" aria-expanded="false" data-more="${askEscape(moreLabel.replace('{n}', rest.length))}" data-less="Show fewer">${askEscape(moreLabel.replace('{n}', rest.length))}</button>`;
 }
 
 // v19.55.10: per-source action toolbar — Copy text, Cite (preferred
@@ -15563,7 +15614,7 @@ function renderAskResult(primaryData, counterData) {
 
   const userQuery = data.query || data.q || (document.getElementById('ask-q')?.value || '');
 
-  const sources = _askRenderSourceCards(data, userQuery);
+  const sources = _askCardsWithMore(_askRenderSourceCards(data, userQuery, { asArray: true }), 'Show {n} more from General Comments');
 
   // v19.55.10: source-context line above the verbatim answer.
   // ICCPR + ICESCR are "Covenants"; CRC, CEDAW, CRPD, CAT, CERD,
@@ -15605,7 +15656,7 @@ function renderAskResult(primaryData, counterData) {
     : askEscape(stripFnMarkers(data.answer || ''));
   const answer = data.answer
     ? `<div class="ask-answer">
-         <div class="ask-answer-title">Top match · verbatim</div>
+         <div class="ask-answer-title">Top match · verbatim · from General Comments</div>
          <div class="ask-answer-hint">First-ranked paragraph below. Read all sources for context — General Comments rarely give a single answer.</div>
          ${buildSourceContext(topSource)}
          <div class="ask-answer-body">${annotateTreatyText(answerHtml, topSource?.committee, topSource?.citedArticles)}</div>
@@ -15641,9 +15692,35 @@ function renderAskResult(primaryData, counterData) {
       </div>`;
   }
 
-  return `${answer}${meta}${hydeBlock}${
-    sources ? `<div class="ask-sources-title">Matching paragraphs</div>${sources}` : ''
-  }${counterBlock}${citedFooter}`;
+  // Ask case law: answer-basis notice + General Comments section + case-law section.
+  const basis = ret.answer_basis;
+  const notice = `<div class="ask-basis-note">Two kinds of source, searched separately for the same question. The top match is quoted verbatim from General Comments only; case law is not used for it. No AI-written answer.${
+    basis?.query_rewritten_by_ai ? ' An AI rewrote your question before both searches; the results themselves are verbatim.' : ''}</div>`;
+  const noticeHtml = basis ? notice
+    : `<div class="ask-basis-note">The top match is quoted verbatim from General Comments only. No AI-written answer.</div>`;
+  const gcSection = sources
+    ? `<section class="ask-group">
+         <h3 class="ask-group-title">General Comments <span class="ask-group-badge">General interpretation</span></h3>
+         <p class="ask-group-hint">How a treaty body reads a provision for all States parties. Not tied to one case.</p>
+         ${sources}
+       </section>` : '';
+  let jurSection = '';
+  const jur = data.jurisprudence;
+  if (jur) {
+    let body;
+    if (jur.available === false) body = 'Case law search is not available on this server yet.';
+    else if (jur.error) body = 'Case law search failed this time; the General Comments results above are not affected.';
+    else if (!(jur.sources || []).length) body = 'No matching case law for this question.';
+    else body = _askCardsWithMore(_askRenderJurCards(jur.sources), 'Show {n} more cases');
+    const isMsg = jur.available === false || jur.error || !(jur.sources || []).length;
+    jurSection = `<section class="ask-group ask-group-jur">
+         <h3 class="ask-group-title">Case law <span class="ask-group-badge ask-group-badge-jur">Individual complaints</span></h3>
+         <p class="ask-group-hint">The Committee's views in one complaint against one State party, on the facts of that case. They show how the treaty was applied; they are not a general rule. Only the Committee's own reasoning and members' individual opinions are searched, not the parties' submissions.</p>
+         ${isMsg ? `<div class="ask-jur-empty">${body}</div>` : body}
+       </section>`;
+  }
+
+  return `${noticeHtml}${answer}${meta}${hydeBlock}${gcSection}${counterBlock}${citedFooter}${jurSection}`;
 }
 
 // v19.57: animated, staged progress indicator for the Ask tab.
@@ -15757,8 +15834,8 @@ async function runAsk() {
   let timeoutId;
   try {
     const limitInput = document.getElementById('ask-limit');
-    let limit = parseInt(limitInput?.value || '10', 10);
-    if (!Number.isFinite(limit) || limit < 1) limit = 10;
+    let limit = parseInt(limitInput?.value || '15', 10);
+    if (!Number.isFinite(limit) || limit < 1) limit = 15;
     if (limit > 50) limit = 50;
     if (limitInput) limitInput.value = String(limit);
 
@@ -15782,6 +15859,7 @@ async function runAsk() {
     }
 
     const primaryUrl = buildUrl(q);
+    primaryUrl.searchParams.set('jur_limit', '10');   // Ask case law: not on the counter-evidence call
     // v19.55.3 P4 #12: counter-evidence call. Frontend query
     // expansion: the user's question is appended with qualifier-
     // flavoured terms so the embedding model retrieves paragraphs
@@ -15842,6 +15920,7 @@ async function runAsk() {
     // un-filtered candidate pool); only the visible row set narrows.
     if (primaryData) primaryData.sources = _askApplyClientFilters(primaryData.sources);
     if (counterData) counterData.sources = _askApplyClientFilters(counterData.sources);
+    if (primaryData?.jurisprudence?.sources) primaryData.jurisprudence.sources = _askApplyClientFilters(primaryData.jurisprudence.sources);
 
     // v19.55.10: trust API ordering. The backend now applies LLM-judge
     // as the final ranker (Phase 1) — its top picks may have voyage
@@ -15888,7 +15967,7 @@ async function runAsk() {
     if (_askInFlight === ctrl) _askInFlight = null;
     if (goBtn) {
       goBtn.disabled = false;
-      goBtn.textContent = goBtn.dataset.prevText || 'Ask General Comments';
+      goBtn.textContent = goBtn.dataset.prevText || 'Ask';
       delete goBtn.dataset.prevText;
     }
   }
@@ -16199,6 +16278,15 @@ function wireAskTab() {
       }
       // v19.55.10: per-source action toolbar — Copy / Cite / Bookmark / UN.
       // Each button does its own thing and must NOT also open the dossier.
+      const moreBtn = e.target.closest('.ask-more-toggle');
+      if (moreBtn) {
+        const box = moreBtn.previousElementSibling;
+        const open = box.hidden;   // currently hidden -> opening
+        box.hidden = !open;
+        moreBtn.setAttribute('aria-expanded', String(open));
+        moreBtn.textContent = open ? moreBtn.dataset.less : moreBtn.dataset.more;
+        return;
+      }
       const actBtn = e.target.closest('.ask-source-act');
       if (actBtn) {
         e.stopPropagation();
@@ -16225,6 +16313,27 @@ function wireAskTab() {
           return;
         }
         if (act === 'cite') {
+          const isJur = card?.dataset.kind === 'jur';
+          if (isJur && !state.paragraphById?.has(paraId)) {
+            // Ask case law: load the decision's shard first; fall back to a citation built from the card.
+            const jdoc = state.documents?.get(docId);
+            (async () => {
+              try { if (jdoc?.shardId) await loadJurShard(jdoc.shardId); } catch (_) { /* fall back below */ }
+              const jp = state.paragraphById?.get(paraId);
+              let cite = card.dataset.cite || '';
+              if (jp && jdoc && typeof CITE_FORMATS !== 'undefined') {
+                const fmt = CITE_FORMATS.find(f => f.key === getPrefCiteFmt()) || CITE_FORMATS[0];
+                cite = fmt.build(jdoc, jp);
+                // An opinion's paragraph numbers restart at 1: say whose text it is.
+                if (card.dataset.role === 'opinion') cite = cite.replace(/\.?\s*$/, ' (individual opinion).');
+              }
+              navigator.clipboard?.writeText(cite).then(
+                () => _flashAskAction(actBtn, '✓ Citation copied'),
+                () => _flashAskAction(actBtn, '✗ Copy failed', false)
+              );
+            })();
+            return;
+          }
           const para = state.paragraphById?.get(paraId);
           const doc  = state.documents?.get(docId);
           if (para && doc && typeof CITE_FORMATS !== 'undefined') {
@@ -16244,13 +16353,26 @@ function wireAskTab() {
             _flashAskAction(actBtn, '× cannot bookmark', false);
             return;
           }
-          const newState = bmToggle(paraId);
-          actBtn.classList.toggle('is-on', newState);
-          actBtn.textContent = `${newState ? '★' : '☆'} Bookmark`;
-          actBtn.title = newState
-            ? 'Remove bookmark from Workspace'
-            : 'Save paragraph to Workspace';
-          actBtn.setAttribute('aria-pressed', String(newState));
+          const doBookmark = () => {
+            const newState = bmToggle(paraId);
+            actBtn.classList.toggle('is-on', newState);
+            actBtn.textContent = `${newState ? '★' : '☆'} Bookmark`;
+            actBtn.title = newState
+              ? 'Remove bookmark from Workspace'
+              : 'Save paragraph to Workspace';
+            actBtn.setAttribute('aria-pressed', String(newState));
+          };
+          if (card?.dataset.kind === 'jur' && !state.paragraphById?.has(paraId)) {
+            // Ask case law: bmToggle needs the paragraph in memory, so load the decision's shard first.
+            const jdoc = state.documents?.get(docId);
+            (async () => {
+              try { if (jdoc?.shardId) await loadJurShard(jdoc.shardId); } catch (_) { /* reported below */ }
+              if (state.paragraphById?.has(paraId)) doBookmark();
+              else _flashAskAction(actBtn, '× cannot bookmark', false);
+            })();
+            return;
+          }
+          doBookmark();
           return;
         }
         if (act === 'dossier') {

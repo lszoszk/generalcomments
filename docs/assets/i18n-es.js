@@ -297,9 +297,10 @@ export default {
     '○ outside this database': '○ fuera de esta base',
 
     // ── Ask ──
-    'Ask General Comments': 'Preguntar a las observaciones generales',
-    'Ask General Comments — type your question': 'Preguntar a las observaciones generales: escriba su pregunta',
-    'Ask in your own words — system surfaces matching paragraphs from General Comments.': 'Pregunte con sus propias palabras: el sistema muestra los párrafos pertinentes de las observaciones generales.',
+    'Ask in your own words: finds matching paragraphs in General Comments and case law.':
+      'Pregunte con sus propias palabras: muestra los párrafos pertinentes de las observaciones generales y de la jurisprudencia.',
+    'Ask in your own words: finds matching paragraphs in General Comments and case law':
+      'Pregunte con sus propias palabras: muestra los párrafos pertinentes de las observaciones generales y de la jurisprudencia',
     'Ask is currently offline.': 'La función Preguntar no está disponible en este momento.',
     'Advanced controls': 'Opciones avanzadas',
     'Also surface counter-evidence': 'Mostrar también argumentos en contra',
@@ -311,8 +312,8 @@ export default {
     'Surfaces': 'Muestra',
     'returned paragraphs are verbatim from the Committees': 'los párrafos devueltos reproducen textualmente a los Comités',
     '— no paraphrase, no AI-generated answer text, no hallucination.': ': sin paráfrasis, sin respuestas generadas por IA, sin alucinaciones.',
-    'sentences from UN Treaty Body General Comments using neural retrieval and cross-encoder reranking. No language model writes or rewrites anything:':
-      'frases de las observaciones generales de los órganos de tratados de la ONU, halladas mediante búsqueda neuronal y reordenación (cross-encoder). Ningún modelo de lenguaje escribe ni reescribe nada:',
+    "paragraphs from UN Treaty Body General Comments and, in a separate section, from the Committees' Views and decisions on individual complaints, using neural retrieval and cross-encoder reranking. No language model writes or rewrites anything:":
+      'párrafos de las observaciones generales de los órganos de tratados de la ONU y, en una sección aparte, de los dictámenes y decisiones de los Comités sobre comunicaciones individuales, hallados mediante búsqueda neuronal y reordenación (cross-encoder). Ningún modelo de lenguaje escribe ni reescribe nada:',
     '— no paraphrase, no AI-generated answer text, no hallucination. Your question is sent to Voyage AI to be embedded and re-ranked.':
       ': sin paráfrasis, sin respuestas generadas por IA, sin alucinaciones. Su pregunta se envía a Voyage AI para su vectorización y reordenación.',
 
@@ -434,10 +435,29 @@ export default {
     'UNHRDB — new Special Procedures reports': 'UNHRDB: nuevos informes de procedimientos especiales',
     'UNHRDB — new treaty-body decisions': 'UNHRDB: nuevas decisiones de los órganos de tratados',
     'extra retrieval call': 'búsqueda adicional',
-    'Top match · verbatim': 'Mejor resultado · textual',
+    'Top match · verbatim · from General Comments': 'Mejor resultado · textual · de las observaciones generales',
     'First-ranked paragraph below. Read all sources for context — General Comments rarely give a single answer.':
       'Párrafo mejor clasificado; lea todas las fuentes para tener el contexto: las observaciones generales rara vez dan una única respuesta.',
-    'Matching paragraphs': 'Párrafos pertinentes',
+    // Ask: General Comments and case law as two groups
+    'Two kinds of source, searched separately for the same question. The top match is quoted verbatim from General Comments only; case law is not used for it. No AI-written answer.':
+      'Dos tipos de fuente, buscados por separado para la misma pregunta. El mejor resultado se cita textualmente solo de las observaciones generales; la jurisprudencia no se usa para él. Ninguna respuesta está escrita por IA.',
+    'Two kinds of source, searched separately for the same question. The top match is quoted verbatim from General Comments only; case law is not used for it. No AI-written answer. An AI rewrote your question before both searches; the results themselves are verbatim.':
+      'Dos tipos de fuente, buscados por separado para la misma pregunta. El mejor resultado se cita textualmente solo de las observaciones generales; la jurisprudencia no se usa para él. Ninguna respuesta está escrita por IA. Una IA reformuló su pregunta antes de ambas búsquedas; los resultados son textuales.',
+    'The top match is quoted verbatim from General Comments only. No AI-written answer.':
+      'El mejor resultado se cita textualmente solo de las observaciones generales. Ninguna respuesta está escrita por IA.',
+    'General interpretation': 'Interpretación general',
+    'How a treaty body reads a provision for all States parties. Not tied to one case.':
+      'Cómo interpreta un órgano de tratado una disposición para todos los Estados partes. No está ligada a un caso concreto.',
+    'Case law': 'Jurisprudencia',
+    'Individual complaints': 'Comunicaciones individuales',
+    "The Committee's views in one complaint against one State party, on the facts of that case. They show how the treaty was applied; they are not a general rule. Only the Committee's own reasoning and members' individual opinions are searched, not the parties' submissions.":
+      'El dictamen del Comité sobre una comunicación contra un Estado parte, a la luz de los hechos de ese caso. Muestra cómo se aplicó el tratado; no es una regla general. Solo se buscan los razonamientos del propio Comité y los votos particulares de sus miembros, no los escritos de las partes.',
+    "Individual opinion: a member's view, not the Committee's": 'Voto particular: la opinión de un miembro, no la del Comité',
+    'No matching case law for this question.': 'No hay jurisprudencia pertinente para esta pregunta.',
+    'Case law search is not available on this server yet.': 'La búsqueda de jurisprudencia aún no está disponible en este servidor.',
+    'Case law search failed this time; the General Comments results above are not affected.':
+      'La búsqueda de jurisprudencia ha fallado esta vez; los resultados de las observaciones generales no se ven afectados.',
+    'Show fewer': 'Mostrar menos',
     'Open in dossier': 'Abrir en la ficha',
     'superseded': 'sustituida',
     'Relevance band based on cross-encoder rerank': 'Nivel de relevancia según la reordenación del modelo',
@@ -527,5 +547,7 @@ export default {
     [/^Data updated (\d{1,2}) (\w{3}) (\d{4})( · \+(\d+) new)?$/, (m, d, mo, y, _x, n) =>
       `Datos actualizados: ${d} ${({ Jan: 'ene', Feb: 'feb', Mar: 'mar', Apr: 'abr', May: 'may', Jun: 'jun', Jul: 'jul', Aug: 'ago', Sep: 'sept', Oct: 'oct', Nov: 'nov', Dec: 'dic' })[mo] || mo} ${y}${n ? ` · +${n} nuevos` : ''}`],
     [/^Take a (\d+)-second tour of the dashboard$/, 'Visita guiada de $1 segundos'],
+    [/^Show (\d+) more from General Comments$/, 'Mostrar $1 más de las observaciones generales'],
+    [/^Show (\d+) more cases$/, 'Mostrar $1 casos más'],
   ],
 };
