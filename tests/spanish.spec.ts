@@ -107,7 +107,7 @@ test('ES7. askSpanish · Ask shows the official Spanish text of the returned par
   await page.locator('#ask-q').fill('¿Es absoluta la prohibición de la tortura?');
   await page.locator('#ask-go').click();
   await expect(page.locator('.ask-answer-body')).toContainText('El Comité recuerda', { timeout: 20_000 });
-  await expect(page.locator('.ask-answer-title')).toHaveText('Mejor resultado · textual');
+  await expect(page.locator('.ask-answer-title')).toHaveText('Mejor resultado · textual · de las observaciones generales');
   await expect(page.locator('.ask-source-text').first()).toContainText('El Comité recuerda');
   await page.locator('#lang-switch [data-lang="en"]').click();
   await expect(page.locator('.ask-answer-body')).toContainText('The Committee recalls that the prohibition of torture');

@@ -6595,6 +6595,51 @@ body[data-active-view="ask"] section[data-view="ask"] {
   color: var(--ink-4);
   margin-left: 0.3rem;
 }
+/* Ask case law: answer-basis notice, GC / case-law groups, show-more toggle. */
+.ask-basis-note {
+  margin: 1rem 1.5rem 0;
+  padding: 0.55rem 0.8rem;
+  font-size: 0.85rem; line-height: 1.5;
+  color: var(--ink-3);
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.ask-group { margin: 1.5rem 0 0; }
+.ask-group-title {
+  font-family: var(--display); font-weight: 700; font-size: 1.05rem;
+  margin: 0 1.5rem 0.2rem; color: var(--ink);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem;
+}
+.ask-group-badge {
+  font-family: var(--mono); font-size: 10px; font-weight: 400;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 2px 8px; border-radius: 3px;
+  color: var(--ink-3); background: var(--paper-2); border: 1px solid var(--rule);
+}
+.ask-group-badge-jur { color: var(--jur-tone); background: var(--jur-soft); border-color: var(--jur-tone); }
+.ask-group-hint {
+  font-size: 0.85rem; line-height: 1.5; color: var(--ink-3);
+  margin: 0 1.5rem 0.6rem; max-width: 56em;
+}
+.ask-group-jur { margin-top: 2rem; padding-top: 1rem; border-top: 2px solid var(--jur-tone); }
+.ask-source.is-jur { border-left: 3px solid var(--jur-tone); }
+.ask-jur-opinion {
+  display: inline-block; margin-top: 0.35rem;
+  font-size: 0.8rem; font-weight: 600;
+  color: var(--status-warn); background: var(--status-warn-soft);
+  border: 1px solid var(--status-warn-edge); border-radius: 3px;
+  padding: 2px 8px;
+}
+.ask-jur-empty { margin: 0.5rem 1.5rem; font-size: 0.9rem; color: var(--ink-3); }
+.ask-more-toggle {
+  display: block; margin: 0.6rem 1.5rem 0;
+  padding: 0.35rem 0.8rem; cursor: pointer;
+  font: inherit; font-size: 0.85rem; color: var(--ink);
+  background: transparent; border: 1px solid var(--rule); border-radius: 4px;
+}
+.ask-more-toggle:hover { border-color: var(--garnet); color: var(--garnet); }
+.ask-more[hidden] { display: none; }
 .ask-counter-section {
   margin: 2rem 1.5rem 0.5rem;
   padding-top: 1rem;
