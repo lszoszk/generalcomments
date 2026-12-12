@@ -18,8 +18,6 @@ export default {
     'About': 'Acerca de',
     'Tour': 'Visita guiada',
     'Toggle dark mode': 'Modo oscuro',
-    'experimental feature': 'función experimental',
-    'Experimental feature (beta)': 'Función experimental (beta)',
     'Paste a text: every UN citation is resolved, pinpoints checked, quotations compared with the source':
       'Pegue un texto: se resuelve cada cita de la ONU, se comprueban los párrafos citados y se cotejan las citas textuales con la fuente',
     'Take a 30-second tour of the dashboard': 'Visita guiada de 30 segundos',
