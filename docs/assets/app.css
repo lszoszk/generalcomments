@@ -6330,26 +6330,7 @@ body[data-active-view="ask"] section[data-view="ask"] {
   line-height: 1.5;
 }
 
-/* BETA badge on the Ask pipeline in About; below it, the note banner above
-   the ask form. */
-.nav-beta-badge {
-  display: inline-block;
-  margin-left: 0.25em;
-  padding: 0.05em 0.3em;
-  background: var(--garnet, #9b1d1d);
-  color: var(--paper);   /* was hard-coded white; --garnet inverts to light in dark mode, so white-on-light failed contrast (audit Medium) */
-  font-family: var(--mono, monospace);
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0;
-  border-radius: 3px;
-  vertical-align: super;
-  line-height: 1.4;
-}
-.about-method-toc .nav-beta-badge,
-.about-method-summary-title .nav-beta-badge {
-  vertical-align: baseline;
-}
+/* Note banner above the ask form. */
 .ask-beta-banner {
   display: flex;
   align-items: flex-start;
