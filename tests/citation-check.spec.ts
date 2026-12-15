@@ -80,7 +80,7 @@ test('C2. sampleStatuses · the sample text exercises every verdict', async ({ p
   await expect(rowFor('Communication No. 2348/2014')).toHaveClass(/ck-ok/);
   // Invented GC number and symbol.
   await expect(rowFor('General Comment No. 45')).toHaveClass(/ck-bad/);
-  await expect(rowFor('General Comment No. 45').locator('.ck-note')).toContainText('run up to No. 37');
+  await expect(rowFor('General Comment No. 45').locator('.ck-note')).toContainText(/run up to No\. \d+/);
   await expect(rowFor('CRC/C/GC/99')).toHaveClass(/ck-bad/);
   // CRC GC 25 ¶1 quotation is verbatim.
   const crc25 = rowFor('General Comment No. 25');

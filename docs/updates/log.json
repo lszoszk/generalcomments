@@ -1,8 +1,26 @@
 {
  "since": "2026-10-13",
- "builtAt": "2026-12-01T20:48:01+00:00",
- "added": 250,
+ "builtAt": "2026-12-15T18:08:08+00:00",
+ "added": 252,
  "entries": [
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "gc",
+   "docId": "cedaw-c-gc-41",
+   "symbol": "CEDAW/C/GC/41",
+   "title": "General recommendation No. 41 (2026) on dismantling gender stereotypes, prejudices and stigma and the unequal power relations that sustain them",
+   "body": "Committee on the Elimination of Discrimination against Women"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "gc",
+   "docId": "ccpr-c-gc-38",
+   "symbol": "CCPR/C/GC/38",
+   "title": "General comment No. 38 (2026) on the right to freedom of association (article 22)",
+   "body": "Human Rights Committee"
+  },
   {
    "date": "2026-12-01",
    "status": "added",
