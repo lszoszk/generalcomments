@@ -4,9 +4,45 @@
   <link href="https://lszoszk.github.io/generalcomments/" />
   <link rel="self" href="https://lszoszk.github.io/generalcomments/feeds/body-crc.xml" />
   <id>https://lszoszk.github.io/generalcomments/feeds/body-crc</id>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <author><name>UN Human Rights Database</name></author>
   <subtitle>Documents newly added to the paragraph-level corpus of UN treaty-body general comments, individual-communication decisions and Special Procedures thematic reports.</subtitle>
+  <entry>
+    <title>O.T., N.I. and A.T. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-185-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-185-2022</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <published>2026-12-15T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/101/D/185/2022 · Committee on the Rights of the Child · Finland · 2026</summary>
+  </entry>
+  <entry>
+    <title>K.I. v. Belgium</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-183-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-183-2022</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <published>2026-12-15T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/101/D/183/2022 · Committee on the Rights of the Child · Belgium · 2026</summary>
+  </entry>
+  <entry>
+    <title>K.M. v. Finland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-171-2022" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-171-2022</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <published>2026-12-15T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/101/D/171/2022 · Committee on the Rights of the Child · Finland · 2026</summary>
+  </entry>
+  <entry>
+    <title>S.A.H. et al. v. Switzerland</title>
+    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-166-2021" />
+    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-101-d-166-2021</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <published>2026-12-15T00:00:00Z</published>
+    <category term="jur" />
+    <summary>Treaty-body decision · CRC/C/101/D/166/2021 · Committee on the Rights of the Child · Switzerland · 2026</summary>
+  </entry>
   <entry>
     <title>General comment No. 27 (2026) on children’s right to access to justice and to an effective remedy</title>
     <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-gc-27" />
@@ -870,41 +906,5 @@
     <published>2026-05-12T00:00:00Z</published>
     <category term="jur" />
     <summary>Treaty-body decision · CRC/C/85/D/111/2020 · Committee on the Rights of the Child · Spain · 2020</summary>
-  </entry>
-  <entry>
-    <title>A.H.A. et al. v. Denmark</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-83-d-52-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-83-d-52-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/83/D/52/2018 · Committee on the Rights of the Child · Denmark · 2020</summary>
-  </entry>
-  <entry>
-    <title>Anna Arganashvilli v. Georgia</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-83-d-45-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-83-d-45-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/83/D/45/2018 · Committee on the Rights of the Child · Georgia · 2020</summary>
-  </entry>
-  <entry>
-    <title>M. I. M. v. Spain</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-82-d-54-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-82-d-54-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/82/D/54/2018 · Committee on the Rights of the Child · Spain · 2019</summary>
-  </entry>
-  <entry>
-    <title>Z.A.R.R. v. Denmark</title>
-    <link href="https://lszoszk.github.io/generalcomments/#documents/crc-c-82-d-43-2018" />
-    <id>https://lszoszk.github.io/generalcomments/#documents/crc-c-82-d-43-2018</id>
-    <updated>2026-05-12T00:00:00Z</updated>
-    <published>2026-05-12T00:00:00Z</published>
-    <category term="jur" />
-    <summary>Treaty-body decision · CRC/C/82/D/43/2018 · Committee on the Rights of the Child · Denmark · 2019</summary>
   </entry>
 </feed>

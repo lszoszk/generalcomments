@@ -3,8 +3,8 @@
   "builtAt": "2026-05-13T08:45:23+00:00",
   "scope": "all",
   "counts": {
-    "documents": 4463,
-    "paragraphs": 154961,
+    "documents": 4482,
+    "paragraphs": 155461,
     "shards": 41,
     "treaties": 8,
     "countries": 170,
@@ -16,16 +16,16 @@
   },
   "files": {
     "documents.json": {
-      "sha": "3c399e922d95fe27",
-      "bytes": 21368907
+      "sha": "6d7ab973f650db7b",
+      "bytes": 21404178
     },
     "documents-lite.json": {
-      "sha": "99a3a9adfd80d601",
-      "bytes": 10648387
+      "sha": "9e61b39fbcb743ef",
+      "bytes": 10681236
     },
     "facets.json": {
-      "sha": "f4d8760c1e81e793",
-      "bytes": 9962
+      "sha": "cb7ecf18e2f498bb",
+      "bytes": 9996
     },
     "shards/jur_CAT_1990-1994.json": {
       "sha": "3338402f6cc8904c",
@@ -202,40 +202,40 @@
       "paragraphs": 13817
     },
     "shards/jur_CCPR_2018-2019.json": {
-      "sha": "1e46d2547dcccc37",
-      "bytes": 10159514,
-      "documents": 191,
-      "paragraphs": 7762
+      "sha": "b04be0e26d702c3d",
+      "bytes": 10224196,
+      "documents": 193,
+      "paragraphs": 7818
     },
     "shards/jur_CCPR_2020-2021.json": {
-      "sha": "c99aa5f3e642a0b0",
-      "bytes": 2520334,
-      "documents": 105,
-      "paragraphs": 2058
+      "sha": "53e6e24b00c8a9ce",
+      "bytes": 2663217,
+      "documents": 106,
+      "paragraphs": 2153
     },
     "shards/jur_CCPR_2022-2023.json": {
-      "sha": "0fba4ed77f9127f6",
-      "bytes": 691125,
-      "documents": 53,
-      "paragraphs": 618
+      "sha": "d7fa4e7e0b192725",
+      "bytes": 745263,
+      "documents": 59,
+      "paragraphs": 675
     },
     "shards/jur_CCPR_2024-2025.json": {
-      "sha": "97927fbd73061874",
-      "bytes": 88899,
-      "documents": 10,
-      "paragraphs": 91
+      "sha": "64e51c094245c07f",
+      "bytes": 95291,
+      "documents": 12,
+      "paragraphs": 101
     },
     "shards/jur_CCPR_unknown.json": {
-      "sha": "9ce7553d4296896c",
-      "bytes": 1648906,
+      "sha": "60f563bbd623530a",
+      "bytes": 1649074,
       "documents": 36,
       "paragraphs": 1158
     },
     "shards/jur_CEDAW.json": {
-      "sha": "0dc00da075179047",
-      "bytes": 11121982,
-      "documents": 171,
-      "paragraphs": 8743
+      "sha": "4141a79369b48581",
+      "bytes": 11363021,
+      "documents": 175,
+      "paragraphs": 8920
     },
     "shards/jur_CESCR.json": {
       "sha": "672faab71f222130",
@@ -250,10 +250,10 @@
       "paragraphs": 1
     },
     "shards/jur_CRC.json": {
-      "sha": "f216e19423c3af94",
-      "bytes": 8691323,
-      "documents": 192,
-      "paragraphs": 6803
+      "sha": "f44bb1d0d53083a2",
+      "bytes": 8841235,
+      "documents": 196,
+      "paragraphs": 6908
     },
     "shards/jur_CRC_unknown.json": {
       "sha": "d7a0e51401c96d24",
@@ -325,5 +325,5 @@
     ]
   },
   "diagnostics": [],
-  "note": "Incremental append (append_jur_docs.py): +17 decisions."
+  "note": "Incremental append (append_jur_docs.py): +19 decisions."
 }

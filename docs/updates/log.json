@@ -1,8 +1,44 @@
 {
  "since": "2026-10-13",
- "builtAt": "2026-12-15T18:08:08+00:00",
- "added": 252,
+ "builtAt": "2026-12-15T18:23:43+00:00",
+ "added": 271,
  "entries": [
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-185-2022",
+   "symbol": "CRC/C/101/D/185/2022",
+   "title": "O.T., N.I. and A.T. v. Finland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-183-2022",
+   "symbol": "CRC/C/101/D/183/2022",
+   "title": "K.I. v. Belgium",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-171-2022",
+   "symbol": "CRC/C/101/D/171/2022",
+   "title": "K.M. v. Finland",
+   "body": "Committee on the Rights of the Child"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "crc-c-101-d-166-2021",
+   "symbol": "CRC/C/101/D/166/2021",
+   "title": "S.A.H. et al. v. Switzerland",
+   "body": "Committee on the Rights of the Child"
+  },
   {
    "date": "2026-12-15",
    "status": "added",
@@ -15,10 +51,145 @@
   {
    "date": "2026-12-15",
    "status": "added",
+   "type": "jur",
+   "docId": "cedaw-c-93-d-226-2024",
+   "symbol": "CEDAW/C/93/D/226/2024",
+   "title": "S.M. and Sh.M. v. Switzerland",
+   "body": "Committee on the Elimination of Discrimination against Women"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "cedaw-c-93-d-191-2022",
+   "symbol": "CEDAW/C/93/D/191/2022",
+   "title": "María Soledad Jarquín Edgar v. Mexico",
+   "body": "Committee on the Elimination of Discrimination against Women"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "cedaw-c-93-d-185-2022",
+   "symbol": "CEDAW/C/93/D/185/2022",
+   "title": "Khadija Benikabour Haddoudi v. Spain",
+   "body": "Committee on the Elimination of Discrimination against Women"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "cedaw-c-93-d-184-2022",
+   "symbol": "CEDAW/C/93/D/184/2022",
+   "title": "D.F. v. United Kingdom of Great Britain and Northern Ireland",
+   "body": "Committee on the Elimination of Discrimination against Women"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
    "type": "gc",
    "docId": "ccpr-c-gc-38",
    "symbol": "CCPR/C/GC/38",
    "title": "General comment No. 38 (2026) on the right to freedom of association (article 22)",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4816-2025",
+   "symbol": "CCPR/C/146/D/4816/2025",
+   "title": "A.P. v. Russian Federation",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4714-2024",
+   "symbol": "CCPR/C/146/D/4714/2024",
+   "title": "Y.M. v. Russian Federation",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4341-2023",
+   "symbol": "CCPR/C/146/D/4341/2023",
+   "title": "V.S. v. Russian Federation",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4322-2023",
+   "symbol": "CCPR/C/146/D/4322/2023",
+   "title": "D.M. v. Kyrgyzstan",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4276-2022",
+   "symbol": "CCPR/C/146/D/4276/2022",
+   "title": "A.R. v. Russian Federation",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4269-2022",
+   "symbol": "CCPR/C/146/D/4269/2022",
+   "title": "S v. Sweden",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4175-2022",
+   "symbol": "CCPR/C/146/D/4175/2022",
+   "title": "V.G. v. Russian Federation",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4142-2022",
+   "symbol": "CCPR/C/146/D/4142/2022",
+   "title": "M.-A.S. v. Guinea",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-3603-2019",
+   "symbol": "CCPR/C/146/D/3603/2019",
+   "title": "R.G. v. Tajikistan",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-3309-2019",
+   "symbol": "CCPR/C/146/D/3309/2019",
+   "title": "Omurbek Tekebaev v. Kyrgyzstan",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-143-d-4023-2021-4032-2021",
+   "symbol": "CCPR/C/143/D/4023/2021-4032/2021",
+   "title": "269 members of the K’iche’, Ixil and Kaqchikel Mayan Indigenous Peoples v. Guatemala",
    "body": "Human Rights Committee"
   },
   {
