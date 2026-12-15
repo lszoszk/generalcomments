@@ -1,17 +1,17 @@
 {
-  "builtAt": "2026-12-01T20:48:01+00:00",
+  "builtAt": "2026-12-15T18:08:08+00:00",
   "feeds": [
     {
       "id": "all",
       "title": "UN Human Rights Database — new documents",
-      "documents": 6287,
-      "latest": "2026-12-01"
+      "documents": 6289,
+      "latest": "2026-12-15"
     },
     {
       "id": "gc",
       "title": "UNHRDB — new General Comments and Recommendations",
-      "documents": 193,
-      "latest": "2026-12-01"
+      "documents": 195,
+      "latest": "2026-12-15"
     },
     {
       "id": "jur",
@@ -40,8 +40,8 @@
     {
       "id": "body-ccpr",
       "title": "UNHRDB — Human Rights Committee",
-      "documents": 2850,
-      "latest": "2026-12-01"
+      "documents": 2851,
+      "latest": "2026-12-15"
     },
     {
       "id": "body-ced",
@@ -52,8 +52,8 @@
     {
       "id": "body-cedaw",
       "title": "UNHRDB — Committee on the Elimination of Discrimination against Women",
-      "documents": 211,
-      "latest": "2026-12-01"
+      "documents": 212,
+      "latest": "2026-12-15"
     },
     {
       "id": "body-cerd",

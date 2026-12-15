@@ -1,11 +1,11 @@
 {
-  "version": "20261201",
-  "builtAt": "2026-12-01T17:40:22+00:00",
+  "version": "20261215",
+  "builtAt": "2026-12-15T18:05:09+00:00",
   "counts": {
-    "documents": 1824,
-    "paragraphs": 174137,
-    "gcDocuments": 193,
-    "gcParagraphs": 7724,
+    "documents": 1826,
+    "paragraphs": 174272,
+    "gcDocuments": 195,
+    "gcParagraphs": 7859,
     "spDocuments": 1631,
     "spParagraphs": 166413,
     "labels": 20,
@@ -14,34 +14,34 @@
       1960,
       2026
     ],
-    "gcParagraphsEs": 7422,
-    "gcDocumentsEs": 189
+    "gcParagraphsEs": 7570,
+    "gcDocumentsEs": 191
   },
   "files": {
     "corpus.json": {
-      "sha": "a97dc2229a4d7515",
-      "bytes": 8965860
+      "sha": "bba883079eab6f3f",
+      "bytes": 9158170
     },
     "documents.json": {
-      "sha": "bbe0975072bbc506",
-      "bytes": 1553013
+      "sha": "b362adec5f1ab839",
+      "bytes": 1556382
     },
     "facets.json": {
-      "sha": "6b15eebd6c1ce79f",
+      "sha": "8ead34b7575cb812",
       "bytes": 14390
     },
     "citations/graph.json": {
-      "sha": "53757395386812a6",
-      "bytes": 3793041
+      "sha": "70df1bd9c6f7089a",
+      "bytes": 3801580
     },
     "citations/index.json": {
-      "sha": "c31074a9444d0fc9",
-      "bytes": 3575902
+      "sha": "ba884cb87bed5b40",
+      "bytes": 3583164
     },
     "corpus.es.json": {
-      "sha": "98c0e9ed400baaab",
-      "bytes": 7846304
+      "sha": "fc04818d169b75d3",
+      "bytes": 8050037
     }
   },
-  "note": "Incremental append (append_gc_from_docx.py): +CRPD/C/GC/11."
+  "note": "Incremental append (append_gc_from_docx.py): +CEDAW/C/GC/41."
 }
