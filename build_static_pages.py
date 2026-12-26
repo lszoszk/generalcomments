@@ -272,7 +272,7 @@ if(navigator.doNotTrack!=="1"&&window.doNotTrack!=="1"&&!navigator.webdriver&&lo
 {f'<section class="links"><h2>Cited in UNHRDB by</h2><ul>{cited_by}</ul></section>' if cited_by else ''}
 {f'<section class="links"><h2>Cites</h2><ul>{cites_out}</ul></section>' if cites_out else ''}
 </main>
-<footer>Text: United Nations, reproduced from {esc(symbol)} as published; check the official text before relying on it. Database: Szoszkiewicz &amp; Kowalska, <a href="{DOI}">UNHRDB — UN Human Rights Database</a> (Zenodo), CC BY-NC-SA 4.0. Page views are counted with cookie-free <a href="https://www.goatcounter.com/">GoatCounter</a>.</footer>
+<footer>Text: United Nations, reproduced from {esc(symbol)} as published; check the official text before relying on it. Database: Szoszkiewicz &amp; Kowalska, <a href="{DOI}">UNHRDB — UN Human Rights Database</a> (Zenodo), CC BY-NC-SA 4.0. Page views are counted with cookie-free <a href="https://www.goatcounter.com/">GoatCounter</a>.<br>Part of <a href="https://lszoszk.github.io/humanrights/">Human Rights Law as Data</a>, together with <a href="https://lszoszk.github.io/UnitedNations_recommendations/">UHRI+</a> (UN recommendations), <a href="https://lszoszk.github.io/hrc-voting/">HRC Voting</a>, <a href="https://lszoszk.github.io/travaux-preparatoires/">UN Travaux Préparatoires</a>, <a href="https://lszoszk.github.io/ECHR-Dashboard/">HUDOC Researcher</a> and <a href="https://lszoszk.github.io/african-charter-researcher/">African Charter Researcher</a>.</footer>
 </body></html>
 """
     return page, "\n".join(md) + "\n"
@@ -322,7 +322,7 @@ def index_page(docs, have):
 <title>All documents · UN Human Rights Database (UNHRDB)</title>
 <meta name="description" content="Every document in the UN Human Rights Database: Treaty Body General Comments, treaty-body decisions and Special Procedures reports, each with its full paragraph-level text.">
 <link rel="canonical" href="{SITE}d/"><link rel="stylesheet" href="static.css"></head><body>
-<header class="top"><a class="brand" href="{SITE}">UNHRDB</a> › All documents</header><main><h1>All documents</h1>{''.join(parts)}</main></body></html>
+<header class="top"><a class="brand" href="{SITE}">UNHRDB</a> › All documents</header><main><h1>All documents</h1>{''.join(parts)}</main><footer>Part of <a href="https://lszoszk.github.io/humanrights/">Human Rights Law as Data</a>, together with <a href="https://lszoszk.github.io/UnitedNations_recommendations/">UHRI+</a> (UN recommendations), <a href="https://lszoszk.github.io/hrc-voting/">HRC Voting</a>, <a href="https://lszoszk.github.io/travaux-preparatoires/">UN Travaux Préparatoires</a>, <a href="https://lszoszk.github.io/ECHR-Dashboard/">HUDOC Researcher</a> and <a href="https://lszoszk.github.io/african-charter-researcher/">African Charter Researcher</a>.</footer></body></html>
 """
 
 
