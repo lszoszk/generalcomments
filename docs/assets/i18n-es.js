@@ -258,6 +258,7 @@ export default {
     'Print or save as PDF — the document alone, footnotes at the end': 'Imprimir o guardar como PDF: solo el documento, con las notas al final',
     'Every document as a plain page, without the search interface': 'Cada documento como página simple, sin la interfaz de búsqueda',
     'All documents': 'Todos los documentos',
+    'Other tools': 'Otras herramientas',
     'This document supplements': 'Este documento complementa',
 
     // ── Workspace ──
