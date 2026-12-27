@@ -23,6 +23,8 @@
      style="…" attributes for layout tweaks; tighten to a hash list if
      those migrate to classes. connect-src covers the unhrdb-api VM,
      GA4, GoatCounter and GitHub.
+     img-src and media-src name lszoszk.github.io for the film in About:
+     the same origin as 'self' on the live site, another one on localhost.
      frame-ancestors is omitted (it's ignored in <meta> CSP, only
      works as an HTTP header — set on the deploy if clickjacking is a
      concern). -->
@@ -36,7 +38,8 @@
     'sha256-oEt6+K3ebdUcKakq19sHrCp7ZQBJnobiuqfhiDcpct4=';
   style-src 'self' 'unsafe-inline';
   font-src 'self';
-  img-src 'self' data: https://lszoszk.goatcounter.com;
+  img-src 'self' data: https://lszoszk.goatcounter.com https://lszoszk.github.io;
+  media-src 'self' https://lszoszk.github.io;
   connect-src 'self'
     https://150.254.115.204
     http://localhost:8767
