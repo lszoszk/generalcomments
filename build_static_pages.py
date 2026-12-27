@@ -45,6 +45,116 @@ COLLECTION = {
 }
 
 
+# Committee, its name in Spanish, the treaty it interprets (for titles and descriptions)
+COMMITTEE = {
+    "CCPR": ("Human Rights Committee", "Comité de Derechos Humanos", "ICCPR"),
+    "CESCR": ("Committee on Economic, Social and Cultural Rights", "Comité de Derechos Económicos, Sociales y Culturales", "ICESCR"),
+    "CEDAW": ("Committee on the Elimination of Discrimination against Women", "Comité para la Eliminación de la Discriminación contra la Mujer", "CEDAW"),
+    "CERD": ("Committee on the Elimination of Racial Discrimination", "Comité para la Eliminación de la Discriminación Racial", "ICERD"),
+    "CAT": ("Committee against Torture", "Comité contra la Tortura", "CAT"),
+    "CAT-OP": ("Subcommittee on Prevention of Torture", "Subcomité para la Prevención de la Tortura", "OPCAT"),
+    "CRC": ("Committee on the Rights of the Child", "Comité de los Derechos del Niño", "CRC"),
+    "CRPD": ("Committee on the Rights of Persons with Disabilities", "Comité sobre los Derechos de las Personas con Discapacidad", "CRPD"),
+    "CMW": ("Committee on Migrant Workers", "Comité de Trabajadores Migratorios", "ICRMW"),
+    "CED": ("Committee on Enforced Disappearances", "Comité contra la Desaparición Forzada", "ICPPED"),
+}
+
+# General comments whose name in documents.json is not in the usual form, is misspelt or too long for a title
+GC_TITLE = {
+    "a-53-44": "General Comment No. 1 on the implementation of article 3 in the context of article 22 (CAT)",
+    "cat-c-gc-4": "General Comment No. 4 on the implementation of article 3 in the context of article 22 (CAT)",
+    "cat-op-gc-1": "General Comment No. 1 on places of deprivation of liberty (OPCAT art. 4)",
+    "ccpr-c-21-rev-1-add-6": "General Comment No. 24 on reservations to the Covenant and its Optional Protocols (ICCPR)",
+    "ccpr-c-21-rev-1-add-7": "General Comment No. 25: Participation in public affairs, voting rights and equal access to public service (ICCPR art. 25)",
+    "ccpr-c-21-rev-1-add-8-rev-1": "General Comment No. 26 on the continuity of obligations (ICCPR)",
+    "ccpr-c-21-rev-1-add-12": "General Comment No. 30: Reporting obligations of States parties (ICCPR art. 40)",
+    "ccpr-c-21-rev-1-add-13": "General Comment No. 31: The nature of the general legal obligation imposed on States parties (ICCPR art. 2)",
+    "ccpr-c-gc-33": "General Comment No. 33: Obligations of States parties under the Optional Protocol (ICCPR)",
+    "ccpr-c-gc-35": "General Comment No. 35: Liberty and security of person (ICCPR art. 9)",
+    "annotated-cedaw-gr10-tenth-anniversary": "General Recommendation No. 10: Tenth anniversary of the adoption of the Convention (CEDAW)",
+    "annotated-cedaw-gr15-aids": "General Recommendation No. 15: Avoidance of discrimination against women in national strategies for the prevention and control of AIDS (CEDAW)",
+    "annotated-cedaw-gr17-measurement": "General Recommendation No. 17: Measurement and quantification of the unremunerated domestic activities of women (CEDAW)",
+    "a-59-38": "General Recommendation No. 25: Temporary special measures (CEDAW art. 4)",
+    "cedaw-c-gc-28": "General Recommendation No. 28 on the core obligations of States parties (CEDAW art. 2)",
+    "cedaw-c-gc-29": "General Recommendation No. 29 on the economic consequences of marriage, family relations and their dissolution (CEDAW art. 16)",
+    "cedaw-c-gc-30-add-1": "General Recommendation No. 30, Addendum: Women, peace and security (CEDAW)",
+    "cedaw-c-gc-37": "General Recommendation No. 37 on gender-related dimensions of disaster risk reduction in the context of climate change (CEDAW)",
+    "cedaw-c-gc-40": "General Recommendation No. 40 on equal and inclusive representation of women in decision-making systems (CEDAW)",
+    "cedaw-c-gc-41": "General Recommendation No. 41 on dismantling gender stereotypes, prejudices and stigma (CEDAW)",
+    "cedaw-c-gc-31-rev-1-crc-c-gc-18-rev-1": "Joint General Recommendation No. 31 (CEDAW) and General Comment No. 18 (CRC) on harmful practices",
+    "a-45-18": "General Recommendation No. 8 on the interpretation and application of article 1, paragraphs 1 and 4 (ICERD)",
+    "annotated-cerd-gr12-successorstates": "General Recommendation No. 12 on successor States (ICERD)",
+    "annotated-cerd-gr14-non-discrimination": "General Recommendation No. 14 on article 1, paragraph 1, of the Convention (ICERD)",
+    "annotated-cerd-gr28-followup-conference": "General Recommendation No. 28 on the follow-up to the World Conference against Racism (ICERD)",
+    "a-60-18": "General Recommendation No. 31 on the prevention of racial discrimination in the criminal justice system (ICERD)",
+    "cerd-c-gc-32": "General Recommendation No. 32: The meaning and scope of special measures (ICERD)",
+    "cerd-c-gc-40": "General Recommendation No. 40 on reparatory justice for colonialism, the transatlantic trafficking in enslaved Africans and chattel slavery (ICERD)",
+    "cmw-c-gc-5": "General Comment No. 5 on migrants’ rights to liberty and freedom from arbitrary detention (ICRMW)",
+    "cmw-c-gc-6": "General Comment No. 6 on the convergent protection of migrant workers and the Global Compact for Migration (ICRMW)",
+    "cmw-c-gc-7-cerd-c-gc-38": "Joint General Comment No. 7 (CMW) and General Recommendation No. 38 (CERD): General guidelines on xenophobia towards migrants",
+    "cmw-c-gc-8-cerd-c-gc-39": "Joint General Comment No. 8 (CMW) and General Recommendation No. 39 (CERD): Thematic guidelines on xenophobia towards migrants",
+    "crc-c-gc-22-cmw-c-gc-3": "Joint General Comment No. 22 (CRC) and No. 3 (CMW) on the human rights of children in international migration: General principles",
+    "crc-c-gc-23-cmw-c-gc-4": "Joint General Comment No. 23 (CRC) and No. 4 (CMW) on the human rights of children in international migration: State obligations",
+    "crc-gc-2001-1": "General Comment No. 1: The aims of education (CRC art. 29)",
+    "crc-gc-2002-2": "General Comment No. 2: The role of independent national human rights institutions (CRC)",
+    "crc-gc-2003-3": "General Comment No. 3: HIV/AIDS and the rights of the child (CRC)",
+    "crc-gc-2003-4": "General Comment No. 4: Adolescent health and development (CRC)",
+    "crc-gc-2003-5": "General Comment No. 5: General measures of implementation of the Convention (CRC)",
+    "crc-gc-2005-6": "General Comment No. 6: Treatment of unaccompanied and separated children outside their country of origin (CRC)",
+    "crc-c-gc-8": "General Comment No. 8: The right of the child to protection from corporal punishment (CRC)",
+    "crpd-c-gc-7": "General Comment No. 7 on the participation of persons with disabilities through their representative organizations (CRPD)",
+    "crpd-c-gc-9": "General Comment No. 9 on the obligations of States Parties in situations of risk (CRPD art. 11)",
+    "crpd-c-gc-10": "General Comment No. 10: Addressing the impacts of situations of risk (CRPD art. 11)",
+    "crpd-c-gc-11": "General Comment No. 11 on the participation of persons with disabilities in political and public life (CRPD art. 29)",
+    "e-c-12-1998-25": "General Comment No. 10: The role of national human rights institutions (ICESCR)",
+    "e-c-12-2000-4": "General Comment No. 14: The right to the highest attainable standard of health (ICESCR art. 12)",
+    "e-c-12-2002-11": "General Comment No. 15: The right to water (ICESCR arts. 11 and 12)",
+    "e-c-12-gc-17": "General Comment No. 17: The right of authors to the protection of their moral and material interests (ICESCR art. 15)",
+    "e-c-12-gc-18": "General Comment No. 18: The right to work (ICESCR art. 6)",
+    "e-c-12-gc-24": "General Comment No. 24 on State obligations in the context of business activities (ICESCR)",
+    "e-c-12-gc-25": "General Comment No. 25 on science and economic, social and cultural rights (ICESCR art. 15)",
+    "e-c-12-gc-26": "General Comment No. 26 on land and economic, social and cultural rights (ICESCR)",
+    "e-c-12-gc-27": "General Comment No. 27 on the environmental dimension of sustainable development (ICESCR)",
+    "e-1998-22": "General Comment No. 7: The right to adequate housing: Forced evictions (ICESCR art. 11)",
+}
+
+# The mandates of the Special Procedures in words, where the label in the data is too short
+MANDATE = {
+    "SR Contemporary Slavery": "contemporary forms of slavery",
+    "SR Development": "the right to development",
+    "SR Disability": "the rights of persons with disabilities",
+    "SR Education": "the right to education",
+    "SR Environment": "human rights and the environment",
+    "SR Executions": "extrajudicial, summary or arbitrary executions",
+    "SR Food": "the right to food",
+    "SR Health": "the right to health",
+    "SR Independence of Judges and Lawyers": "the independence of judges and lawyers",
+    "SR Indigenous Peoples": "the rights of Indigenous Peoples",
+    "SR Migrants": "the human rights of migrants",
+    "SR Privacy": "the right to privacy",
+    "SR Sale of Children": "the sale and sexual exploitation of children",
+    "SR Trafficking": "trafficking in persons",
+    "SR Truth Justice and Reparation": "truth, justice and reparation",
+    "SR Water and Sanitation": "the human rights to water and sanitation",
+    "WG African Descent": "People of African Descent",
+    "WG Peasants": "the Rights of Peasants",
+}
+# Holders whose office had another name, with the last year of their reports under it (or one document)
+FORMER_OFFICE = {
+    ("SR Cultural Rights", "Farida Shaheed"): ("Independent Expert", 2011),
+    ("SR Environment", "John H. Knox"): ("Independent Expert", 2015),
+    ("SR Human Rights Defenders", "Hina Jilani"): ("Special Representative of the Secretary-General", 2008),
+    ("SR Internally Displaced Persons", "Walter Kälin"): ("Representative of the Secretary-General", 2010),
+    ("SR Minority Issues", "Gay McDougall"): ("Independent Expert", 2011),
+    ("SR Minority Issues", "Rita Izsák-Ndiaye"): ("Independent Expert", 2013),
+    ("SR Water and Sanitation", "Catarina de Albuquerque"): ("Independent Expert", 2010),
+    "a-hrc-25-56": ("Independent Expert", 2014),
+}
+
+# The last date on which all the pages changed (set it when a change is published), for the sitemap
+PAGES_CHANGED = "2026-12-27"
+
+
 def esc(s) -> str:
     return html.escape(str(s or ""), quote=True)
 
@@ -112,6 +222,124 @@ def doc_meta(d):
     return kind, symbol, name, date, body
 
 
+def clip(s, n) -> str:
+    """The text on one line, cut at a word when longer than n characters."""
+    s = re.sub(r"\s+", " ", html.unescape(str(s or ""))).strip()
+    return s if len(s) <= n else s[:n].rsplit(" ", 1)[0].rstrip(" ,;:–—(") + "…"
+
+
+def doc_year(d) -> str:
+    """The year of the document. For a decision `year` is the year the communication
+    was registered, so the year of adoption is used (or none)."""
+    if d.get("type") != "jur":
+        return str(d.get("year") or "")
+    m = re.search(r"\d{4}", f"{d.get('adoptionYear') or ''} {d.get('adoptionDate') or ''}")
+    return m[0] if m else ""
+
+
+def gc_title(d) -> str:
+    """“General Comment No. 36: Right to life (ICCPR art. 6)” from the name in documents.json."""
+    treaty = COMMITTEE[d["committee"]][2]
+    if d["docId"] in GC_TITLE:
+        return GC_TITLE[d["docId"]]
+    m = re.match(r"General (comment|recommendation) No\. ?0?(\d+)(?: \([^)]*\d{4}\))?[:,]?\s*(.*)", clip(d["name"], 999), re.I)
+    if not m:
+        return f"{clip(d['name'], 110)} ({treaty})"  # a new comment with an unusual name still gets a page
+    label, topic, art = f"General {m[1].capitalize()} No. {m[2]}", m[3], ""
+    a = re.match(r"article (\d+)(?: of the Convention)?(?:: (.+)| \((.+)\))$", topic, re.I)
+    b = re.match(r"(.+?) \(art(?:icle|\.) ?(\d+)[^()]*(?:\(\d\)[^()]*)?\)$", topic, re.I)
+    if a:
+        art, topic = a[1], a[2] or a[3]
+    elif b:
+        topic, art = b[1], b[2]
+    joined = f" {topic}" if re.match(r"(on|concerning|relating to) ", topic) else f": {topic[:1].upper()}{topic[1:]}"
+    return f"{label}{joined} ({treaty}{f' art. {art}' if art else ''})"
+
+
+def decision_title(d) -> str:
+    """“Alekseev v. Russian Federation (Human Rights Committee, 2013)”. A decision without
+    the author's name goes by its number; where the name lists several States (JURIS adds
+    the State of removal to the State party) the title gives none."""
+    name = re.sub(r"\.\.+", ".", re.sub(r"\bv\.(?=[A-Z])", "v. ", clip(d.get("name"), 9999)))
+    name = re.sub(r" *\[name\.? deleted\]", "", name)
+    who = COMMITTEE[d["committee"]][0]
+    year = doc_year(d)
+    m = re.match(r"(.*\S) v\.? (.+)$", name)
+    if name.startswith("Follow-up report") or (name.startswith("v. ") and not d.get("communicationNumbers")):
+        what = "Follow-up report on individual communications"
+    elif m:
+        author, state = m[1], m[2]
+        if len(name) > 90:
+            author = re.split(r" \(|, | and ", re.sub(r"^and ", "", author))[0] + " et al."
+        what = author if re.search(r",\S", state) else f"{author} v. {state}"
+    else:
+        nos = re.findall(r"\d+/\d{4}", name) or d.get("communicationNumbers") or []
+        state = d.get("stateParty") or d.get("country") or ""
+        what = name if not nos else f"Communication{'s Nos.' if len(nos) > 1 else ' No.'} {', '.join(nos[:-1])}{' and ' if len(nos) > 1 else ''}{nos[-1]}"
+        if nos and state and not re.search(r",\S", state):
+            who = f"{state}, {who}"
+    return f"{clip(what, 110)} ({who}{f', {year}' if year else ''})"
+
+
+def mandate_name(d) -> str:
+    """“Special Rapporteur on the right to food” from the label “SR Food”."""
+    label = d["committee"]
+    office, until = FORMER_OFFICE.get(d["docId"]) or FORMER_OFFICE.get((label, d.get("mandate")), ("", 0))
+    if d["year"] > until:
+        office = {"SR": "Special Rapporteur", "IE": "Independent Expert", "WG": "Working Group"}.get(label[:2])
+        if not office:
+            return label
+    return f"{office} on {MANDATE.get(label) or (label[3:] if label[:2] == 'WG' else label[3:].lower())}"
+
+
+def report_gist(ps) -> str:
+    """The sentence in which a report says what it is about, or else its section headings."""
+    about = re.compile(r".{0,110}\b(present|current|this|the) report\b.{0,160}?\b(focuses|examines|explores|addresses|analy[sz]es|considers|discusses|highlights|assesses|looks at|deals with|is devoted|studies|reviews|outlines|sets out|describes|identifies|presents|provides an?)\b", re.I)
+    for p in ps[:15]:
+        text = clip(re.sub(r"^\d+\.\s+", "", MARKER.sub("", p.get("text") or "")), 9999)
+        for sentence in re.split(r"(?<=[a-z”)]\.)(?<!sect\.)(?<!para\.)(?<!chap\.)\s+(?=[A-Z“])", text):
+            if len(sentence) > 90 and about.match(sentence) and not re.match(r"\d", sentence) and not re.search(r"\b[AE]/[A-Z0-9]", sentence):
+                return sentence
+    heads = dict.fromkeys(re.sub(r"^([IVXLC]+|[A-Z]|\d+)\.\s*", "", clip(p["section"][0], 90)) for p in ps if p.get("section"))
+    heads = [h.capitalize() if h.isupper() else h for h in heads
+             if h and not re.match(r"(introduction|activities|conclusions?|recommendations?|annex|summary|contents|acknowledg)", h, re.I)]
+    return f"Sections: {'; '.join(heads)}." if heads else "Full text by paragraph."
+
+
+def head(d, ps, lang="en") -> tuple[str, str]:
+    """Title and description of the page, as search engines and shared links show them."""
+    kind, symbol, name, date, body = doc_meta(d)
+    if lang == "es":
+        first = next((MARKER.sub("", p["text"]) for p in ps if not p.get("_en") and len(p.get("text", "")) > 80), "")
+        return (f"{clip(name, 110)} – texto {'completo ' if d.get('esAlignment') == 'full' else ''}en español, {symbol}",
+                clip(f"{COMMITTEE[body][1]}, {doc_year(d)}. {re.sub(r'^[0-9]+[.] +', '', first)}", 300))
+    if kind == "gc":
+        title = gc_title(d)
+        replaced = f"Replaced by {d['supersededBy']}. " if d.get("status") == "superseded" and d.get("supersededBy") else ""
+        desc = f"{COMMITTEE[body][0]}, {date}. {replaced}{d.get('abstract') or ''}"
+    elif kind == "jur":
+        title = decision_title(d)
+        nos = list(dict.fromkeys(re.findall(r"\d+/\d{4}", f"{name} {d.get('communicationNumbers') or ''}")))
+        state = d.get("stateParty") or d.get("country") or ""
+        state = "" if re.search(r",\S", state) else state
+        outcome = {"violation_found": "violation found", "merits_no_violation": "no violation found", "inadmissible": "inadmissible", "discontinued": "discontinued"}.get(d.get("outcome"))
+        merits = outcome in ("violation found", "no violation found") and body not in ("CAT", "CERD")
+        what = "Document" if not (nos or state) else "Views" if merits else "Decision"
+        desc = " ".join(x for x in (
+            f"{what} of the {COMMITTEE[body][0]}{' on communication No. ' + nos[0] if len(nos) == 1 else ''}{', ' + date.lstrip('0') if date else ''}.",
+            f"State party: {state}." if state else "",
+            f"Outcome: {outcome}." if outcome and what != "Document" else "",
+            "Full text by paragraph, with links to the decisions and general comments it cites.") if x)
+    else:
+        mandate = mandate_name(d)
+        named = re.search(r"Special Rapporteur|Independent Expert|Working Group|Representative", name)
+        short = d.get("nameShort") or name  # some short names are only the first characters of the name
+        title = f"{clip(name if len(name) <= 110 or name.startswith(short) else short, 110)} ({'' if named else mandate + ', '}{doc_year(d)})"
+        holder = d.get("mandate") or ""
+        desc = f"Report of the UN {mandate}{f' ({holder})' if holder not in ('', 'Working Group') else ''}, {date}. {report_gist(ps)}"
+    return f"{title} – full text, {symbol}".replace(" — ", " – "), clip(desc, 300).replace(" — ", " – ").replace("….", "…")
+
+
 def oscola(d, kind, symbol, name, date, body) -> str:
     """Citation stem in the form the app's OSCOLA export uses: a Special
     Procedures report is cited by the organ it went to (from the symbol), never
@@ -156,7 +384,7 @@ def json_ld(d, url, n_paras, lang="en"):
         "genre": genre,
         "inLanguage": lang,
         "author": {"@type": "Organization", "name": body} if body else None,
-        "datePublished": str(d.get("year") or ""),
+        "datePublished": doc_year(d),
         "sameAs": d.get("link"),
         "isPartOf": {"@type": "Dataset", "@id": SITE + "#dataset", "name": "UN Human Rights Database (UNHRDB)", "identifier": DOI},
         "numberOfItems": n_paras,
@@ -185,8 +413,7 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
     prefix = "es/" if lang == "es" else ""
     url = f"{SITE}{prefix}d/{d['docId']}/"
     coll, character = COLLECTION.get(kind, COLLECTION["gc"])
-    first = next((MARKER.sub("", p["text"]) for p in ps if len(p.get("text", "")) > 80), "")
-    desc = f"{symbol} · {body} · {date}. " + re.sub(r"\s+", " ", first)[:220]
+    title, desc = head(d, ps, lang)
     app = (f"{SITE}?p={ps[0]['id']}" if ps else SITE) + ("&lang=es" if lang == "es" and ps else "")
     alternates = (f'<link rel="alternate" hreflang="en" href="{SITE}d/{d["docId"]}/">'
                   f'<link rel="alternate" hreflang="es" href="{SITE}es/d/{d["docId"]}/">') if has_es(d) else ""
@@ -247,10 +474,11 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
     page = f"""<!doctype html>
 <html lang="{lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(symbol)} — {esc(d.get('nameShort') or name)} · UNHRDB</title>
+<title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">{alternates}
-<meta property="og:type" content="article"><meta property="og:title" content="{esc(symbol)} — {esc(name)}">
+<meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:site_name" content="UN Human Rights Database (UNHRDB)">
 <link rel="stylesheet" href="../static.css">
 <script>/* cookie-free page counter (GoatCounter); not for Do-Not-Track or automation */
@@ -373,8 +601,9 @@ def main():
     if es_targets:
         (es_out / "static.css").write_text(CSS, encoding="utf-8")
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    sm += [f"  <url><loc>{SITE}d/{i}/</loc></url>" for i in targets]
-    sm += [f"  <url><loc>{SITE}es/d/{i}/</loc></url>" for i in es_targets]
+    mod = lambda i: max(PAGES_CHANGED, docs[i].get("firstAddedAt") or "")
+    sm += [f"  <url><loc>{SITE}d/{i}/</loc><lastmod>{mod(i)}</lastmod></url>" for i in targets]
+    sm += [f"  <url><loc>{SITE}es/d/{i}/</loc><lastmod>{mod(i)}</lastmod></url>" for i in es_targets]
     sm.append("</urlset>")
     (Path(args.out) / "sitemap-docs.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     mb = lambda b: f"{b / 1e6:.1f} MB"
