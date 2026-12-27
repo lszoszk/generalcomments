@@ -1,8 +1,44 @@
 {
  "since": "2026-10-13",
- "builtAt": "2026-12-15T18:23:43+00:00",
- "added": 271,
+ "builtAt": "2026-12-27T09:02:52+00:00",
+ "added": 275,
  "entries": [
+  {
+   "date": "2026-12-27",
+   "status": "added",
+   "type": "jur",
+   "docId": "cedaw-c-93-d-179-2022",
+   "symbol": "CEDAW/C/93/D/179/2022",
+   "title": "H.K. v. Switzerland",
+   "body": "Committee on the Elimination of Discrimination against Women"
+  },
+  {
+   "date": "2026-12-27",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4370-2023",
+   "symbol": "CCPR/C/146/D/4370/2023",
+   "title": "A.M. v. Sweden",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-27",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-4109-2022",
+   "symbol": "CCPR/C/146/D/4109/2022",
+   "title": "M.I.H. v. Canada",
+   "body": "Human Rights Committee"
+  },
+  {
+   "date": "2026-12-27",
+   "status": "added",
+   "type": "jur",
+   "docId": "ccpr-c-146-d-3194-2018",
+   "symbol": "CCPR/C/146/D/3194/2018",
+   "title": "Oleksandr Grigarsh v. Russian Federation",
+   "body": "Human Rights Committee"
+  },
   {
    "date": "2026-12-15",
    "status": "added",
