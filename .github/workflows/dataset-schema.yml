@@ -1,0 +1,34 @@
+name: Dataset structured data
+
+on:
+  pull_request:
+    paths:
+      - 'build_static_pages.py'
+      - 'docs/index.html'
+      - 'tests/check_dataset_schema.py'
+      - '.github/workflows/dataset-schema.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'build_static_pages.py'
+      - 'docs/index.html'
+      - 'tests/check_dataset_schema.py'
+      - '.github/workflows/dataset-schema.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  generated-schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate representative EN and ES document pages
+        run: python3 build_static_pages.py --out "$RUNNER_TEMP/schema-test" --doc ccpr-c-gc-36
+      - name: Check Dataset metadata in generated HTML
+        run: python3 tests/check_dataset_schema.py "$RUNNER_TEMP/schema-test"
