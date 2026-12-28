@@ -3,8 +3,8 @@
   "builtAt": "2026-05-13T08:45:23+00:00",
   "scope": "all",
   "counts": {
-    "documents": 4485,
-    "paragraphs": 155591,
+    "documents": 4472,
+    "paragraphs": 155091,
     "shards": 41,
     "treaties": 8,
     "countries": 140,
@@ -16,16 +16,16 @@
   },
   "files": {
     "documents.json": {
-      "sha": "5b50ac03ec10616e",
-      "bytes": 21440846
+      "sha": "f31344ca3a6dc9c9",
+      "bytes": 21397548
     },
     "documents-lite.json": {
-      "sha": "1673da553c13f5d7",
-      "bytes": 10701324
+      "sha": "eecc3c0309951862",
+      "bytes": 10665196
     },
     "facets.json": {
-      "sha": "7fd8a5e5ef0c3f8f",
-      "bytes": 8686
+      "sha": "6df5d9a38ea3d7f9",
+      "bytes": 8685
     },
     "shards/jur_CAT_1990-1994.json": {
       "sha": "308a02afa312a001",
@@ -184,22 +184,22 @@
       "paragraphs": 7441
     },
     "shards/jur_CCPR_2012-2013.json": {
-      "sha": "9a423da62ee477c3",
-      "bytes": 9480263,
-      "documents": 179,
-      "paragraphs": 7437
+      "sha": "7d70ea64c08dd589",
+      "bytes": 9412920,
+      "documents": 177,
+      "paragraphs": 7376
     },
     "shards/jur_CCPR_2014-2015.json": {
-      "sha": "077d94d2e3f89e54",
-      "bytes": 16988565,
-      "documents": 362,
-      "paragraphs": 13306
+      "sha": "9048e88e8ccf5364",
+      "bytes": 16875665,
+      "documents": 360,
+      "paragraphs": 13215
     },
     "shards/jur_CCPR_2016-2017.json": {
-      "sha": "0386fb3f2301467b",
-      "bytes": 17854601,
-      "documents": 342,
-      "paragraphs": 13757
+      "sha": "df5f82a31f5c1056",
+      "bytes": 17474182,
+      "documents": 334,
+      "paragraphs": 13447
     },
     "shards/jur_CCPR_2018-2019.json": {
       "sha": "17358f1de3dffeae",
@@ -226,10 +226,10 @@
       "paragraphs": 101
     },
     "shards/jur_CCPR_unknown.json": {
-      "sha": "9bb01acd26c53275",
-      "bytes": 1649363,
-      "documents": 36,
-      "paragraphs": 1158
+      "sha": "05ec5bb9ce80117e",
+      "bytes": 1601615,
+      "documents": 35,
+      "paragraphs": 1120
     },
     "shards/jur_CEDAW.json": {
       "sha": "63e0e448c364e937",
