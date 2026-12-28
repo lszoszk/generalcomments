@@ -1,6 +1,6 @@
 {
-  "version": "20261215",
-  "builtAt": "2026-12-15T18:05:09+00:00",
+  "version": "20261228",
+  "builtAt": "2026-12-28T10:39:12+00:00",
   "counts": {
     "documents": 1826,
     "paragraphs": 174272,
@@ -19,15 +19,15 @@
   },
   "files": {
     "corpus.json": {
-      "sha": "bba883079eab6f3f",
-      "bytes": 9158170
+      "sha": "452c9e51c03da408",
+      "bytes": 9161306
     },
     "documents.json": {
-      "sha": "b362adec5f1ab839",
-      "bytes": 1556382
+      "sha": "5a695483d86909d7",
+      "bytes": 1556600
     },
     "facets.json": {
-      "sha": "8ead34b7575cb812",
+      "sha": "4cc0818b707d7ed0",
       "bytes": 14390
     },
     "citations/graph.json": {
@@ -43,5 +43,5 @@
       "bytes": 8050037
     }
   },
-  "note": "Incremental append (append_gc_from_docx.py): +CEDAW/C/GC/41."
+  "note": "CED/C/GC/2: English text (28 December 2026) in place of the Spanish original, same paragraph ids; the Spanish stays in corpus.es.json."
 }
