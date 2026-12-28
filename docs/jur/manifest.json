@@ -7,7 +7,7 @@
     "paragraphs": 155091,
     "shards": 41,
     "treaties": 8,
-    "countries": 140,
+    "countries": 138,
     "labels": 19,
     "yearRange": [
       1977,
@@ -16,16 +16,16 @@
   },
   "files": {
     "documents.json": {
-      "sha": "f31344ca3a6dc9c9",
-      "bytes": 21397548
+      "sha": "46907f2d9cff34ca",
+      "bytes": 21396148
     },
     "documents-lite.json": {
-      "sha": "eecc3c0309951862",
-      "bytes": 10665196
+      "sha": "750909f0e710af79",
+      "bytes": 10663796
     },
     "facets.json": {
-      "sha": "6df5d9a38ea3d7f9",
-      "bytes": 8685
+      "sha": "4e29e531e8f09923",
+      "bytes": 8506
     },
     "shards/jur_CAT_1990-1994.json": {
       "sha": "308a02afa312a001",
@@ -40,8 +40,8 @@
       "paragraphs": 3018
     },
     "shards/jur_CAT_2000-2004.json": {
-      "sha": "7df432d01db17564",
-      "bytes": 3600623,
+      "sha": "0c105b2afb3d0843",
+      "bytes": 3594903,
       "documents": 79,
       "paragraphs": 3056
     },
@@ -262,8 +262,8 @@
       "paragraphs": 115
     },
     "shards/jur_small_treaties.json": {
-      "sha": "315a0b26245e050c",
-      "bytes": 8892640,
+      "sha": "1251e77157866b2e",
+      "bytes": 8889406,
       "documents": 165,
       "paragraphs": 6604
     },
