@@ -1,6 +1,6 @@
 {
-  "version": "20261014",
-  "builtAt": "2026-10-14T14:45:01.046449+00:00",
+  "version": "20261228",
+  "builtAt": "2026-12-28T11:28:58+00:00",
   "counts": {
     "documents": 1631,
     "paragraphs": 166413,
@@ -15,8 +15,8 @@
       "paragraphs": 2052
     },
     "shards/sp_IE_Foreign_Debt.json": {
-      "sha": "289eb68631a51b31",
-      "bytes": 4539159,
+      "sha": "631bc977167dac61",
+      "bytes": 4539525,
       "documents": 52,
       "paragraphs": 3562
     },
@@ -45,8 +45,8 @@
       "paragraphs": 1625
     },
     "shards/sp_SR_Adequate_Housing.json": {
-      "sha": "dc7f6f9c221ee621",
-      "bytes": 4744044,
+      "sha": "9ca3c48c44f46a4b",
+      "bytes": 4745843,
       "documents": 45,
       "paragraphs": 3956
     },
@@ -63,8 +63,8 @@
       "paragraphs": 1906
     },
     "shards/sp_SR_Counter_Terrorism.json": {
-      "sha": "a42f63b95cb39c72",
-      "bytes": 4274324,
+      "sha": "9c5ad57182c768e9",
+      "bytes": 4275455,
       "documents": 43,
       "paragraphs": 2794
     },
@@ -99,8 +99,8 @@
       "paragraphs": 2139
     },
     "shards/sp_SR_Executions.json": {
-      "sha": "57138a41326745bb",
-      "bytes": 4633288,
+      "sha": "b281646102771cf3",
+      "bytes": 4637581,
       "documents": 39,
       "paragraphs": 4297
     },
@@ -129,14 +129,14 @@
       "paragraphs": 4911
     },
     "shards/sp_SR_Freedom_of_Religion_or_Belief.json": {
-      "sha": "6cea951945284337",
-      "bytes": 14445911,
+      "sha": "5d20cdd314b87d94",
+      "bytes": 14496669,
       "documents": 94,
       "paragraphs": 11890
     },
     "shards/sp_SR_Health.json": {
-      "sha": "c34c8a8dd3a0603d",
-      "bytes": 5272510,
+      "sha": "c5cbbe36f5731290",
+      "bytes": 5289721,
       "documents": 52,
       "paragraphs": 4963
     },
@@ -201,8 +201,8 @@
       "paragraphs": 4368
     },
     "shards/sp_SR_Torture.json": {
-      "sha": "175ca1fdb5441aba",
-      "bytes": 12268200,
+      "sha": "ccaffdd9ba3261b9",
+      "bytes": 12269134,
       "documents": 69,
       "paragraphs": 11084
     },
@@ -267,8 +267,8 @@
       "paragraphs": 1355
     },
     "shards/sp_WG_Enforced_Disappearances.json": {
-      "sha": "4e302e7444584aa3",
-      "bytes": 13000216,
+      "sha": "694735998aa0cadc",
+      "bytes": 13003339,
       "documents": 46,
       "paragraphs": 13900
     },

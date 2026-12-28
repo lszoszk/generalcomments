@@ -1,6 +1,6 @@
 {
   "version": "20261228",
-  "builtAt": "2026-12-28T10:48:38+00:00",
+  "builtAt": "2026-12-28T11:28:58+00:00",
   "counts": {
     "documents": 1826,
     "paragraphs": 174272,
@@ -19,29 +19,29 @@
   },
   "files": {
     "corpus.json": {
-      "sha": "503f61ce8b0c9a41",
-      "bytes": 9191629
+      "sha": "9c53f507f079e74d",
+      "bytes": 9202894
     },
     "documents.json": {
-      "sha": "e1dcf71c587b3367",
-      "bytes": 1556598
+      "sha": "43b22b525d2a540e",
+      "bytes": 1556597
     },
     "facets.json": {
       "sha": "4cc0818b707d7ed0",
       "bytes": 14390
     },
     "citations/graph.json": {
-      "sha": "eadd63401e8f9bd7",
-      "bytes": 3823122
+      "sha": "f461411f04440dab",
+      "bytes": 3827829
     },
     "citations/index.json": {
-      "sha": "9a32613d6b850a8a",
-      "bytes": 3603442
+      "sha": "a223bbcf341a2ca6",
+      "bytes": 3607166
     },
     "corpus.es.json": {
       "sha": "ca9dc15b3eb2fbf7",
       "bytes": 8081274
     }
   },
-  "note": "CED/C/GC/2: English text (28 December 2026) in place of the Spanish original, same paragraph ids; the Spanish stays in corpus.es.json. CCPR/C/GC/36: its 272 notes restored, English and Spanish."
+  "note": "CED/C/GC/2: English text (28 December 2026) in place of the Spanish original, same paragraph ids; the Spanish stays in corpus.es.json. CCPR/C/GC/36: its 272 notes restored, English and Spanish. CCPR/C/21/Rev.1/Add.11, CRC/C/GC/8 and ten special procedures reports (2002-2007): 586 missing notes restored."
 }
