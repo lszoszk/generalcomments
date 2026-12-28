@@ -3,8 +3,8 @@
   "builtAt": "2026-05-13T08:45:23+00:00",
   "scope": "all",
   "counts": {
-    "documents": 4486,
-    "paragraphs": 155651,
+    "documents": 4485,
+    "paragraphs": 155591,
     "shards": 41,
     "treaties": 8,
     "countries": 140,
@@ -16,15 +16,15 @@
   },
   "files": {
     "documents.json": {
-      "sha": "145d744ea220c6a4",
-      "bytes": 21443612
+      "sha": "5b50ac03ec10616e",
+      "bytes": 21440846
     },
     "documents-lite.json": {
-      "sha": "f088a6554665185b",
-      "bytes": 10703573
+      "sha": "1673da553c13f5d7",
+      "bytes": 10701324
     },
     "facets.json": {
-      "sha": "7e62ea0331e9a3d1",
+      "sha": "7fd8a5e5ef0c3f8f",
       "bytes": 8686
     },
     "shards/jur_CAT_1990-1994.json": {
@@ -196,10 +196,10 @@
       "paragraphs": 13306
     },
     "shards/jur_CCPR_2016-2017.json": {
-      "sha": "bb7453d2f921479c",
-      "bytes": 17932410,
-      "documents": 343,
-      "paragraphs": 13817
+      "sha": "0386fb3f2301467b",
+      "bytes": 17854601,
+      "documents": 342,
+      "paragraphs": 13757
     },
     "shards/jur_CCPR_2018-2019.json": {
       "sha": "17358f1de3dffeae",
