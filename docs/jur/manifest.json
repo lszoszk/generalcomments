@@ -16,15 +16,15 @@
   },
   "files": {
     "documents.json": {
-      "sha": "8e03ca41d848d40d",
-      "bytes": 21434949
+      "sha": "a644e05477b9253c",
+      "bytes": 21435385
     },
     "documents-lite.json": {
-      "sha": "caf7621eb7fd20a0",
-      "bytes": 10695327
+      "sha": "9eec493e985b8bef",
+      "bytes": 10695591
     },
     "facets.json": {
-      "sha": "62100178339247ad",
+      "sha": "98bd00802a7ff244",
       "bytes": 9995
     },
     "shards/jur_CAT_1990-1994.json": {
@@ -52,14 +52,14 @@
       "paragraphs": 3226
     },
     "shards/jur_CAT_2010-2014.json": {
-      "sha": "9dfb437d86326c27",
-      "bytes": 8086118,
+      "sha": "49c73bba0a7aaef2",
+      "bytes": 8085794,
       "documents": 160,
       "paragraphs": 6103
     },
     "shards/jur_CAT_2015-2019.json": {
-      "sha": "10a7ab22a222a078",
-      "bytes": 12848981,
+      "sha": "e339999ea8b0211d",
+      "bytes": 12849429,
       "documents": 322,
       "paragraphs": 9717
     },
@@ -130,8 +130,8 @@
       "paragraphs": 2166
     },
     "shards/jur_CCPR_1994-1995.json": {
-      "sha": "9302a7fc2d1b84d2",
-      "bytes": 3267046,
+      "sha": "d49455316d6a2a88",
+      "bytes": 3267109,
       "documents": 82,
       "paragraphs": 2966
     },
@@ -154,8 +154,8 @@
       "paragraphs": 3631
     },
     "shards/jur_CCPR_2002-2003.json": {
-      "sha": "e6aae87bfdfda080",
-      "bytes": 5288685,
+      "sha": "6e5a7f0f9a1f5731",
+      "bytes": 5288661,
       "documents": 143,
       "paragraphs": 4647
     },
@@ -172,50 +172,50 @@
       "paragraphs": 5527
     },
     "shards/jur_CCPR_2008-2009.json": {
-      "sha": "8e94b57ead4a498d",
-      "bytes": 8115667,
+      "sha": "ed86a19392ed8cee",
+      "bytes": 8115674,
       "documents": 144,
       "paragraphs": 6310
     },
     "shards/jur_CCPR_2010-2011.json": {
-      "sha": "af3129a7a74305f3",
-      "bytes": 9690372,
+      "sha": "55c256a08a62debb",
+      "bytes": 9690379,
       "documents": 174,
       "paragraphs": 7441
     },
     "shards/jur_CCPR_2012-2013.json": {
-      "sha": "21b27dcabfbd297d",
-      "bytes": 9478480,
+      "sha": "f3b377c5cec21551",
+      "bytes": 9478508,
       "documents": 179,
       "paragraphs": 7437
     },
     "shards/jur_CCPR_2014-2015.json": {
-      "sha": "3e4773816ff538f3",
-      "bytes": 16988378,
+      "sha": "dcbf0d0aaa623e23",
+      "bytes": 16988462,
       "documents": 362,
       "paragraphs": 13306
     },
     "shards/jur_CCPR_2016-2017.json": {
-      "sha": "33171d0be5d2e783",
-      "bytes": 17932637,
+      "sha": "bb7453d2f921479c",
+      "bytes": 17932410,
       "documents": 343,
       "paragraphs": 13817
     },
     "shards/jur_CCPR_2018-2019.json": {
-      "sha": "d5350f6e1db00ac2",
-      "bytes": 10290759,
+      "sha": "2185e1f8989896ac",
+      "bytes": 10290773,
       "documents": 194,
       "paragraphs": 7855
     },
     "shards/jur_CCPR_2020-2021.json": {
-      "sha": "c890bc6446f76473",
-      "bytes": 2665616,
+      "sha": "e19d5333f1009ef9",
+      "bytes": 2665604,
       "documents": 106,
       "paragraphs": 2153
     },
     "shards/jur_CCPR_2022-2023.json": {
-      "sha": "de233b4b5c69e3c1",
-      "bytes": 859413,
+      "sha": "81016b66d8e7fd52",
+      "bytes": 859093,
       "documents": 61,
       "paragraphs": 753
     },
@@ -226,8 +226,8 @@
       "paragraphs": 101
     },
     "shards/jur_CCPR_unknown.json": {
-      "sha": "447223b6ce0094c5",
-      "bytes": 1649304,
+      "sha": "68a98191e367853a",
+      "bytes": 1649339,
       "documents": 36,
       "paragraphs": 1158
     },
@@ -238,8 +238,8 @@
       "paragraphs": 8995
     },
     "shards/jur_CESCR.json": {
-      "sha": "d0624b3747ea2627",
-      "bytes": 4608423,
+      "sha": "c9efdae7806fc264",
+      "bytes": 4608668,
       "documents": 173,
       "paragraphs": 4628
     },
@@ -325,5 +325,5 @@
     ]
   },
   "diagnostics": [],
-  "note": "Correction of 27 December 2026: 426 outcomes follow the merits ruling where part of the complaint is inadmissible; 377 of them carry the flag partial_inadmissibility."
+  "note": "Correction of 28 December 2026: 46 outcomes set from the operative paragraphs (40 discontinued, 5 violations, 1 inadmissible); 4 of them carry the flag partial_inadmissibility."
 }
