@@ -7,7 +7,7 @@
     "paragraphs": 155651,
     "shards": 41,
     "treaties": 8,
-    "countries": 170,
+    "countries": 140,
     "labels": 19,
     "yearRange": [
       1977,
@@ -16,16 +16,16 @@
   },
   "files": {
     "documents.json": {
-      "sha": "9b7bec125cf63c41",
-      "bytes": 21440759
+      "sha": "5e30524c55a00cf8",
+      "bytes": 21443298
     },
     "documents-lite.json": {
-      "sha": "9b58148df7b03625",
-      "bytes": 10700965
+      "sha": "19eadf7d17235145",
+      "bytes": 10703259
     },
     "facets.json": {
-      "sha": "98bd00802a7ff244",
-      "bytes": 9995
+      "sha": "7e62ea0331e9a3d1",
+      "bytes": 8686
     },
     "shards/jur_CAT_1990-1994.json": {
       "sha": "308a02afa312a001",
@@ -46,14 +46,14 @@
       "paragraphs": 3056
     },
     "shards/jur_CAT_2005-2009.json": {
-      "sha": "fde1098070ad133b",
-      "bytes": 4087654,
+      "sha": "5772109fdc14c194",
+      "bytes": 4074833,
       "documents": 87,
       "paragraphs": 3226
     },
     "shards/jur_CAT_2010-2014.json": {
-      "sha": "49c73bba0a7aaef2",
-      "bytes": 8085794,
+      "sha": "d5928b9ad35afd45",
+      "bytes": 8081418,
       "documents": 160,
       "paragraphs": 6103
     },
@@ -148,50 +148,50 @@
       "paragraphs": 2702
     },
     "shards/jur_CCPR_2000-2001.json": {
-      "sha": "2db074ed2eacf207",
-      "bytes": 4043179,
+      "sha": "f1ab5c40f0a04fc3",
+      "bytes": 4043247,
       "documents": 116,
       "paragraphs": 3631
     },
     "shards/jur_CCPR_2002-2003.json": {
-      "sha": "6e5a7f0f9a1f5731",
-      "bytes": 5288661,
+      "sha": "045d54058d69a599",
+      "bytes": 5288624,
       "documents": 143,
       "paragraphs": 4647
     },
     "shards/jur_CCPR_2004-2005.json": {
-      "sha": "4251656f2731bacc",
-      "bytes": 5606424,
+      "sha": "160b89c6c5116d63",
+      "bytes": 5606501,
       "documents": 137,
       "paragraphs": 4548
     },
     "shards/jur_CCPR_2006-2007.json": {
-      "sha": "dc991480832016ff",
-      "bytes": 6772969,
+      "sha": "3786cd0f94835208",
+      "bytes": 6772091,
       "documents": 160,
       "paragraphs": 5527
     },
     "shards/jur_CCPR_2008-2009.json": {
-      "sha": "ed86a19392ed8cee",
-      "bytes": 8115674,
+      "sha": "3f1b27d9786cb2f1",
+      "bytes": 8115598,
       "documents": 144,
       "paragraphs": 6310
     },
     "shards/jur_CCPR_2010-2011.json": {
-      "sha": "55c256a08a62debb",
-      "bytes": 9690379,
+      "sha": "3593204e5803fdfe",
+      "bytes": 9690946,
       "documents": 174,
       "paragraphs": 7441
     },
     "shards/jur_CCPR_2012-2013.json": {
-      "sha": "f3b377c5cec21551",
-      "bytes": 9478508,
+      "sha": "9a423da62ee477c3",
+      "bytes": 9480263,
       "documents": 179,
       "paragraphs": 7437
     },
     "shards/jur_CCPR_2014-2015.json": {
-      "sha": "dcbf0d0aaa623e23",
-      "bytes": 16988462,
+      "sha": "077d94d2e3f89e54",
+      "bytes": 16988565,
       "documents": 362,
       "paragraphs": 13306
     },
@@ -202,8 +202,8 @@
       "paragraphs": 13817
     },
     "shards/jur_CCPR_2018-2019.json": {
-      "sha": "2185e1f8989896ac",
-      "bytes": 10290773,
+      "sha": "17358f1de3dffeae",
+      "bytes": 10291556,
       "documents": 194,
       "paragraphs": 7855
     },
@@ -226,8 +226,8 @@
       "paragraphs": 101
     },
     "shards/jur_CCPR_unknown.json": {
-      "sha": "68a98191e367853a",
-      "bytes": 1649339,
+      "sha": "9bb01acd26c53275",
+      "bytes": 1649363,
       "documents": 36,
       "paragraphs": 1158
     },
