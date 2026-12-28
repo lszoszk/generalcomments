@@ -29,5 +29,4 @@ scripts/stamp-cache-buster.sh
 tests/*.md
 tests/*.mjs
 tests/*.ts
-tests/check_dataset_schema.py
 tests/contracts/*.ts
