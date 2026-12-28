@@ -16,12 +16,12 @@
   },
   "files": {
     "documents.json": {
-      "sha": "a644e05477b9253c",
-      "bytes": 21435385
+      "sha": "4b309567ca6e9b85",
+      "bytes": 21445405
     },
     "documents-lite.json": {
-      "sha": "9eec493e985b8bef",
-      "bytes": 10695591
+      "sha": "b467f0b2ea72fd35",
+      "bytes": 10705611
     },
     "facets.json": {
       "sha": "98bd00802a7ff244",
@@ -325,5 +325,5 @@
     ]
   },
   "diagnostics": [],
-  "note": "Correction of 28 December 2026: 46 outcomes set from the operative paragraphs (40 discontinued, 5 violations, 1 inadmissible); 4 of them carry the flag partial_inadmissibility."
+  "note": "Addition of 28 December 2026: missing adoption dates of 237 decisions, and the year of one more, taken from the documents."
 }
