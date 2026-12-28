@@ -386,7 +386,26 @@ def json_ld(d, url, n_paras, lang="en"):
         "author": {"@type": "Organization", "name": body} if body else None,
         "datePublished": doc_year(d),
         "sameAs": d.get("link"),
-        "isPartOf": {"@type": "Dataset", "@id": SITE + "#dataset", "name": "UN Human Rights Database (UNHRDB)", "identifier": DOI},
+        "isPartOf": {
+            "@type": "Dataset",
+            "@id": SITE + "#dataset",
+            "name": "UN Human Rights Database (UNHRDB)",
+            "url": SITE,
+            "identifier": DOI,
+            "description": (
+                "Curated paragraph-level corpus of UN human rights law: Treaty Body General "
+                "Comments and Recommendations, individual-communication decisions, and "
+                "thematic Special Procedures reports. Records are keyed to UN document "
+                "symbols and paragraph numbers with metadata and annotations. The licence "
+                "applies to the curation; the underlying UN documents retain their original terms."
+            ),
+            "creator": [
+                {"@type": "Person", "@id": SITE + "#author", "name": "Łukasz Szoszkiewicz",
+                 "sameAs": "https://orcid.org/0000-0001-6671-2893"},
+                {"@type": "Person", "name": "Zuzanna Kowalska"},
+            ],
+            "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        },
         "numberOfItems": n_paras,
     }
     return json.dumps({k: v for k, v in ld.items() if v}, ensure_ascii=False)
