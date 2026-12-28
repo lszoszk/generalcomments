@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-28T12:22:28+00:00",
+  "builtAt": "2026-12-28T12:48:30+00:00",
   "feeds": [
     {
       "id": "all",
       "title": "UN Human Rights Database — new documents",
-      "documents": 6312,
+      "documents": 6311,
       "latest": "2026-12-27"
     },
     {
@@ -16,7 +16,7 @@
     {
       "id": "jur",
       "title": "UNHRDB — new treaty-body decisions",
-      "documents": 4486,
+      "documents": 4485,
       "latest": "2026-12-27"
     },
     {
@@ -40,7 +40,7 @@
     {
       "id": "body-ccpr",
       "title": "UNHRDB — Human Rights Committee",
-      "documents": 2865,
+      "documents": 2864,
       "latest": "2026-12-27"
     },
     {
