@@ -1,9 +1,9 @@
 {
-  "version": "20261228",
-  "builtAt": "2026-12-28T11:28:58+00:00",
+  "version": "20261229",
+  "builtAt": "2026-12-29T15:38:23+00:00",
   "counts": {
     "documents": 1631,
-    "paragraphs": 166413,
+    "paragraphs": 166384,
     "shards": 46,
     "committees": 46
   },
@@ -87,10 +87,10 @@
       "paragraphs": 2071
     },
     "shards/sp_SR_Education.json": {
-      "sha": "6c31bdb79cd6ca95",
-      "bytes": 4836766,
+      "sha": "ea424eb2cb5f91a4",
+      "bytes": 4826625,
       "documents": 45,
-      "paragraphs": 4798
+      "paragraphs": 4791
     },
     "shards/sp_SR_Environment.json": {
       "sha": "1b7031bf3a0b4f53",
@@ -135,10 +135,10 @@
       "paragraphs": 11890
     },
     "shards/sp_SR_Health.json": {
-      "sha": "c5cbbe36f5731290",
-      "bytes": 5289721,
+      "sha": "83a28110045bd6c9",
+      "bytes": 5286552,
       "documents": 52,
-      "paragraphs": 4963
+      "paragraphs": 4948
     },
     "shards/sp_SR_Human_Rights_Defenders.json": {
       "sha": "2eecd0afb8ed1c71",
@@ -201,10 +201,10 @@
       "paragraphs": 4368
     },
     "shards/sp_SR_Torture.json": {
-      "sha": "ccaffdd9ba3261b9",
-      "bytes": 12269134,
+      "sha": "b67596c40dc6a0b1",
+      "bytes": 12256495,
       "documents": 69,
-      "paragraphs": 11084
+      "paragraphs": 11077
     },
     "shards/sp_SR_Toxics_and_Human_Rights.json": {
       "sha": "4e905b2e95a40da5",
