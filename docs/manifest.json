@@ -1,11 +1,11 @@
 {
-  "version": "20261228",
-  "builtAt": "2026-12-28T15:00:24+00:00",
+  "version": "20261229",
+  "builtAt": "2026-12-29T11:34:06+00:00",
   "counts": {
     "documents": 1826,
-    "paragraphs": 174272,
+    "paragraphs": 174282,
     "gcDocuments": 195,
-    "gcParagraphs": 7859,
+    "gcParagraphs": 7869,
     "spDocuments": 1631,
     "spParagraphs": 166413,
     "labels": 20,
@@ -14,34 +14,34 @@
       1960,
       2026
     ],
-    "gcParagraphsEs": 7570,
+    "gcParagraphsEs": 7580,
     "gcDocumentsEs": 191
   },
   "files": {
     "corpus.json": {
-      "sha": "0f3ae835f920b79a",
-      "bytes": 9301959
+      "sha": "e06f2947f66d8f61",
+      "bytes": 9308006
     },
     "documents.json": {
-      "sha": "0850761ebed21562",
+      "sha": "bccc7829c40ce37b",
       "bytes": 1556649
     },
     "facets.json": {
-      "sha": "4cc0818b707d7ed0",
+      "sha": "87a6dd2fa9c4b0df",
       "bytes": 14390
     },
     "citations/graph.json": {
-      "sha": "42706c9c745747cf",
-      "bytes": 3813758
+      "sha": "71950776d112f7c2",
+      "bytes": 3813852
     },
     "citations/index.json": {
-      "sha": "e45af6227aafa441",
-      "bytes": 3592442
+      "sha": "89862632b1892394",
+      "bytes": 3592521
     },
     "corpus.es.json": {
-      "sha": "703fdbed4e3c7aae",
-      "bytes": 8274939
+      "sha": "c3b2feec6c95090f",
+      "bytes": 8279088
     }
   },
-  "note": "CED/C/GC/2: English text (28 December 2026) in place of the Spanish original, same paragraph ids; the Spanish stays in corpus.es.json. CCPR/C/GC/36: its 272 notes restored, English and Spanish. CCPR/C/21/Rev.1/Add.11, CRC/C/GC/8 and ten special procedures reports (2002-2007): 586 missing notes restored. General comments: page headers removed from the text of 26 documents, further missing notes restored, missing text restored in CEDAW GR 35 and CESCR GC 17 and 20. General comments: 53 headings moved from the end of the preceding paragraph to the section field in 10 documents (28 December 2026). CEDAW general recommendation No. 26: note 7 moved from the text of para. 24; note 6 moved from the text of para. 13; sub-paragraph letters of paras. 23-27 as in the UN edition (28 December 2026). Spanish General Comments: 486 headings moved from the paragraph text to the section field in 31 documents (28 December 2026). General comments: section headings checked against the UN Word files; 309 missing headings added, 64 moved to the right paragraph and 21 text fragments removed from the section field in 60 documents; headings of CRC GC 15 and CERD GR 29 and 31 moved out of the text (28 December 2026)."
+  "note": "CED/C/GC/2: English text (28 December 2026) in place of the Spanish original, same paragraph ids; the Spanish stays in corpus.es.json. CCPR/C/GC/36: its 272 notes restored, English and Spanish. CCPR/C/21/Rev.1/Add.11, CRC/C/GC/8 and ten special procedures reports (2002-2007): 586 missing notes restored. General comments: page headers removed from the text of 26 documents, further missing notes restored, missing text restored in CEDAW GR 35 and CESCR GC 17 and 20. General comments: 53 headings moved from the end of the preceding paragraph to the section field in 10 documents (28 December 2026). CEDAW general recommendation No. 26: note 7 moved from the text of para. 24; note 6 moved from the text of para. 13; sub-paragraph letters of paras. 23-27 as in the UN edition (28 December 2026). Spanish General Comments: 486 headings moved from the paragraph text to the section field in 31 documents (28 December 2026). General comments: section headings checked against the UN Word files; 309 missing headings added, 64 moved to the right paragraph and 21 text fragments removed from the section field in 60 documents; headings of CRC GC 15 and CERD GR 29 and 31 moved out of the text (28 December 2026). CEDAW general recommendation No. 21: paras. 41-50 added, English and Spanish. CERD general recommendation No. 31: missing line of the preamble restored. CERD general recommendation No. 4: preamble and operative part separated (29 December 2026)."
 }
