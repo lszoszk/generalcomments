@@ -4,6 +4,7 @@
 # allows everything under it; "*" matches within one path segment.
 # .github/workflows/public-files.yml fails on anything else.
 .githooks/
+.github/workflows/dataset-schema.yml
 .github/workflows/pages.yml
 .github/workflows/public-files.yml
 .github/workflows/test.yml
