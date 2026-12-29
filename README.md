@@ -21,7 +21,7 @@ original document symbol and context.
 
 ## Coverage
 
-The December 2026 public build contains 329,363 searchable paragraphs across 6,298
+The December 2026 public build contains 329,373 searchable paragraphs across 6,298
 documents:
 
 | Collection | Coverage |
