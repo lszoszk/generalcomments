@@ -180,7 +180,9 @@ def load_corpus():
 
 
 def para_label(p) -> str:
-    """The paragraph number as printed (jurisprudence ids can be 4.2, OP1-3…)."""
+    """The paragraph number as printed (jurisprudence ids can be 4.2, OP1-3…); a preamble has none."""
+    if p.get("isPreamble"):
+        return "Preamble"
     for k in ("paragraphId", "n"):
         v = p.get(k)
         if v not in (None, "", 0):
@@ -189,6 +191,8 @@ def para_label(p) -> str:
 
 
 def anchor(p) -> str:
+    if p.get("isPreamble"):                                    # its own address, so #p1 is always paragraph 1
+        return "preamble"
     return "p" + re.sub(r"[^0-9A-Za-z.-]+", "-", para_label(p))
 
 
@@ -462,15 +466,15 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
             md += ["#" * min(depth + 2, 5) + " " + sec[depth], ""]
         prev = sec
         a = anchor(p)
-        label = para_label(p)
+        label, pn = (para_label(p), "pn pre") if p.get("isPreamble") else (f"¶{para_label(p)}", "pn")
         txt, used = text_html(p)
         notes = "".join(f'<li id="{a}-fn{n}" value="{n}">{esc(t)} <a href="#{a}-r{n}" aria-label="back">↩</a></li>' for n, t in used)
         lang_attr = ' lang="en"' if p.get("_en") else ""      # an English paragraph on a Spanish page
         rows.append(
-            f'<section class="para" id="{esc(a)}"{lang_attr}><a class="pn" href="#{esc(a)}" title="Link to this paragraph">¶{esc(label)}</a>'
+            f'<section class="para" id="{esc(a)}"{lang_attr}><a class="{pn}" href="#{esc(a)}" title="Link to this paragraph">{esc(label)}</a>'
             f'<div class="pt"><p>{txt}</p>{f"<ol class=notes>{notes}</ol>" if notes else ""}</div></section>')
         plain = MARKER.sub(lambda m: f"[^{m.group(1)}]", p.get("text") or "")
-        md.append(f"**¶{label}** {plain}")
+        md.append(f"**{label}** {plain}")
         for n, t in used:
             md.append(f"[^{n}]: {t}")
         md.append("")
@@ -541,7 +545,7 @@ h1{font-size:28px;line-height:1.25;margin:.2em 0 .3em}
 h2,h3,h4,h5{font-family:ui-monospace,Menlo,monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:2em 0 .6em}
 h3,h4,h5{text-transform:none;letter-spacing:0;font-size:14px}
 .para{display:grid;grid-template-columns:52px 1fr;gap:8px;margin:0 0 1em}
-.pn{font:13px ui-monospace,Menlo,monospace;color:var(--ink2);text-decoration:none;padding-top:4px}
+.pn{font:13px ui-monospace,Menlo,monospace;color:var(--ink2);text-decoration:none;padding-top:4px}.pre{font-size:11px}
 .pt p{margin:0}.fn a{text-decoration:none;font-size:.75em}
 .notes{font-size:13px;color:var(--ink2);margin:.4em 0 0;padding-left:1.4em}
 .links{font-size:14px}.links ul{padding-left:1.2em}
