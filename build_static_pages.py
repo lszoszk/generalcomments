@@ -196,13 +196,12 @@ def anchor(p) -> str:
     return "p" + re.sub(r"[^0-9A-Za-z.-]+", "-", para_label(p))
 
 
-def text_html(p) -> tuple[str, list]:
+def text_html(p, a) -> tuple[str, list]:
     """Paragraph text with footnote markers as links; returns (html, notes used)."""
     notes = {int(f["n"]): f.get("resolvedText") or f.get("text") or "" for f in (p.get("footnotes") or []) if isinstance(f, dict) and "n" in f}
     used = []
     out, last = [], 0
     t = str(p.get("text") or "")
-    a = anchor(p)
     for m in MARKER.finditer(t):
         out.append(esc(t[last:m.start()]))
         n = int(m.group(1))
@@ -449,7 +448,7 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
         sub.append(f"Outcome: {esc(str(d['outcome']).replace('_', ' '))}")
 
     # body
-    rows, prev = [], []
+    rows, prev, seen = [], [], {}
     toc = []
     md = [f"# {name}", "", f"{symbol} · {body} · {date}", "", f"Source: {d.get('link') or ''} · UNHRDB: {url}", "", f"> {character}", ""]
     for p in ps:
@@ -466,8 +465,11 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
             md += ["#" * min(depth + 2, 5) + " " + sec[depth], ""]
         prev = sec
         a = anchor(p)
+        seen[a] = k = seen.get(a, 0) + 1
+        if k > 1:                                              # numbering restarts in annexes and separate opinions
+            a = f"{a}_{k}"
         label, pn = (para_label(p), "pn pre") if p.get("isPreamble") else (f"¶{para_label(p)}", "pn")
-        txt, used = text_html(p)
+        txt, used = text_html(p, a)
         notes = "".join(f'<li id="{a}-fn{n}" value="{n}">{esc(t)} <a href="#{a}-r{n}" aria-label="back">↩</a></li>' for n, t in used)
         lang_attr = ' lang="en"' if p.get("_en") else ""      # an English paragraph on a Spanish page
         rows.append(
