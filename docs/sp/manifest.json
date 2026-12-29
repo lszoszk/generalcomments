@@ -1,9 +1,9 @@
 {
   "version": "20261229",
-  "builtAt": "2026-12-29T15:38:23+00:00",
+  "builtAt": "2026-12-29T17:17:00+00:00",
   "counts": {
     "documents": 1631,
-    "paragraphs": 166384,
+    "paragraphs": 166378,
     "shards": 46,
     "committees": 46
   },
@@ -123,22 +123,22 @@
       "paragraphs": 2938
     },
     "shards/sp_SR_Freedom_of_Expression.json": {
-      "sha": "4f92e9030b12e810",
-      "bytes": 5399760,
+      "sha": "5f00144ac8b49c53",
+      "bytes": 5399144,
       "documents": 48,
       "paragraphs": 4911
     },
     "shards/sp_SR_Freedom_of_Religion_or_Belief.json": {
-      "sha": "5d20cdd314b87d94",
-      "bytes": 14496669,
+      "sha": "dc98ce35cf7a22cf",
+      "bytes": 14495899,
       "documents": 94,
       "paragraphs": 11890
     },
     "shards/sp_SR_Health.json": {
-      "sha": "83a28110045bd6c9",
-      "bytes": 5286552,
+      "sha": "be3ce7cbb0a03564",
+      "bytes": 5281229,
       "documents": 52,
-      "paragraphs": 4948
+      "paragraphs": 4944
     },
     "shards/sp_SR_Human_Rights_Defenders.json": {
       "sha": "2eecd0afb8ed1c71",
@@ -153,10 +153,10 @@
       "paragraphs": 4210
     },
     "shards/sp_SR_Indigenous_Peoples.json": {
-      "sha": "1fcb10521f2c6b4f",
-      "bytes": 4806018,
+      "sha": "f4c68e505e429ccd",
+      "bytes": 4805087,
       "documents": 46,
-      "paragraphs": 4330
+      "paragraphs": 4328
     },
     "shards/sp_SR_Internally_Displaced_Persons.json": {
       "sha": "bfb3ad39002f5713",
@@ -201,8 +201,8 @@
       "paragraphs": 4368
     },
     "shards/sp_SR_Torture.json": {
-      "sha": "b67596c40dc6a0b1",
-      "bytes": 12256495,
+      "sha": "be55fc488a6ed5bf",
+      "bytes": 12255791,
       "documents": 69,
       "paragraphs": 11077
     },
