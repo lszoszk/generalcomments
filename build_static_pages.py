@@ -449,6 +449,11 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
 
     # body
     rows, prev, seen = [], [], {}
+
+    def own(a):                                                # numbers and headings repeat in annexes, tables and separate opinions
+        seen[a] = k = seen.get(a, 0) + 1
+        return a if k == 1 else f"{a}_{k}"
+
     toc = []
     md = [f"# {name}", "", f"{symbol} · {body} · {date}", "", f"Source: {d.get('link') or ''} · UNHRDB: {url}", "", f"> {character}", ""]
     for p in ps:
@@ -459,15 +464,12 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
         while common < min(len(sec), len(prev)) and sec[common] == prev[common]:
             common += 1
         for depth in range(common, len(sec)):
-            hid = "s-" + re.sub(r"[^0-9a-z]+", "-", sec[depth].lower()).strip("-")[:60]
+            hid = own("s-" + re.sub(r"[^0-9a-z]+", "-", sec[depth].lower()).strip("-")[:60])
             rows.append(f'<h{min(depth + 2, 5)} id="{esc(hid)}">{esc(sec[depth])}</h{min(depth + 2, 5)}>')
             toc.append((depth, sec[depth], hid))
             md += ["#" * min(depth + 2, 5) + " " + sec[depth], ""]
         prev = sec
-        a = anchor(p)
-        seen[a] = k = seen.get(a, 0) + 1
-        if k > 1:                                              # numbering restarts in annexes and separate opinions
-            a = f"{a}_{k}"
+        a = own(anchor(p))
         label, pn = (para_label(p), "pn pre") if p.get("isPreamble") else (f"¶{para_label(p)}", "pn")
         txt, used = text_html(p, a)
         notes = "".join(f'<li id="{a}-fn{n}" value="{n}">{esc(t)} <a href="#{a}-r{n}" aria-label="back">↩</a></li>' for n, t in used)
