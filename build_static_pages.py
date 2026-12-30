@@ -507,6 +507,7 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
 <meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:site_name" content="UN Human Rights Database (UNHRDB)">
+{PREVIEW}
 <link rel="stylesheet" href="../static.css">
 <script>/* cookie-free page counter (GoatCounter); not for Do-Not-Track or automation */
 if(navigator.doNotTrack!=="1"&&window.doNotTrack!=="1"&&!navigator.webdriver&&location.hostname.indexOf("github.io")>-1){{var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.dataset.goatcounter="https://lszoszk.goatcounter.com/count";document.head.appendChild(g)}}</script>
@@ -531,6 +532,14 @@ if(navigator.doNotTrack!=="1"&&window.doNotTrack!=="1"&&!navigator.webdriver&&lo
 </body></html>
 """
     return page, "\n".join(md) + "\n"
+
+
+# The picture a shared link shows; one for all pages (docs/assets/social-card.png).
+PREVIEW = """<meta property="og:image" content="https://lszoszk.github.io/generalcomments/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="UNHRDB: 320,000+ paragraphs of UN human rights law, searchable and citable">
+<meta name="twitter:card" content="summary_large_image">"""
 
 
 CSS = """:root{--ink:#1d1b18;--ink2:#5a554d;--paper:#faf7f2;--rule:#e2dccf;--accent:#8a2131}
@@ -576,7 +585,10 @@ def index_page(docs, have):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>All documents · UN Human Rights Database (UNHRDB)</title>
 <meta name="description" content="Every document in the UN Human Rights Database: Treaty Body General Comments, treaty-body decisions and Special Procedures reports, each with its full paragraph-level text.">
-<link rel="canonical" href="{SITE}d/"><link rel="stylesheet" href="static.css"></head><body>
+<link rel="canonical" href="{SITE}d/"><meta property="og:title" content="All documents · UN Human Rights Database (UNHRDB)">
+<meta property="og:description" content="Every document in the UN Human Rights Database: Treaty Body General Comments, treaty-body decisions and Special Procedures reports, each with its full paragraph-level text."><meta property="og:url" content="{SITE}d/">
+{PREVIEW}
+<link rel="stylesheet" href="static.css"></head><body>
 <header class="top"><a class="brand" href="{SITE}">UNHRDB</a> › All documents</header><main><h1>All documents</h1>{''.join(parts)}</main><footer>Part of <a href="https://lszoszk.github.io/humanrights/">Human Rights Law as Data</a>, together with <a href="https://lszoszk.github.io/UnitedNations_recommendations/">UHRI+</a> (UN recommendations), <a href="https://lszoszk.github.io/hrc-voting/">HRC Voting</a>, <a href="https://lszoszk.github.io/travaux-preparatoires/">UN Travaux Préparatoires</a>, <a href="https://lszoszk.github.io/ECHR-Dashboard/">HUDOC Researcher</a> and <a href="https://lszoszk.github.io/african-charter-researcher/">African Charter Researcher</a>.</footer></body></html>
 """
 
