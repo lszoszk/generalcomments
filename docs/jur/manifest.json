@@ -16,16 +16,16 @@
   },
   "files": {
     "documents.json": {
-      "sha": "aef7beee838eab26",
-      "bytes": 21410178
+      "sha": "855cfc107639cb0d",
+      "bytes": 21410232
     },
     "documents-lite.json": {
-      "sha": "804e2d1c953d5aab",
-      "bytes": 10675286
+      "sha": "d592266c497f96a5",
+      "bytes": 10675340
     },
     "facets.json": {
-      "sha": "4088c36a10e54f67",
-      "bytes": 8504
+      "sha": "54b624b6c8864cff",
+      "bytes": 8473
     },
     "shards/jur_CAT_1990-1994.json": {
       "sha": "c14a62600f8d1d36",
@@ -142,8 +142,8 @@
       "paragraphs": 3633
     },
     "shards/jur_CCPR_1998-1999.json": {
-      "sha": "3a7f0b553ddf9e86",
-      "bytes": 3344049,
+      "sha": "897527a14818605c",
+      "bytes": 3344304,
       "documents": 87,
       "paragraphs": 2947
     },
@@ -184,8 +184,8 @@
       "paragraphs": 7778
     },
     "shards/jur_CCPR_2012-2013.json": {
-      "sha": "b1bab1bc7888850c",
-      "bytes": 9580350,
+      "sha": "3404b91716313cfc",
+      "bytes": 9580790,
       "documents": 177,
       "paragraphs": 7502
     },
@@ -196,14 +196,14 @@
       "paragraphs": 13320
     },
     "shards/jur_CCPR_2016-2017.json": {
-      "sha": "3788ce4dd658ca3c",
-      "bytes": 17657906,
+      "sha": "7bde4f6853319a5c",
+      "bytes": 17658606,
       "documents": 334,
       "paragraphs": 13572
     },
     "shards/jur_CCPR_2018-2019.json": {
-      "sha": "27a57b0d25e8ab3a",
-      "bytes": 10429714,
+      "sha": "9fc47ff150f86266",
+      "bytes": 10429822,
       "documents": 194,
       "paragraphs": 7977
     },
@@ -238,8 +238,8 @@
       "paragraphs": 9047
     },
     "shards/jur_CESCR.json": {
-      "sha": "575830f22094d4ec",
-      "bytes": 4639636,
+      "sha": "20b72437acec3de0",
+      "bytes": 4640455,
       "documents": 173,
       "paragraphs": 4630
     },
@@ -250,8 +250,8 @@
       "paragraphs": 23
     },
     "shards/jur_CRC.json": {
-      "sha": "7fdd90ce4eba729c",
-      "bytes": 8923132,
+      "sha": "e8580646483930cb",
+      "bytes": 8923662,
       "documents": 196,
       "paragraphs": 6975
     },
@@ -262,8 +262,8 @@
       "paragraphs": 318
     },
     "shards/jur_small_treaties.json": {
-      "sha": "d81e2eb1e23da03b",
-      "bytes": 9516371,
+      "sha": "fd19540253163496",
+      "bytes": 9516621,
       "documents": 165,
       "paragraphs": 7224
     },
@@ -325,5 +325,5 @@
     ]
   },
   "diagnostics": [],
-  "note": "Addition of 28 December 2026: missing adoption dates of 237 decisions, and the year of one more, taken from the documents. 31 December 2026: full text of 62 documents (51 decisions and 11 reports) that had lost paragraphs on import; 5 flags of partial inadmissibility added. 31 December 2026: 891 endnotes added to 125 decisions; the import had read only footnotes. 31 December 2026: full text of 302 further documents (286 decisions and 16 reports) that had lost paragraphs or separate opinions on import; 7 outcomes corrected; 42 flags of partial inadmissibility added. 31 December 2026: 379 paragraphs that had been glued to the preceding one split off in 156 decisions; their printed numbers moved from the text to the paragraph number, nothing else in the text changed. 31 December 2026: outcome recorded for 216 decisions that had none or only a general label; 24 flags of partial inadmissibility added."
+  "note": "Addition of 28 December 2026: missing adoption dates of 237 decisions, and the year of one more, taken from the documents. 31 December 2026: full text of 62 documents (51 decisions and 11 reports) that had lost paragraphs on import; 5 flags of partial inadmissibility added. 31 December 2026: 891 endnotes added to 125 decisions; the import had read only footnotes. 31 December 2026: full text of 302 further documents (286 decisions and 16 reports) that had lost paragraphs or separate opinions on import; 7 outcomes corrected; 42 flags of partial inadmissibility added. 31 December 2026: 379 paragraphs that had been glued to the preceding one split off in 156 decisions; their printed numbers moved from the text to the paragraph number, nothing else in the text changed. 31 December 2026: outcome recorded for 216 decisions that had none or only a general label; 24 flags of partial inadmissibility added. 31 December 2026: outcome recorded for 9 further decisions (6 on admissibility only, 3 where only the Optional Protocol was breached)."
 }
