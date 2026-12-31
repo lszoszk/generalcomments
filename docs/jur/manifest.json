@@ -16,11 +16,11 @@
   },
   "files": {
     "documents.json": {
-      "sha": "a86c9dfdac3a566f",
+      "sha": "9c3b315eb65340f7",
       "bytes": 21402708
     },
     "documents-lite.json": {
-      "sha": "f67a3d02c2e72208",
+      "sha": "6a5340246a123927",
       "bytes": 10670483
     },
     "facets.json": {
@@ -34,20 +34,20 @@
       "paragraphs": 311
     },
     "shards/jur_CAT_1995-1999.json": {
-      "sha": "f2a2a71f97cde08d",
-      "bytes": 3196931,
+      "sha": "0e198b6e18954708",
+      "bytes": 3203820,
       "documents": 81,
       "paragraphs": 3087
     },
     "shards/jur_CAT_2000-2004.json": {
-      "sha": "ce66ccbda0cec865",
-      "bytes": 3823342,
+      "sha": "da69caf820c2ad10",
+      "bytes": 3849588,
       "documents": 79,
       "paragraphs": 3252
     },
     "shards/jur_CAT_2005-2009.json": {
-      "sha": "a17b9fcca208372a",
-      "bytes": 4621666,
+      "sha": "ebb67fc4b1bf6bce",
+      "bytes": 4621890,
       "documents": 87,
       "paragraphs": 3679
     },
@@ -130,44 +130,44 @@
       "paragraphs": 2166
     },
     "shards/jur_CCPR_1994-1995.json": {
-      "sha": "d49455316d6a2a88",
-      "bytes": 3267109,
+      "sha": "23d4813802ae4826",
+      "bytes": 3267491,
       "documents": 82,
       "paragraphs": 2966
     },
     "shards/jur_CCPR_1996-1997.json": {
-      "sha": "8a261f5bffd16a12",
-      "bytes": 3922043,
+      "sha": "ae2e32725d64e7c3",
+      "bytes": 3942023,
       "documents": 97,
       "paragraphs": 3560
     },
     "shards/jur_CCPR_1998-1999.json": {
-      "sha": "d2d5291c61f15005",
-      "bytes": 3099770,
+      "sha": "826cec2ec1478396",
+      "bytes": 3138558,
       "documents": 87,
       "paragraphs": 2794
     },
     "shards/jur_CCPR_2000-2001.json": {
-      "sha": "cdf7fab96f1ca0da",
-      "bytes": 4379348,
+      "sha": "20ea31f96abc3dc0",
+      "bytes": 4418587,
       "documents": 116,
       "paragraphs": 3916
     },
     "shards/jur_CCPR_2002-2003.json": {
-      "sha": "d30be06d0aef4aa6",
-      "bytes": 5492914,
+      "sha": "42a3f41c1f8f81f8",
+      "bytes": 5527304,
       "documents": 143,
       "paragraphs": 4846
     },
     "shards/jur_CCPR_2004-2005.json": {
-      "sha": "84c50a5dcb78392f",
-      "bytes": 5613060,
+      "sha": "57ed6a8b64cd983c",
+      "bytes": 5623878,
       "documents": 137,
       "paragraphs": 4554
     },
     "shards/jur_CCPR_2006-2007.json": {
-      "sha": "9854ec1fcdfb3471",
-      "bytes": 6922015,
+      "sha": "426558c632e3e397",
+      "bytes": 6924111,
       "documents": 160,
       "paragraphs": 5659
     },
@@ -262,8 +262,8 @@
       "paragraphs": 170
     },
     "shards/jur_small_treaties.json": {
-      "sha": "67b4682d1204d2b5",
-      "bytes": 9445382,
+      "sha": "cbcf9af83b41aa2e",
+      "bytes": 9467432,
       "documents": 165,
       "paragraphs": 7178
     },
@@ -325,5 +325,5 @@
     ]
   },
   "diagnostics": [],
-  "note": "Addition of 28 December 2026: missing adoption dates of 237 decisions, and the year of one more, taken from the documents. 31 December 2026: full text of 62 documents (51 decisions and 11 reports) that had lost paragraphs on import; 5 flags of partial inadmissibility added."
+  "note": "Addition of 28 December 2026: missing adoption dates of 237 decisions, and the year of one more, taken from the documents. 31 December 2026: full text of 62 documents (51 decisions and 11 reports) that had lost paragraphs on import; 5 flags of partial inadmissibility added. 31 December 2026: 891 endnotes added to 125 decisions; the import had read only footnotes."
 }
