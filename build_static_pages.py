@@ -477,10 +477,15 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
         label, pn = (para_label(p), "pn pre") if p.get("isPreamble") else (f"¶{para_label(p)}", "pn")
         txt, used = text_html(p, a)
         notes = "".join(f'<li id="{a}-fn{n}" value="{n}">{esc(t)} <a href="#{a}-r{n}" aria-label="back">↩</a></li>' for n, t in used)
+        # notes of a decision that hang on its heading, not on the text; the reader lists them the same way
+        loose = [f for f in p.get("footnotes") or [] if kind == "jur" and f.get("anchored") is False and f.get("text")]
+        unmarked = "".join(f'<li id="{a}-fn{f["n"]}" value="{f["n"]}">{esc(f["text"])}</li>' for f in loose)
+        if unmarked:
+            unmarked = f'<p class="notes">Notes not marked in the text</p><ol class=notes>{unmarked}</ol>'
         lang_attr = ' lang="en"' if p.get("_en") else ""      # an English paragraph on a Spanish page
         rows.append(
             f'<section class="para" id="{esc(a)}"{lang_attr}><a class="{pn}" href="#{esc(a)}" title="Link to this paragraph">{esc(label)}</a>'
-            f'<div class="pt"><p>{txt}</p>{f"<ol class=notes>{notes}</ol>" if notes else ""}</div></section>')
+            f'<div class="pt"><p>{txt}</p>{f"<ol class=notes>{notes}</ol>" if notes else ""}{unmarked}</div></section>')
         plain = MARKER.sub(lambda m: f"[^{m.group(1)}]", p.get("text") or "")
         md.append(f"**{label}** {plain}")
         for n, t in used:
