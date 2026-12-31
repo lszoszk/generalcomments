@@ -3519,7 +3519,8 @@ function paintDocReaderBody(doc, paraId) {
     docParagraphs.find(p => p.isPreamble === true)?.text || ''
   ).trim();
   const paragraphs = docParagraphs.filter(p => {
-    if (isReaderNoiseStub(p.text)) return false;
+    // In follow-up reports "State party's response: …" and "Date of adoption of Views: …" are the content.
+    if (doc.jurisDecisionType !== 'Follow-up report' && isReaderNoiseStub(p.text)) return false;
     // Class A: a non-preamble paragraph that repeats the preamble verbatim
     // (older `annotated-cedaw-gr*` extraction emitted the entire document
     // twice — once with isPreamble=true, once as ¶1 with identical text).
