@@ -10,9 +10,11 @@ paragraphs. This script writes, for every document,
                                  headings, metadata, JSON-LD, cites / cited by
     <out>/d/<docId>.md           (with --markdown) the same text as Markdown
 
-plus <out>/d/index.html (the collection index that links them all) and
-<out>/sitemap-docs.xml. Pages are plain HTML with one shared stylesheet and
-no JavaScript; each links to the paragraph in the app.
+plus <out>/d/index.html (the collection index that links them all),
+<out>/country/<state>/index.html (the decisions concerning one State;
+country/index.html lists the States) and <out>/sitemap-docs.xml. Pages are
+plain HTML with one shared stylesheet and no JavaScript; each links to the
+paragraph in the app.
 
 A General Comment with an official Spanish text (docs/corpus.es.json) also gets
 <out>/es/d/<docId>/index.html: the same page in Spanish, paragraphs without a
@@ -29,8 +31,10 @@ import gzip
 import html
 import json
 import re
-from collections import defaultdict
+import unicodedata
+from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
@@ -152,7 +156,7 @@ FORMER_OFFICE = {
 }
 
 # The last date on which all the pages changed (set it when a change is published), for the sitemap
-PAGES_CHANGED = "2026-12-27"
+PAGES_CHANGED = "2026-12-31"
 
 
 def esc(s) -> str:
@@ -443,7 +447,7 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
     if kind == "sp" and d.get("mandate"):
         sub.append(f"Mandate-holder: {esc(d['mandate'])}")
     if kind == "jur" and d.get("country"):
-        sub.append(f"State party: {esc(d['country'])}")
+        sub.append("State party: " + ", ".join(f'<a href="../../country/{state_slug(c)}/">{esc(c)}</a>' for c in d["country"].split(",")))
     if kind == "jur" and d.get("outcome"):
         sub.append(f"Outcome: {esc(str(d['outcome']).replace('_', ' '))}")
 
@@ -562,8 +566,14 @@ h3,h4,h5{text-transform:none;letter-spacing:0;font-size:14px}
 .pt p{margin:0}.fn a{text-decoration:none;font-size:.75em}
 .notes{font-size:13px;color:var(--ink2);margin:.4em 0 0;padding-left:1.4em}
 .links{font-size:14px}.links ul{padding-left:1.2em}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.kpi div{border-top:2px solid var(--accent);padding-top:6px}
+.kpi dt{font-size:14px;line-height:1.35;color:var(--ink2)}.kpi dd{margin:0;font-size:26px;line-height:1.2}
+.cases{list-style:none;padding:0;margin:8px 0 0}.cases li{border-top:1px solid var(--rule);padding:9px 0;line-height:1.4}
+.cases span{display:block;font-size:14px;color:var(--ink2)}.cases b{font-weight:600;color:var(--ink)}
+summary{cursor:pointer;color:var(--accent);font-size:15px;padding:10px 0;border-top:1px solid var(--rule)}
+.az{list-style:none;padding:0;columns:3 200px;column-gap:28px}.az li{break-inside:avoid;padding:3px 0;line-height:1.4}.az span{color:var(--ink2);font-size:14px}
 footer{max-width:760px;margin:0 auto;padding:20px;border-top:1px solid var(--rule);font-size:12px;color:var(--ink2)}
-@media (max-width:600px){.para{grid-template-columns:1fr}.pn{padding:0}}
+@media (max-width:600px){.para{grid-template-columns:1fr}.pn{padding:0}.kpi{grid-template-columns:1fr 1fr}.az{columns:1}.az li{padding:8px 0}}
 """
 
 
@@ -578,6 +588,8 @@ def index_page(docs, have):
         if kind not in groups:
             continue
         parts.append(f'<h2 id="{kind}">{esc(COLLECTION[kind][0])}</h2>')
+        if kind == "jur":
+            parts.append('<p><a href="../country/">The same decisions by State</a></p>')
         for body in sorted(groups[kind]):
             items = sorted(groups[kind][body], reverse=True)
             lis = "".join(f'<li><a href="{esc(i)}/">{esc(s)}</a> {esc(n)} ({y})</li>' for y, s, n, i in items)
@@ -589,8 +601,166 @@ def index_page(docs, have):
 <meta property="og:description" content="Every document in the UN Human Rights Database: Treaty Body General Comments, treaty-body decisions and Special Procedures reports, each with its full paragraph-level text."><meta property="og:url" content="{SITE}d/">
 {PREVIEW}
 <link rel="stylesheet" href="static.css"></head><body>
-<header class="top"><a class="brand" href="{SITE}">UNHRDB</a> › All documents</header><main><h1>All documents</h1>{''.join(parts)}</main><footer>Part of <a href="https://lszoszk.github.io/humanrights/">Human Rights Law as Data</a>, together with <a href="https://lszoszk.github.io/UnitedNations_recommendations/">UHRI+</a> (UN recommendations), <a href="https://lszoszk.github.io/hrc-voting/">HRC Voting</a>, <a href="https://lszoszk.github.io/travaux-preparatoires/">UN Travaux Préparatoires</a>, <a href="https://lszoszk.github.io/ECHR-Dashboard/">HUDOC Researcher</a> and <a href="https://lszoszk.github.io/african-charter-researcher/">African Charter Researcher</a>.</footer></body></html>
+<header class="top"><a class="brand" href="{SITE}">UNHRDB</a> › All documents</header><main><h1>All documents</h1><p>See also: <a href="../country/">treaty body decisions by State</a></p>{''.join(parts)}</main><footer>Part of <a href="https://lszoszk.github.io/humanrights/">Human Rights Law as Data</a>, together with <a href="https://lszoszk.github.io/UnitedNations_recommendations/">UHRI+</a> (UN recommendations), <a href="https://lszoszk.github.io/hrc-voting/">HRC Voting</a>, <a href="https://lszoszk.github.io/travaux-preparatoires/">UN Travaux Préparatoires</a>, <a href="https://lszoszk.github.io/ECHR-Dashboard/">HUDOC Researcher</a> and <a href="https://lszoszk.github.io/african-charter-researcher/">African Charter Researcher</a>.</footer></body></html>
 """
+
+
+# ── Decisions by State ───────────────────────────────────────────────────────
+STATE = {"Czech Republic": "Czechia", "Ivory Coast": "Côte d’Ivoire",                       # short names, as in UHRI+
+         "United Kingdom of Great Britain and Northern Ireland": "United Kingdom"}
+THE = ("Central African", "Democratic ", "Dominican", "Netherlands", "Philippines", "Republic of ", "Russian ", "State of ", "United ")
+OUTCOME = {"violation_found": "Violation found", "merits_no_violation": "No violation found", "inadmissible": "Inadmissible", "discontinued": "Discontinued"}
+MONTHS = "January February March April May June July August September October November December".split()
+GAPS = "https://github.com/lszoszk/generalcomments/blob/main/docs/jur-coverage/missing-cases.csv"
+UHRI = "https://lszoszk.github.io/UnitedNations_recommendations/country/"
+HRC = "https://lszoszk.github.io/hrc-voting/country/"
+# HRC Voting has pages only for States that voted there, some of them under another name.
+HRC_SLUG = {"czechia": "czech-republic", "democratic-republic-of-the-congo": "dr-congo", "united-republic-of-tanzania": "tanzania"}
+NO_HRC = set("""cambodia central-african-republic chad equatorial-guinea guyana jamaica malta monaco new-zealand
+saint-vincent-and-the-grenadines serbia seychelles state-of-palestine suriname tajikistan timor-leste trinidad-and-tobago
+turkmenistan""".split())
+FIRST_CASES = 10         # decisions of a committee shown before "Show earlier decisions"
+
+
+def state_name(country) -> str:
+    """“Venezuela” from “Venezuela (Bolivarian Republic of)”."""
+    name = re.sub(r"\s*\(.*\)$", "", country)
+    return STATE.get(name, name)
+
+
+def state_slug(country) -> str:
+    """The address of the State's page, the same as in UHRI+."""
+    name = unicodedata.normalize("NFKD", state_name(country).replace("’", "'")).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def plural(n, word) -> str:
+    return f"{n:,} {word}{'' if n == 1 else 's'}"
+
+
+def adopted(d) -> tuple[tuple, str]:
+    """Sort key and printed date of a decision. Where the document gives no full date
+    (“… July 2009”), it comes from the OHCHR catalogue, or else only the year is given."""
+    for raw in (d.get("adoptionDate"), d.get("jurisDecisionDate")):
+        m = re.search(r"(\d{1,2})\.?\s?([A-Za-z]{3})[a-z]*\.?\s?(\d{4})", raw or "")
+        month = next((i for i, x in enumerate(MONTHS, 1) if m and x[:3].lower() == m[2].lower()), 0)
+        if month:
+            return (int(m[3]), month, int(m[1])), f"{int(m[1])} {MONTHS[month - 1]} {m[3]}"
+    return (int(doc_year(d) or 0), 0, 0), doc_year(d)
+
+
+def is_decision(d) -> bool:
+    """Not a follow-up report (which may cover several States) and not a corrigendum."""
+    name = d.get("name") or ""
+    return not (d.get("jurisDecisionType") == "Follow-up report" or name.startswith("Follow-up report")
+                or (name.startswith("v. ") and not d.get("communicationNumbers")) or "-corr-" in d["docId"])
+
+
+def case_item(d) -> str:
+    link = f'<li><a href="../../d/{esc(d["docId"])}/">'
+    date, symbol = adopted(d)[1], doc_meta(d)[1]
+    if not is_decision(d):
+        name = "Corrigendum" if "-corr-" in d["docId"] else "Follow-up report on individual communications"
+        return f'{link}{name}</a><span>{" · ".join(esc(x) for x in (date, symbol) if x)}</span></li>'
+    outcome, topic = OUTCOME.get(d.get("outcome")), d.get("subjectMatter") or ""
+    topic = clip("; ".join(topic) if isinstance(topic, list) else topic, 160)
+    facts = " · ".join(x for x in (f"<b>{outcome}</b>" if outcome else "Outcome: see the text", esc(date), esc(symbol)) if x)
+    return (f"{link}{esc(decision_title(d).rsplit(' (', 1)[0])}</a><span>{facts}</span>"
+            + (f"<span>{esc(topic[:1].upper() + topic[1:])}</span>" if topic else "") + "</li>")
+
+
+def state_shell(path, title, desc, body, state="") -> str:
+    url, up = SITE + path, "../../" if state else "../"
+    trail = [("UNHRDB", SITE), ("Decisions by State", f"{SITE}country/")] + ([(state, url)] if state else [])
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "@id": url, "url": url, "name": title, "description": desc, "inLanguage": "en", "isPartOf": {"@id": SITE + "#dataset"}},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(trail, 1)]}]}
+    crumbs = f'› <a href="../">Decisions by State</a> › {esc(state)}' if state else "› Decisions by State"
+    return f"""<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{url}"><meta property="og:site_name" content="UN Human Rights Database (UNHRDB)">
+{PREVIEW}
+<link rel="stylesheet" href="{up}d/static.css">
+<script>/* cookie-free page counter (GoatCounter), one address for all State pages; not for Do-Not-Track or automation */
+if(navigator.doNotTrack!=="1"&&window.doNotTrack!=="1"&&!navigator.webdriver&&location.hostname.indexOf("github.io")>-1){{window.goatcounter={{path:"/generalcomments/country/",title:"UNHRDB State pages"}};var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.dataset.goatcounter="https://lszoszk.goatcounter.com/count";document.head.appendChild(g)}}</script>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+</head><body>
+<header class="top"><a class="brand" href="{SITE}">UNHRDB</a> <span class="crumbs">{crumbs}</span></header>
+<main>
+{body}
+</main>
+<footer>Texts: United Nations; check the official text before relying on it. Database: Szoszkiewicz &amp; Kowalska, <a href="{DOI}">UNHRDB — UN Human Rights Database</a> (Zenodo), CC BY-NC-SA 4.0. Page views are counted with cookie-free <a href="https://www.goatcounter.com/">GoatCounter</a>.<br>Part of <a href="https://lszoszk.github.io/humanrights/">Human Rights Law as Data</a>, together with <a href="https://lszoszk.github.io/UnitedNations_recommendations/">UHRI+</a> (UN recommendations), <a href="https://lszoszk.github.io/hrc-voting/">HRC Voting</a>, <a href="https://lszoszk.github.io/travaux-preparatoires/">UN Travaux Préparatoires</a>, <a href="https://lszoszk.github.io/ECHR-Dashboard/">HUDOC Researcher</a> and <a href="https://lszoszk.github.io/african-charter-researcher/">African Charter Researcher</a>.</footer>
+</body></html>
+"""
+
+
+def state_page(slug, items) -> str:
+    labels = sorted({c for d in items for c in d["country"].split(",") if state_slug(c) == slug})
+    name = state_name(labels[0])
+    to = ("the " if name.startswith(THE) else "") + name
+    items = sorted(items, key=lambda d: (adopted(d)[0], d["docId"]), reverse=True)
+    cases, other = [d for d in items if is_decision(d)], [d for d in items if not is_decision(d)]
+    tally = lambda ds: Counter(OUTCOME.get(d.get("outcome")) for d in ds)
+    by = defaultdict(list)
+    for d in cases:
+        by[d["committee"]].append(d)
+    bodies = sorted(by, key=lambda b: (-len(by[b]), b))
+    parts = [f"<h1>UN treaty body decisions on complaints against {esc(to)}</h1>"]
+    desc = f"Follow-up reports of UN treaty bodies on individual complaints against {to}, with full texts."
+    if cases:
+        first, last, n = adopted(cases[-1])[0][0], adopted(cases[0])[0][0], tally(cases)
+        span = f"adopted in {first}" if first == last else f"adopted between {first} and {last}"
+        desc = (f"{plural(len(cases), 'decision')} on individual complaints against {to}, {span}: "
+                f"{', '.join(f'{COMMITTEE[b][0]} ({len(by[b])})' for b in bodies)}. Outcomes, topics and full texts.")
+        search = f"{SITE}?scope=jur&cy={'|'.join(quote(c) for c in labels)}"
+        parts.append(f"<p>UNHRDB holds {plural(len(cases), 'decision')} of UN treaty bodies on complaints (individual communications) against {esc(to)}, {span}.</p>")
+        if len(cases) >= 5:                                    # fewer are read faster from the list itself
+            parts += ['<dl class="kpi">' + "".join(f"<div><dt>{o}</dt><dd>{n[o]}</dd></div>" for o in OUTCOME.values()) + "</dl>",
+                      f'<p class="meta">{plural(n[None], "decision")} {"is" if n[None] == 1 else "are"} not yet classified by outcome and not included in these figures.</p>' if n[None] else ""]
+        parts += [f'<p><a href="{esc(search)}">Search the text of these decisions in UNHRDB</a></p>']
+        for b in bodies:
+            ds, k = by[b], tally(by[b])
+            outcomes = " · ".join(f"{o.lower()} {k[o]}" for o in OUTCOME.values() if k[o]) + (f" · not yet classified {k[None]}" if k[None] else "")
+            parts.append(f"<h2>{esc(COMMITTEE[b][0])} ({len(ds)})</h2>" + (f'<p class="meta">{outcomes}</p>' if len(bodies) > 1 and len(ds) > 1 else "")
+                         + f'<ol class="cases">{"".join(map(case_item, ds[:FIRST_CASES]))}</ol>'
+                         + (f'<details><summary>Show {plural(len(ds) - FIRST_CASES, "earlier decision")}</summary>'
+                            f'<ol class="cases">{"".join(map(case_item, ds[FIRST_CASES:]))}</ol></details>' if len(ds) > FIRST_CASES else ""))
+    if other:
+        parts.append(f"<h2>Follow-up reports and corrigenda ({len(other)})</h2>"
+                     f'<ol class="cases">{"".join(map(case_item, other))}</ol>')
+    parts.append(f"""<h2>How to read these numbers</h2>
+<p>A committee may consider complaints only against States that have accepted this procedure under a given treaty. Therefore, a higher number of decisions does not mean a worse human rights record. The outcomes are labels assigned in UNHRDB, and a decision may find a violation of some articles only. A small number of decisions, mostly older ones, are missing, as they are not available online in English (<a href="{GAPS}">list</a>).</p>""")
+    also = [] if slug == "yugoslavia" else [f'<a href="{UHRI}{slug}/">UN recommendations to {esc(to)}</a> (UHRI+)']
+    if slug not in NO_HRC:
+        also.append(f'<a href="{HRC}{HRC_SLUG.get(slug, slug)}/">how {esc(to)} voted in the Commission on Human Rights and the Human Rights Council</a> (HRC Voting)')
+    parts.append(f"<p>See also: {' and '.join(also)}.</p>")
+    title = f"{name}: UN treaty body decisions on individual complaints"
+    return state_shell(f"country/{slug}/", title, clip(desc, 300), "\n".join(p for p in parts if p), name)
+
+
+def state_pages(docs, have) -> dict:
+    """Address → (page, date) for every State with a decision, and for their index."""
+    states, names = defaultdict(list), {}
+    for d in (docs[i] for i in have if docs[i].get("type") == "jur" and docs[i].get("country")):
+        for slug, name in {state_slug(c): state_name(c) for c in d["country"].split(",")}.items():
+            states[slug].append(d)
+            names[slug] = name
+    changed = lambda ds: max([PAGES_CHANGED] + [d.get("firstAddedAt") or "" for d in ds])
+    pages = {f"country/{s}/": (state_page(s, ds), changed(ds)) for s, ds in sorted(states.items())}
+    total = sum(is_decision(d) for d in {d["docId"]: d for ds in states.values() for d in ds}.values())
+    rows = "".join(f'<li><a href="{s}/">{esc(names[s])}</a> <span>{sum(map(is_decision, states[s])) or "–"}</span></li>' for s in sorted(states))
+    title = "UN treaty body decisions by State | UNHRDB"
+    desc = f"{total:,} decisions of UN treaty bodies on individual complaints against {len(states)} States, with outcomes, topics and full texts."
+    body = (f"<h1>UN treaty body decisions by State</h1>\n<p>UNHRDB holds {total:,} decisions of UN treaty bodies on complaints (individual communications) "
+            f"against {len(states)} States. The State pages present the outcomes and topics of these decisions, with links to the full texts.</p>\n"
+            f'<ul class="az">{rows}</ul>')
+    return {"country/": (state_shell("country/", title, desc, body), max(date for _, date in pages.values())), **pages}
 
 
 def main():
@@ -628,6 +798,10 @@ def main():
                 encoding="utf-8")
     (out / "static.css").write_text(CSS, encoding="utf-8")
     (out / "index.html").write_text(index_page(docs, targets), encoding="utf-8")
+    states = state_pages(docs, [i for i in docs if paras.get(i)])
+    for path, (page, _) in states.items():
+        (Path(args.out) / path).mkdir(parents=True, exist_ok=True)
+        (Path(args.out) / path / "index.html").write_text(page, encoding="utf-8")
     es_path = DOCS / "corpus.es.json"
     es = {p["id"]: p for p in json.load(open(es_path))} if es_path.exists() else {}
     es_targets = [i for i in targets if es and has_es(docs[i])]
@@ -643,6 +817,7 @@ def main():
     mod = lambda i: max(PAGES_CHANGED, docs[i].get("firstAddedAt") or "")
     sm += [f"  <url><loc>{SITE}d/{i}/</loc><lastmod>{mod(i)}</lastmod></url>" for i in targets]
     sm += [f"  <url><loc>{SITE}es/d/{i}/</loc><lastmod>{mod(i)}</lastmod></url>" for i in es_targets]
+    sm += [f"  <url><loc>{SITE}{path}</loc><lastmod>{date}</lastmod></url>" for path, (_, date) in states.items()]
     sm.append("</urlset>")
     (Path(args.out) / "sitemap-docs.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     mb = lambda b: f"{b / 1e6:.1f} MB"
