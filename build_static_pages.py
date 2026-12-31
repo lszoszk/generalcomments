@@ -477,8 +477,8 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
         label, pn = (para_label(p), "pn pre") if p.get("isPreamble") else (f"¶{para_label(p)}", "pn")
         txt, used = text_html(p, a)
         notes = "".join(f'<li id="{a}-fn{n}" value="{n}">{esc(t)} <a href="#{a}-r{n}" aria-label="back">↩</a></li>' for n, t in used)
-        # notes of a decision that hang on its heading, not on the text; the reader lists them the same way
-        loose = [f for f in p.get("footnotes") or [] if kind == "jur" and f.get("anchored") is False and f.get("text")]
+        # notes without a marker in the text (they hang on a heading); the reader lists them the same way
+        loose = [f for f in p.get("footnotes") or [] if f.get("anchored") is False and f.get("text")]
         unmarked = "".join(f'<li id="{a}-fn{f["n"]}" value="{f["n"]}">{esc(f["text"])}</li>' for f in loose)
         if unmarked:
             unmarked = f'<p class="notes">Notes not marked in the text</p><ol class=notes>{unmarked}</ol>'
