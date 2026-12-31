@@ -16,15 +16,15 @@
   },
   "files": {
     "documents.json": {
-      "sha": "855cfc107639cb0d",
-      "bytes": 21410232
+      "sha": "e09a4e32617cc427",
+      "bytes": 21410195
     },
     "documents-lite.json": {
-      "sha": "d592266c497f96a5",
-      "bytes": 10675340
+      "sha": "84fbf2a70cb452dd",
+      "bytes": 10675303
     },
     "facets.json": {
-      "sha": "54b624b6c8864cff",
+      "sha": "79101027af29c474",
       "bytes": 8473
     },
     "shards/jur_CAT_1990-1994.json": {
@@ -70,8 +70,8 @@
       "paragraphs": 5045
     },
     "shards/jur_CAT_unknown.json": {
-      "sha": "8a20289bde63c5e0",
-      "bytes": 1025251,
+      "sha": "bff7ea1569dd55f3",
+      "bytes": 1023563,
       "documents": 20,
       "paragraphs": 1096
     },
@@ -226,8 +226,8 @@
       "paragraphs": 101
     },
     "shards/jur_CCPR_unknown.json": {
-      "sha": "8f0df5fa053f03a0",
-      "bytes": 1685349,
+      "sha": "19cf721da61da783",
+      "bytes": 1682609,
       "documents": 35,
       "paragraphs": 1185
     },
@@ -325,5 +325,5 @@
     ]
   },
   "diagnostics": [],
-  "note": "Addition of 28 December 2026: missing adoption dates of 237 decisions, and the year of one more, taken from the documents. 31 December 2026: full text of 62 documents (51 decisions and 11 reports) that had lost paragraphs on import; 5 flags of partial inadmissibility added. 31 December 2026: 891 endnotes added to 125 decisions; the import had read only footnotes. 31 December 2026: full text of 302 further documents (286 decisions and 16 reports) that had lost paragraphs or separate opinions on import; 7 outcomes corrected; 42 flags of partial inadmissibility added. 31 December 2026: 379 paragraphs that had been glued to the preceding one split off in 156 decisions; their printed numbers moved from the text to the paragraph number, nothing else in the text changed. 31 December 2026: outcome recorded for 216 decisions that had none or only a general label; 24 flags of partial inadmissibility added. 31 December 2026: outcome recorded for 9 further decisions (6 on admissibility only, 3 where only the Optional Protocol was breached)."
+  "note": "Addition of 28 December 2026: missing adoption dates of 237 decisions, and the year of one more, taken from the documents. 31 December 2026: full text of 62 documents (51 decisions and 11 reports) that had lost paragraphs on import; 5 flags of partial inadmissibility added. 31 December 2026: 891 endnotes added to 125 decisions; the import had read only footnotes. 31 December 2026: full text of 302 further documents (286 decisions and 16 reports) that had lost paragraphs or separate opinions on import; 7 outcomes corrected; 42 flags of partial inadmissibility added. 31 December 2026: 379 paragraphs that had been glued to the preceding one split off in 156 decisions; their printed numbers moved from the text to the paragraph number, nothing else in the text changed. 31 December 2026: outcome recorded for 216 decisions that had none or only a general label; 24 flags of partial inadmissibility added. 31 December 2026: outcome recorded for 9 further decisions (6 on admissibility only, 3 where only the Optional Protocol was breached). 31 December 2026: 4 reports covering many cases no longer carry the outcome of a single decision."
 }
