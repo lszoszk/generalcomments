@@ -4,7 +4,7 @@
   "scope": "all",
   "counts": {
     "documents": 4468,
-    "paragraphs": 161553,
+    "paragraphs": 161570,
     "shards": 41,
     "treaties": 8,
     "countries": 138,
@@ -16,15 +16,15 @@
   },
   "files": {
     "documents.json": {
-      "sha": "8e4b05a5ea682b3d",
+      "sha": "e91c449ff6543d94",
       "bytes": 21406775
     },
     "documents-lite.json": {
-      "sha": "9b0e95a4697ce77e",
+      "sha": "15eca9951d3562ea",
       "bytes": 10670910
     },
     "facets.json": {
-      "sha": "8a13e38787b71166",
+      "sha": "86f5603c47268177",
       "bytes": 8474
     },
     "shards/jur_CAT_1990-1994.json": {
@@ -40,8 +40,8 @@
       "paragraphs": 3112
     },
     "shards/jur_CAT_2000-2004.json": {
-      "sha": "316850de5f4e21ce",
-      "bytes": 3888771,
+      "sha": "cf943c90aaeb99d5",
+      "bytes": 3888997,
       "documents": 79,
       "paragraphs": 3288
     },
@@ -136,26 +136,26 @@
       "paragraphs": 3047
     },
     "shards/jur_CCPR_1996-1997.json": {
-      "sha": "e061b72a50d6ed50",
-      "bytes": 4039461,
+      "sha": "66a27288ce5b40a9",
+      "bytes": 4056065,
       "documents": 97,
-      "paragraphs": 3648
+      "paragraphs": 3662
     },
     "shards/jur_CCPR_1998-1999.json": {
-      "sha": "f363daacd9029f44",
-      "bytes": 3349236,
+      "sha": "f2a08e14b937ac90",
+      "bytes": 3354426,
       "documents": 87,
-      "paragraphs": 2954
+      "paragraphs": 2957
     },
     "shards/jur_CCPR_2000-2001.json": {
-      "sha": "92e7320379de76fa",
-      "bytes": 4905877,
+      "sha": "fa3eb3fde5df19c5",
+      "bytes": 4905889,
       "documents": 116,
       "paragraphs": 4315
     },
     "shards/jur_CCPR_2002-2003.json": {
-      "sha": "5a252b595b4d439b",
-      "bytes": 5949080,
+      "sha": "953ae34952d1f936",
+      "bytes": 5949095,
       "documents": 143,
       "paragraphs": 5188
     },
@@ -325,5 +325,5 @@
     ]
   },
   "diagnostics": [],
-  "note": "Addition of 28 December 2026: missing adoption dates of 237 decisions, and the year of one more, taken from the documents. 31 December 2026: full text of 62 documents (51 decisions and 11 reports) that had lost paragraphs on import; 5 flags of partial inadmissibility added. 31 December 2026: 891 endnotes added to 125 decisions; the import had read only footnotes. 31 December 2026: full text of 302 further documents (286 decisions and 16 reports) that had lost paragraphs or separate opinions on import; 7 outcomes corrected; 42 flags of partial inadmissibility added. 31 December 2026: 379 paragraphs that had been glued to the preceding one split off in 156 decisions; their printed numbers moved from the text to the paragraph number, nothing else in the text changed. 31 December 2026: outcome recorded for 216 decisions that had none or only a general label; 24 flags of partial inadmissibility added. 31 December 2026: outcome recorded for 9 further decisions (6 on admissibility only, 3 where only the Optional Protocol was breached). 31 December 2026: 4 reports covering many cases no longer carry the outcome of a single decision. 1 January 2027: 621 paragraphs that were absent or cut off restored from the UN files in 221 decisions; 394 of them were read from scans and carry the OCR mark. 1 January 2027: leftover scan coordinates removed from the text of 228 paragraphs in 76 decisions."
+  "note": "Addition of 28 December 2026: missing adoption dates of 237 decisions, and the year of one more, taken from the documents. 31 December 2026: full text of 62 documents (51 decisions and 11 reports) that had lost paragraphs on import; 5 flags of partial inadmissibility added. 31 December 2026: 891 endnotes added to 125 decisions; the import had read only footnotes. 31 December 2026: full text of 302 further documents (286 decisions and 16 reports) that had lost paragraphs or separate opinions on import; 7 outcomes corrected; 42 flags of partial inadmissibility added. 31 December 2026: 379 paragraphs that had been glued to the preceding one split off in 156 decisions; their printed numbers moved from the text to the paragraph number, nothing else in the text changed. 31 December 2026: outcome recorded for 216 decisions that had none or only a general label; 24 flags of partial inadmissibility added. 31 December 2026: outcome recorded for 9 further decisions (6 on admissibility only, 3 where only the Optional Protocol was breached). 31 December 2026: 4 reports covering many cases no longer carry the outcome of a single decision. 1 January 2027: 621 paragraphs that were absent or cut off restored from the UN files in 221 decisions; 394 of them were read from scans and carry the OCR mark. 1 January 2027: leftover scan coordinates removed from the text of 228 paragraphs in 76 decisions. 1 January 2027: text kept as tracked insertions in the UN Word files restored in 10 decisions; 17 paragraphs added."
 }
