@@ -156,9 +156,6 @@ FORMER_OFFICE = {
     "e-cn-4-sub-2-200-rev-1": ("Special Rapporteur of the Sub-Commission", 1960),
 }
 
-# The study of 1960 is by the Special Rapporteur of the Sub-Commission; the data name the first holder of the mandate (1986)
-HOLDER = {"e-cn-4-sub-2-200-rev-1": "Arcot Krishnaswami"}
-
 # The last date on which all the pages changed (set it when a change is published), for the sitemap
 PAGES_CHANGED = "2026-12-31"
 
@@ -171,8 +168,6 @@ def load_corpus():
     docs = {d["docId"]: d for d in json.load(open(DOCS / "documents.json"))}
     for d in json.load(open(DOCS / "jur" / "documents-lite.json")):
         docs.setdefault(d["docId"], d)
-    for doc_id, holder in HOLDER.items():
-        docs[doc_id]["mandate"] = holder
     paras = defaultdict(list)
     for p in json.load(open(DOCS / "corpus.json")):
         paras[p["docId"]].append(p)
