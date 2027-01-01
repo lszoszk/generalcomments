@@ -5,7 +5,7 @@
 ## What is in it
 
 - Treaty Body General Comments and General Recommendations: 195 documents, 7,876 paragraphs, all ten UN treaty bodies, 1972–2026.
-- Individual-communication decisions (views, admissibility decisions) of 8 treaty bodies: 4,468 decisions, 161,553 paragraphs, 1977–2025.
+- Individual-communication decisions (views, admissibility decisions) of 8 treaty bodies: 4,468 decisions, 161,553 paragraphs, 1977–2026.
 - Thematic reports of the UN Special Procedures: 1,631 reports from all 46 thematic mandates, 166,378 paragraphs, 1960–2026. Country-visit reports, communications and addenda are out of scope.
 - Recommendations to States (concluding observations, Universal Periodic Review and Special Procedures recommendations) from OHCHR's Universal Human Rights Index, served live.
 - The official Spanish text of 191 of the 195 General Comments (7,587 paragraphs; CRC/C/GC/27, CRPD/C/GC/9–10 and CCPR/C/GC/38, adopted in autumn 2026, are not yet published in Spanish), from UN Documents (Word files, the 2008 compilation HRI/GEN/1/Rev.9 for the older ones), matched to the English paragraphs one by one. Add lang=es to a link to read and search them. Jurisprudence, Special Procedures reports and recommendations to States are English only.
@@ -22,6 +22,8 @@ General Comments are authoritative interpretations of a treaty by its monitoring
 - A search: https://lszoszk.github.io/generalcomments/?q=<terms> (operators and filters below).
 - Every document as a plain HTML page without JavaScript, full text with paragraph anchors: https://lszoszk.github.io/generalcomments/d/<document-id>/#p<paragraph>, e.g. https://lszoszk.github.io/generalcomments/d/ccpr-c-gc-36/#p12. Index of all documents: https://lszoszk.github.io/generalcomments/d/
 - The decisions on individual complaints against one State, with outcomes and topics: https://lszoszk.github.io/generalcomments/country/<state>/, e.g. https://lszoszk.github.io/generalcomments/country/spain/. Index of States: https://lszoszk.github.io/generalcomments/country/
+- The General Comments and General Recommendations of one committee: https://lszoszk.github.io/generalcomments/committee/<committee>/, e.g. https://lszoszk.github.io/generalcomments/committee/crc/. Index of committees: https://lszoszk.github.io/generalcomments/committee/
+- The thematic reports of one Special Procedures mandate, grouped by mandate-holder: https://lszoszk.github.io/generalcomments/mandate/<mandate>/, e.g. https://lszoszk.github.io/generalcomments/mandate/torture/. Index of mandates: https://lszoszk.github.io/generalcomments/mandate/
 - Cite the underlying UN document by its symbol and paragraph (e.g. CCPR/C/GC/36, para. 12); the official text is at https://docs.un.org/en/<symbol>.
 - Cite the database itself as: Szoszkiewicz, Ł., & Kowalska, Z. (2026). UNHRDB — UN Human Rights Database (Version 2.2.0). Zenodo. https://doi.org/10.5281/zenodo.10495719
 

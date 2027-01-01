@@ -12,6 +12,8 @@ original document symbol and context.
 
 - **Live application:** https://lszoszk.github.io/generalcomments/
 - **Search with other human rights systems:** https://lszoszk.github.io/humanrights/
+- **General Comments by committee:** https://lszoszk.github.io/generalcomments/committee/
+- **Special Procedures reports by mandate:** https://lszoszk.github.io/generalcomments/mandate/
 - **Decisions by State:** https://lszoszk.github.io/generalcomments/country/
 - **General Comments dataset:** https://huggingface.co/datasets/lszoszk/treaty-bodies-general-comments
 - **MCP integration:** https://github.com/lszoszk/mcp-unhrdb
