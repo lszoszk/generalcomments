@@ -4578,6 +4578,7 @@ function syncCountryFilterVisibility() {
 const OUTCOME_LABELS = {
   violation_found:    'Violation found',
   inadmissible:       'Inadmissible',
+  admissible:         'Admissible',
   discontinued:       'Discontinued',
   merits_no_violation:'No violation on merits',
   views:              'Views adopted',
