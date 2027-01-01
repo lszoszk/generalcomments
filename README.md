@@ -23,13 +23,13 @@ original document symbol and context.
 
 ## Coverage
 
-The December 2026 public build contains 335,217 searchable paragraphs across 6,298
+The December 2026 public build contains 335,209 searchable paragraphs across 6,294
 documents:
 
 | Collection | Coverage |
 |---|---:|
 | Treaty Body General Comments and Recommendations | 195 documents |
-| Individual-communication jurisprudence | 4,472 cases from 8 mechanisms |
+| Individual-communication jurisprudence | 4,468 cases from 8 mechanisms |
 | Thematic Special Procedures reports | 1,631 reports from 46 mandates |
 | Recommendations to States (UHRI, live) | 267,942 records from 70 mechanisms to 199 States, 2006–2026 |
 
