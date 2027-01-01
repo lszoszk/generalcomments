@@ -405,13 +405,26 @@ test('R23. zoteroMetadata · an open document exposes Highwire citation tags; th
   await bootApp(page, '/index.html#documents/crc-c-gc-25');
   await expect(page.locator('.docs-reader-title')).toContainText(/digital environment/i, { timeout: 15_000 });
   const meta = (name: string) => page.locator(`head meta[name="${name}"]`).getAttribute('content');
-  expect(await meta('citation_technical_report_number')).toBe('CRC/C/GC/25');
+  expect(await meta('citation_technical_report_number')).toBe('UN Doc CRC/C/GC/25');
   // Trailing comma keeps the institution in one name field in Zotero.
   expect(await meta('citation_author')).toBe('Committee on the Rights of the Child,');
   expect(await meta('citation_technical_report_institution')).toBe('United Nations');
   expect(await meta('citation_publication_date')).toBe('2021/03/02');
   expect(await meta('citation_public_url')).toContain('documents/crc-c-gc-25');
   expect(await meta('citation_title')).toMatch(/digital environment/i);
+  // A comma inside the name would become two persons in Zotero.
+  await page.goto('/index.html#documents/e-c-12-2000-4');
+  await expect.poll(() => meta('citation_technical_report_number')).toBe('UN Doc E/C.12/2000/4');
+  expect(await meta('citation_author')).toBe('CESCR,');
+  // A decision is saved as a Case, not as a report.
+  await page.goto('/index.html#documents/ccpr-c-133-d-2904-2907-2016');
+  await expect.poll(() => meta('z:itemType')).toBe('case');
+  expect(await meta('z:court')).toBe('Human Rights Committee');
+  await expect(page.locator('head meta[name="citation_author"]')).toHaveCount(0);
+  // A report dated by year only gets no invented day.
+  await page.goto('/index.html#documents/a-hrc-17-30');
+  await expect.poll(() => meta('citation_technical_report_number')).toBe('UN Doc A/HRC/17/30');
+  expect(await meta('citation_publication_date')).toBe('2011');
   // Leaving the reader for the empty search view removes the tags, so the
   // connector falls back to saving a plain web page for the app itself.
   await page.locator('nav a[href="#search"]').first().click();
