@@ -16,15 +16,15 @@
   },
   "files": {
     "documents.json": {
-      "sha": "55fccec82ebe5a4b",
-      "bytes": 21406912
+      "sha": "6d16fdb78fcc092d",
+      "bytes": 21406949
     },
     "documents-lite.json": {
-      "sha": "d31db2d6a87799dc",
-      "bytes": 10671099
+      "sha": "8f8ef5e9bc585335",
+      "bytes": 10671084
     },
     "facets.json": {
-      "sha": "c232d833a6ab9fa6",
+      "sha": "8a13e38787b71166",
       "bytes": 8474
     },
     "shards/jur_CAT_1990-1994.json": {
@@ -52,14 +52,14 @@
       "paragraphs": 3755
     },
     "shards/jur_CAT_2010-2014.json": {
-      "sha": "b17893d3450aa1c3",
-      "bytes": 8084087,
+      "sha": "abadbc52b921b716",
+      "bytes": 8083842,
       "documents": 160,
       "paragraphs": 6108
     },
     "shards/jur_CAT_2015-2019.json": {
-      "sha": "bf9408b65d518e7c",
-      "bytes": 12898888,
+      "sha": "5d77b7746265372c",
+      "bytes": 12898780,
       "documents": 322,
       "paragraphs": 9778
     },
@@ -250,8 +250,8 @@
       "paragraphs": 23
     },
     "shards/jur_CRC.json": {
-      "sha": "023b18c4e526dd2b",
-      "bytes": 8927569,
+      "sha": "b0bed7de9a4cbb45",
+      "bytes": 8927501,
       "documents": 196,
       "paragraphs": 6980
     },
