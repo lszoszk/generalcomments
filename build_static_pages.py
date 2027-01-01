@@ -156,6 +156,12 @@ FORMER_OFFICE = {
     "e-cn-4-sub-2-200-rev-1": ("Special Rapporteur of the Sub-Commission", 1960),
 }
 
+# The organ a report went to, from its symbol (_unOrgan in the app)
+ORGAN = (("A/HRC/", "United Nations Human Rights Council"), ("E/CN.4/", "United Nations Commission on Human Rights"),
+         ("A/CONF", "United Nations"), ("A/", "United Nations General Assembly"), ("", "United Nations"))
+# A report title that names the mandate itself
+OFFICE = re.compile(r"Special Rapporteur|Independent Expert|Working Group|Representative")
+
 # The last date on which all the pages changed (set it when a change is published), for the sitemap
 PAGES_CHANGED = "2026-12-31"
 
@@ -340,7 +346,7 @@ def head(d, ps, lang="en") -> tuple[str, str]:
             "Full text by paragraph, with links to the decisions and general comments it cites.") if x)
     else:
         mandate = mandate_name(d)
-        named = re.search(r"Special Rapporteur|Independent Expert|Working Group|Representative", name)
+        named = OFFICE.search(name)
         short = d.get("nameShort") or name  # some short names are only the first characters of the name
         title = f"{clip(name if len(name) <= 110 or name.startswith(short) else short, 110)} ({'' if named else mandate + ', '}{doc_year(d)})"
         holder = d.get("mandate") or ""
@@ -378,6 +384,47 @@ def provenance(d) -> str:
     return f'<aside class="note warn">{esc(msg)} We are working on it; check quotations against the official text.</aside>'
 
 
+def iso_date(d, sep="-") -> str:
+    """1981-07-30, or 1990-11 or only the year where the data give no more."""
+    m = re.fullmatch(r"(?:(\d{1,2})\.? )?([A-Z][a-z]{2})[a-z]*,? (\d{4})", (d.get("adoptionDate") or "").strip())
+    if not m:
+        return doc_year(d)
+    month = "JanFebMarAprMayJunJulAugSepOctNovDec".index(m[2]) // 3 + 1
+    return sep.join([m[3], f"{month:02}"] + ([m[1].zfill(2)] if m[1] else []))
+
+
+def authors(d, lang="en") -> list[str]:
+    """The committees of a general comment or decision; for a report, its mandate."""
+    if d.get("type") == "sp":
+        return [mandate_name(d)]
+    return [COMMITTEE[c][lang == "es"] for c in d.get("committees") or [d["committee"]]]
+
+
+def citation_meta(d, url, lang="en") -> str:
+    """What Zotero and other reference managers save from the page, by the rules of
+    updateScholarlyMeta in the app: a comment or a report is a Report with the UN symbol
+    as its number, a decision is a Case."""
+    kind, symbol, name, _, body = doc_meta(d)
+    tags = [("citation_title", name), ("citation_publication_date", iso_date(d, "/")),
+            ("citation_language", lang), ("citation_public_url", url)]
+    if "/D/" in symbol and "-corr-" not in d["docId"]:  # not a follow-up report or a corrigendum
+        tags += [("z:itemType", "case"), ("z:court", COMMITTEE[body][0]), ("z:docketNumber", f"UN Doc {symbol}")]
+    else:
+        who = authors(d, lang)
+        if kind == "sp":  # OSCOLA: the author is the organ the report went to, the mandate stands in the title
+            who = [next(organ for start, organ in ORGAN if symbol.startswith(start))]
+            if not OFFICE.search(name):
+                tags[0] = ("citation_title", f"{name}: Report of the {mandate_name(d)}")
+        # Zotero splits authors at a comma: one at the end keeps an institution whole, one inside makes two persons of it
+        short = "Comité DESC" if lang == "es" else "CESCR"
+        tags += [("citation_author", f"{short if ',' in w else w},") for w in who]
+        tags += [("citation_technical_report_institution", "United Nations"),
+                 ("citation_technical_report_number", f"UN Doc {symbol}")]
+        if lang == "en":
+            tags.append(("citation_abstract", d.get("abstract")))
+    return "\n".join(f'<meta name="{n}" content="{esc(c)}">' for n, c in tags if c)
+
+
 def json_ld(d, url, n_paras, lang="en"):
     kind, symbol, name, date, body = doc_meta(d)
     t = "Report" if kind == "sp" else "CreativeWork"
@@ -391,8 +438,8 @@ def json_ld(d, url, n_paras, lang="en"):
         "identifier": symbol,
         "genre": genre,
         "inLanguage": lang,
-        "author": {"@type": "Organization", "name": body} if body else None,
-        "datePublished": doc_year(d),
+        "author": [{"@type": "Organization", "name": a} for a in authors(d, lang)],
+        "datePublished": iso_date(d),
         "sameAs": d.get("link"),
         "isPartOf": {
             "@type": "Dataset",
@@ -514,6 +561,7 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">{alternates}
+{citation_meta(d, url, lang)}
 <meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:site_name" content="UN Human Rights Database (UNHRDB)">

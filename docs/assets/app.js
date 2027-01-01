@@ -11374,20 +11374,29 @@ function _citePlainURL(doc, para) {
 // document is open in the reader or the dossier. `citation_technical_
 // report_institution` makes the saved item a Report and the UN symbol goes
 // into its report number, so OSCOLA/Bluebook styles print "UN Doc …".
+// A decision is saved as a Case (`z:` names a Zotero field directly).
 // The trailing comma on the author keeps an institution in one field
-// (ZU.cleanAuthor splits "Human Rights Committee" into a person otherwise).
+// (ZU.cleanAuthor splits "Human Rights Committee" into a person otherwise);
+// a comma inside the name would make two persons of it, hence "CESCR".
+// build_static_pages.py (citation_meta) writes the same tags on /d/ pages.
 function clearScholarlyMeta() {
   document.querySelectorAll('meta[data-unhrdb-cite]').forEach(m => m.remove());
 }
-function _citeIsoDate(doc) {
+// [year, month, day], or only [year]: "2011" and "November 1990" must not become
+// the first of the month (and, west of Greenwich, the year before), and a few
+// records hold no date at all ("under article 5," parses as 1 May 2001).
+function _citeDateParts(doc) {
   const raw = doc?.adoptionDate || '';
-  const t = raw ? Date.parse(raw) : NaN;
+  const t = /\d\D+\d{4}$|^\d{4}-\d/.test(raw) ? Date.parse(raw) : NaN;
   if (Number.isFinite(t)) {
     const d = new Date(t);
-    return `${d.getFullYear()}/${String(d.getMonth() + 1).padStart(2, '0')}/${String(d.getDate()).padStart(2, '0')}`;
+    return [d.getFullYear(), d.getMonth() + 1, d.getDate()];
   }
-  const y = doc?.year ?? doc?.adoptionYear;
-  return y ? String(y) : '';
+  const y = raw.match(/\d{4}$/)?.[0] ?? doc?.adoptionYear ?? doc?.year;
+  return y ? [Number(y)] : [];
+}
+function _citeIsoDate(doc) {
+  return _citeDateParts(doc).map(n => String(n).padStart(2, '0')).join('/');
 }
 function updateScholarlyMeta(doc) {
   clearScholarlyMeta();
@@ -11396,15 +11405,28 @@ function updateScholarlyMeta(doc) {
   const keywords = (doc.caseLabels || doc.labels || []).filter(Boolean).join('; ');
   // General comments: the full official title, not the reader's short form.
   const title = doc.type === 'gc' ? (doc.name || f.title) : f.title;
+  const authors = doc.type === 'gc' && doc.committees?.length > 1
+    ? doc.committees.map(c => _CITE_LONG_COMMITTEE[c] || c)
+    : [f.authorLong.includes(',') ? 'CESCR' : f.authorLong];
+  // Not a follow-up report or a corrigendum.
+  const kind = doc.type === 'jur' && f.symbol.includes('/D/') && !doc.docId.includes('-corr-')
+    ? [
+      ['z:itemType', 'case'],
+      ['z:court', f.authorLong],
+      ['z:docketNumber', `UN Doc ${f.symbol}`],
+    ]
+    : [
+      ...authors.map(a => ['citation_author', `${a},`]),
+      ['citation_technical_report_institution', 'United Nations'],
+      ['citation_technical_report_number', `UN Doc ${f.symbol}`],
+      ['citation_publisher', 'United Nations'],
+    ];
   const tags = [
     ['citation_title', title],
-    ['citation_author', f.authorLong ? `${f.authorLong},` : ''],
-    ['citation_technical_report_institution', 'United Nations'],
-    ['citation_technical_report_number', f.symbol],
+    ...kind,
     ['citation_publication_date', _citeIsoDate(doc)],
     ['citation_language', 'en'],
     ['citation_public_url', f.shareUrl],
-    ['citation_publisher', 'United Nations'],
     ['citation_abstract', doc.abstract || ''],
     ['citation_keywords', keywords],
   ];
@@ -11421,11 +11443,8 @@ function updateScholarlyMeta(doc) {
 // CSL-JSON — the exchange format Zotero, Pandoc and citeproc consume
 // directly (File → Import in Zotero; `--citeproc` in Pandoc).
 function _cslDateParts(doc) {
-  const raw = doc?.adoptionDate || '';
-  const t = raw ? Date.parse(raw) : NaN;
-  if (Number.isFinite(t)) { const d = new Date(t); return { 'date-parts': [[d.getFullYear(), d.getMonth() + 1, d.getDate()]] }; }
-  const y = doc?.year ?? doc?.adoptionYear;
-  return y ? { 'date-parts': [[Number(y)]] } : undefined;
+  const parts = _citeDateParts(doc);
+  return parts.length ? { 'date-parts': [parts] } : undefined;
 }
 function _citeCSLJSON(doc, para) {
   const f = _citeBaseFields(doc, para);
