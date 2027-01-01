@@ -153,7 +153,11 @@ FORMER_OFFICE = {
     ("SR Minority Issues", "Rita Izsák-Ndiaye"): ("Independent Expert", 2013),
     ("SR Water and Sanitation", "Catarina de Albuquerque"): ("Independent Expert", 2010),
     "a-hrc-25-56": ("Independent Expert", 2014),
+    "e-cn-4-sub-2-200-rev-1": ("Special Rapporteur of the Sub-Commission", 1960),
 }
+
+# The study of 1960 is by the Special Rapporteur of the Sub-Commission; the data name the first holder of the mandate (1986)
+HOLDER = {"e-cn-4-sub-2-200-rev-1": "Arcot Krishnaswami"}
 
 # The last date on which all the pages changed (set it when a change is published), for the sitemap
 PAGES_CHANGED = "2026-12-31"
@@ -167,6 +171,8 @@ def load_corpus():
     docs = {d["docId"]: d for d in json.load(open(DOCS / "documents.json"))}
     for d in json.load(open(DOCS / "jur" / "documents-lite.json")):
         docs.setdefault(d["docId"], d)
+    for doc_id, holder in HOLDER.items():
+        docs[doc_id]["mandate"] = holder
     paras = defaultdict(list)
     for p in json.load(open(DOCS / "corpus.json")):
         paras[p["docId"]].append(p)
@@ -522,7 +528,7 @@ def render(d, ps, cites, docs, lang="en") -> tuple[str, str]:
 if(navigator.doNotTrack!=="1"&&window.doNotTrack!=="1"&&!navigator.webdriver&&location.hostname.indexOf("github.io")>-1){{var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.dataset.goatcounter="https://lszoszk.goatcounter.com/count";document.head.appendChild(g)}}</script>
 <script type="application/ld+json">{json_ld(d, url, len(ps), lang)}</script>
 </head><body>
-<header class="top"><a class="brand" href="{SITE}">UNHRDB</a> <span class="crumbs">› <a href="{SITE}d/#{kind}">{esc(coll)}</a> › {esc(body)}</span></header>
+<header class="top"><a class="brand" href="{SITE}">UNHRDB</a> <span class="crumbs">› <a href="{SITE}d/#{kind}">{esc(coll)}</a> › <a href="{SITE}{body_path(body)}">{esc(body)}</a></span></header>
 <main>
 <p class="sym">{esc(symbol)}</p>
 <h1>{esc(name)}</h1>
@@ -576,9 +582,9 @@ h3,h4,h5{text-transform:none;letter-spacing:0;font-size:14px}
 .cases{list-style:none;padding:0;margin:8px 0 0}.cases li{border-top:1px solid var(--rule);padding:9px 0;line-height:1.4}
 .cases span{display:block;font-size:14px;color:var(--ink2)}.cases b{font-weight:600;color:var(--ink)}
 summary{cursor:pointer;color:var(--accent);font-size:15px;padding:10px 0;border-top:1px solid var(--rule)}
-.az{list-style:none;padding:0;columns:3 200px;column-gap:28px}.az li{break-inside:avoid;padding:3px 0;line-height:1.4}.az span{color:var(--ink2);font-size:14px}
+.az{list-style:none;padding:0;columns:3 200px;column-gap:28px}.az li{break-inside:avoid;padding:3px 0;line-height:1.4}.az span{color:var(--ink2);font-size:14px}.wide{columns:2 300px}
 footer{max-width:760px;margin:0 auto;padding:20px;border-top:1px solid var(--rule);font-size:12px;color:var(--ink2)}
-@media (max-width:600px){.para{grid-template-columns:1fr}.pn{padding:0}.kpi{grid-template-columns:1fr 1fr}.az{columns:1}.az li{padding:8px 0}}
+@media (max-width:600px){.para{grid-template-columns:1fr}.pn{padding:0}.kpi{grid-template-columns:1fr 1fr}.az,.wide{columns:1}.az li{padding:8px 0}}
 """
 
 
@@ -606,7 +612,7 @@ def index_page(docs, have):
 <meta property="og:description" content="Every document in the UN Human Rights Database: Treaty Body General Comments, treaty-body decisions and Special Procedures reports, each with its full paragraph-level text."><meta property="og:url" content="{SITE}d/">
 {PREVIEW}
 <link rel="stylesheet" href="static.css"></head><body>
-<header class="top"><a class="brand" href="{SITE}">UNHRDB</a> › All documents</header><main><h1>All documents</h1><p>See also: <a href="../country/">treaty body decisions by State</a></p>{''.join(parts)}</main><footer>Part of <a href="https://lszoszk.github.io/humanrights/">Human Rights Law as Data</a>, together with <a href="https://lszoszk.github.io/UnitedNations_recommendations/">UHRI+</a> (UN recommendations), <a href="https://lszoszk.github.io/hrc-voting/">HRC Voting</a>, <a href="https://lszoszk.github.io/travaux-preparatoires/">UN Travaux Préparatoires</a>, <a href="https://lszoszk.github.io/ECHR-Dashboard/">HUDOC Researcher</a> and <a href="https://lszoszk.github.io/african-charter-researcher/">African Charter Researcher</a>.</footer></body></html>
+<header class="top"><a class="brand" href="{SITE}">UNHRDB</a> › All documents</header><main><h1>All documents</h1><p>See also: <a href="../committee/">general comments by committee</a>, <a href="../mandate/">reports of Special Procedures by mandate</a> and <a href="../country/">treaty body decisions by State</a></p>{''.join(parts)}</main><footer>Part of <a href="https://lszoszk.github.io/humanrights/">Human Rights Law as Data</a>, together with <a href="https://lszoszk.github.io/UnitedNations_recommendations/">UHRI+</a> (UN recommendations), <a href="https://lszoszk.github.io/hrc-voting/">HRC Voting</a>, <a href="https://lszoszk.github.io/travaux-preparatoires/">UN Travaux Préparatoires</a>, <a href="https://lszoszk.github.io/ECHR-Dashboard/">HUDOC Researcher</a> and <a href="https://lszoszk.github.io/african-charter-researcher/">African Charter Researcher</a>.</footer></body></html>
 """
 
 
@@ -624,6 +630,8 @@ HRC_SLUG = {"czechia": "czech-republic", "democratic-republic-of-the-congo": "dr
 NO_HRC = set("""cambodia central-african-republic chad equatorial-guinea guyana jamaica malta monaco new-zealand
 saint-vincent-and-the-grenadines serbia seychelles state-of-palestine suriname tajikistan timor-leste trinidad-and-tobago
 turkmenistan""".split())
+LISTS = {"country": ("Decisions by State", "State"), "committee": ("General comments by committee", "committee"),
+         "mandate": ("Special Procedures by mandate", "mandate")}            # folder → name in the breadcrumb, in the page counter
 FIRST_CASES = 10         # decisions of a committee shown before "Show earlier decisions"
 
 
@@ -674,13 +682,15 @@ def case_item(d) -> str:
             + (f"<span>{esc(topic[:1].upper() + topic[1:])}</span>" if topic else "") + "</li>")
 
 
-def state_shell(path, title, desc, body, state="") -> str:
-    url, up = SITE + path, "../../" if state else "../"
-    trail = [("UNHRDB", SITE), ("Decisions by State", f"{SITE}country/")] + ([(state, url)] if state else [])
+def list_shell(path, title, desc, body, name="") -> str:
+    """Page of one State, committee or mandate (`name`), or the index of them."""
+    url, up, folder = SITE + path, "../../" if name else "../", path.split("/")[0]
+    section, counter = LISTS[folder]
+    trail = [("UNHRDB", SITE), (section, f"{SITE}{folder}/")] + ([(name, url)] if name else [])
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": url, "url": url, "name": title, "description": desc, "inLanguage": "en", "isPartOf": {"@id": SITE + "#dataset"}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(trail, 1)]}]}
-    crumbs = f'› <a href="../">Decisions by State</a> › {esc(state)}' if state else "› Decisions by State"
+    crumbs = f'› <a href="../">{section}</a> › {esc(name)}' if name else f"› {section}"
     return f"""<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -692,8 +702,8 @@ def state_shell(path, title, desc, body, state="") -> str:
 <meta property="og:url" content="{url}"><meta property="og:site_name" content="UN Human Rights Database (UNHRDB)">
 {PREVIEW}
 <link rel="stylesheet" href="{up}d/static.css">
-<script>/* cookie-free page counter (GoatCounter), one address for all State pages; not for Do-Not-Track or automation */
-if(navigator.doNotTrack!=="1"&&window.doNotTrack!=="1"&&!navigator.webdriver&&location.hostname.indexOf("github.io")>-1){{window.goatcounter={{path:"/generalcomments/country/",title:"UNHRDB State pages"}};var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.dataset.goatcounter="https://lszoszk.goatcounter.com/count";document.head.appendChild(g)}}</script>
+<script>/* cookie-free page counter (GoatCounter), one address for all {counter} pages; not for Do-Not-Track or automation */
+if(navigator.doNotTrack!=="1"&&window.doNotTrack!=="1"&&!navigator.webdriver&&location.hostname.indexOf("github.io")>-1){{window.goatcounter={{path:"/generalcomments/{folder}/",title:"UNHRDB {counter} pages"}};var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.dataset.goatcounter="https://lszoszk.goatcounter.com/count";document.head.appendChild(g)}}</script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head><body>
 <header class="top"><a class="brand" href="{SITE}">UNHRDB</a> <span class="crumbs">{crumbs}</span></header>
@@ -746,7 +756,7 @@ def state_page(slug, items) -> str:
         also.append(f'<a href="{HRC}{HRC_SLUG.get(slug, slug)}/">how {esc(to)} voted in the Commission on Human Rights and the Human Rights Council</a> (HRC Voting)')
     parts.append(f"<p>See also: {' and '.join(also)}.</p>")
     title = f"{name}: UN treaty body decisions on individual complaints"
-    return state_shell(f"country/{slug}/", title, clip(desc, 300), "\n".join(p for p in parts if p), name)
+    return list_shell(f"country/{slug}/", title, clip(desc, 300), "\n".join(p for p in parts if p), name)
 
 
 def state_pages(docs, have) -> dict:
@@ -765,7 +775,153 @@ def state_pages(docs, have) -> dict:
     body = (f"<h1>UN treaty body decisions by State</h1>\n<p>UNHRDB holds {total:,} decisions of UN treaty bodies on complaints (individual communications) "
             f"against {len(states)} States. The State pages present the outcomes and topics of these decisions, with links to the full texts.</p>\n"
             f'<ul class="az">{rows}</ul>')
-    return {"country/": (state_shell("country/", title, desc, body), max(date for _, date in pages.values())), **pages}
+    return {"country/": (list_shell("country/", title, desc, body), max(date for _, date in pages.values())), **pages}
+
+
+# ── General comments by committee, reports by mandate ────────────────────────
+# Official names of the mandates (OHCHR list of thematic mandates, 1 January 2027; the last four from the reports)
+MANDATE_FULL = {
+    "IE Albinism": "on the enjoyment of human rights by persons with albinism",
+    "IE Foreign Debt": "on the effects of foreign debt and other related international financial obligations of States on the full enjoyment of all human rights, particularly economic, social and cultural rights",
+    "IE International Solidarity": "on human rights and international solidarity",
+    "IE Older Persons": "on the enjoyment of all human rights by older persons",
+    "IE Sexual Orientation and Gender Identity": "on protection against violence and discrimination based on sexual orientation and gender identity",
+    "SR Adequate Housing": "on adequate housing as a component of the right to an adequate standard of living, and on the right to non-discrimination in this context",
+    "SR Climate Change": "on the promotion and protection of human rights in the context of climate change",
+    "SR Counter-Terrorism": "on the promotion and protection of human rights and fundamental freedoms while countering terrorism",
+    "SR Cultural Rights": "in the field of cultural rights",
+    "SR Environment": "on the human right to a clean, healthy and sustainable environment",
+    "SR Extreme Poverty": "on extreme poverty and human rights",
+    "SR Freedom of Assembly and Association": "on the rights to freedom of peaceful assembly and of association",
+    "SR Freedom of Expression": "on the promotion and protection of the right to freedom of opinion and expression",
+    "SR Health": "on the right of everyone to the enjoyment of the highest attainable standard of physical and mental health",
+    "SR Human Rights Defenders": "on the situation of human rights defenders",
+    "SR Internally Displaced Persons": "on the human rights of internally displaced persons",
+    "SR Racism": "on contemporary forms of racism, racial discrimination, xenophobia and related intolerance",
+    "SR Sale of Children": "on the sale, sexual exploitation and sexual abuse of children",
+    "SR Torture": "on torture and other cruel, inhuman or degrading treatment or punishment",
+    "SR Toxics and Human Rights": "on the implications for human rights of the environmentally sound management and disposal of hazardous substances and wastes",
+    "SR Truth Justice and Reparation": "on the promotion of truth, justice, reparation and guarantees of non-recurrence",
+    "SR Unilateral Coercive Measures": "on the negative impact of unilateral coercive measures on the enjoyment of human rights",
+    "SR Violence against Women": "on violence against women and girls, its causes and consequences",
+    "SR Water and Sanitation": "on the human rights to safe drinking water and sanitation",
+    "WG African Descent": "of Experts on People of African Descent",
+    "WG Business and Human Rights": "on the issue of human rights and transnational corporations and other business enterprises",
+    "WG Enforced Disappearances": "on Enforced or Involuntary Disappearances",
+    "WG Mercenaries": "on the use of mercenaries as a means of violating human rights and impeding the exercise of the right of peoples to self-determination",
+    "WG Peasants": "on the rights of peasants and other people working in rural areas",
+    "IE International Order": "on the promotion of a democratic and equitable international order",
+    "SR Contemporary Slavery": "on contemporary forms of slavery, including its causes and consequences",
+    "SR Leprosy": "on the elimination of discrimination against persons affected by leprosy and their family members",
+    "SR Trafficking": "on trafficking in persons, especially women and children",
+}
+FORUM = (("A/HRC/", "Human Rights Council"), ("E/CN.4/Sub.2/", "Sub-Commission"), ("E/CN.4/", "Commission on Human Rights"), ("A/", "General Assembly"))
+
+
+def body_path(body) -> str:
+    """“committee/crc/” for a committee, “mandate/torture/” for “SR Torture”."""
+    if body in COMMITTEE:
+        return f"committee/{body.lower()}/"
+    return f"mandate/{re.sub(r'[^a-z0-9]+', '-', body[3:].lower()).strip('-')}/"
+
+
+def years(ds) -> str:
+    a, b = min(d["year"] for d in ds), max(d["year"] for d in ds)
+    return str(a) if a == b else f"{a}–{b}"
+
+
+def comment_item(d, committee) -> str:
+    joint = [COMMITTEE[c][0] for c in d.get("committees") or [] if c != committee]
+    facts = [d["signature"], d["adoptionDate"]] + [f"joint with the {c}" for c in joint]
+    replaced = f"<span>Replaced by {esc(d['supersededBy'])}</span>" if d.get("status") == "superseded" and d.get("supersededBy") else ""
+    return f'<li><a href="../../d/{esc(d["docId"])}/">{esc(gc_title(d).removesuffix(f" ({COMMITTEE[committee][2]})"))}</a><span>{esc(" · ".join(facts))}</span>{replaced}</li>'
+
+
+def committee_page(c, comments, decisions) -> tuple[str, str]:
+    name, treaty = COMMITTEE[c][0], COMMITTEE[c][2]
+    kind = "General Recommendations" if c in ("CEDAW", "CERD") else "General Comments"
+    number = lambda d: int((re.search(rf"{c}/C/G[CR]/(\d+)", d["signature"]) or re.search(r"No\. ?0?(\d+)", gc_title(d)) or [0, 0])[1])
+    comments = sorted(comments, key=lambda d: (number(d), d["year"]), reverse=True)
+    parts = [f"<h1>{esc(name)}: {kind}</h1>",
+             f"<p>{kind} present the interpretation of a treaty by the committee that monitors it. UNHRDB holds {plural(len(comments), kind[:-1])} of the {esc(name)} ({treaty}), adopted {span(comments)}, with full texts.</p>",
+             f'<p><a href="{SITE}?scope=gc&amp;tb={c}">Search the text of these documents in UNHRDB</a></p>',
+             f'<ol class="cases">{"".join(comment_item(d, c) for d in comments)}</ol>']
+    if decisions:
+        parts.append(f"<h2>Decisions on individual complaints</h2>\n<p>UNHRDB also holds {plural(len(decisions), 'decision')} of the Committee on individual complaints. "
+                     f'They can be <a href="{SITE}?scope=jur&amp;tb={c}">searched by text, outcome and year</a>, or read <a href="../../country/">by State</a>.</p>')
+    title = f"{'SPT' if c == 'CAT-OP' else c} {kind}: full list and texts | {name}"
+    desc = f"{plural(len(comments), kind[:-1])} of the {name} ({treaty}), {years(comments)}, with dates, UN symbols and full texts by paragraph."
+    return list_shell(body_path(c), title, clip(desc, 300), "\n".join(parts), name), name
+
+
+def report_item(d) -> str:
+    forum = next(f for s, f in FORUM if d["signature"].startswith(s))
+    return f'<li><a href="../../d/{esc(d["docId"])}/">{esc(clip(d["name"], 200))}</a><span>{esc(d["signature"])} · {d["year"]} · {forum}</span></li>'
+
+
+def mandate_page(label, reports) -> tuple[str, str]:
+    reports = sorted(reports, key=lambda d: (d["year"], d["signature"].startswith("A/") and not d["signature"].startswith("A/HRC/"), d["docId"]), reverse=True)
+    name = mandate_name(reports[0])
+    office = name.split(" on ")[0]
+    full = f"{office} {MANDATE_FULL[label]}" if label in MANDATE_FULL else name
+    parts = [f"<h1>{esc(name)}: reports</h1>",
+             f"<p>UNHRDB holds {plural(len(reports), 'report')} of the {esc(full)}, issued {span(reports)}, with full texts. Reports on country visits can be searched in "
+             '<a href="https://lszoszk.github.io/humanrights/">Human Rights Law Search</a>.</p>',
+             f'<p><a href="{SITE}?scope=sp&amp;tb={quote(label)}">Search the text of these reports in UNHRDB</a></p>']
+    by = defaultdict(list)
+    for d in reports:
+        by[d.get("mandate") or ""].append(d)
+    holders = dict(sorted(by.items(), key=lambda x: (x[1][0]["year"], x[1][-1]["year"]), reverse=True))   # the latest first
+    for holder, ds in holders.items():
+        if len(holders) > 1:
+            parts.append(f"<h2>{esc(holder)}, {years(ds)}</h2>")
+        former = [d for d in ds if mandate_name(d).split(" on ")[0] != office]
+        if former:
+            parts.append(f'<p class="meta">{esc(mandate_name(former[0]).split(" on ")[0])} until {former[0]["year"]}</p>')
+        parts.append(f'<ol class="cases">{"".join(map(report_item, ds))}</ol>')
+    people = [h for h in holders if h not in ("", "Working Group")]
+    title = f"{name}: {plural(len(reports), 'report')}, {years(reports)}"
+    desc = f"{plural(len(reports), 'report')} of the UN {name} ({years(reports)}) with full texts" + (f", by {', '.join(people)}." if people else ".")
+    return list_shell(body_path(label), title, clip(desc, 300), "\n".join(parts), name), name
+
+
+def span(ds) -> str:
+    return f"{'between' if '–' in years(ds) else 'in'} {years(ds).replace('–', ' and ')}"
+
+
+def body_pages(docs, have) -> dict:
+    """Address → (page, date) for every committee and mandate, and for their two indexes."""
+    comments, decisions, reports = defaultdict(list), defaultdict(list), defaultdict(list)
+    for d in (docs[i] for i in have):
+        if d.get("type") == "jur":
+            decisions[d["committee"]] += [d] if is_decision(d) else []
+        elif d.get("type") == "sp":
+            reports[d["committee"]].append(d)
+        else:
+            for c in {d["committee"], *(d.get("committees") or [])}:
+                comments[c].append(d)
+    changed = lambda ds: max([PAGES_CHANGED] + [d.get("firstAddedAt") or "" for d in ds])
+    made = {c: (committee_page(c, ds, decisions[c]), ds) for c, ds in comments.items()}
+    made |= {m: (mandate_page(m, ds), ds) for m, ds in reports.items()}
+    pages = {body_path(b): (page, changed(ds)) for b, ((page, _), ds) in made.items()}
+    if len(pages) != len(made):
+        raise SystemExit("two mandates share one address")
+
+    def index(folder, title, desc, intro):
+        rows = sorted((name, body_path(b).split("/")[1], len(ds)) for b, ((_, name), ds) in made.items() if body_path(b).startswith(folder))
+        items = "".join(f'<li><a href="{slug}/">{esc(name)}</a> <span>{n}</span></li>' for name, slug, n in rows)
+        return (list_shell(folder, title, desc, f'<h1>{title.split(" | ")[0]}</h1>\n<p>{intro}</p>\n<ul class="az wide">{items}</ul>'),
+                max(date for path, (_, date) in pages.items() if path.startswith(folder)))
+
+    n_gc, n_sp = len({d["docId"] for ds in comments.values() for d in ds}), sum(map(len, reports.values()))
+    return {
+        "committee/": index("committee/", "UN General Comments and Recommendations by committee | UNHRDB",
+                            f"{n_gc} General Comments and General Recommendations of {len(comments)} UN treaty bodies, listed by committee, with full texts.",
+                            f"UNHRDB holds {n_gc} General Comments and General Recommendations of {len(comments)} UN treaty bodies. Joint documents are listed under both committees."),
+        "mandate/": index("mandate/", "Reports of UN Special Procedures by mandate | UNHRDB",
+                          f"{n_sp:,} reports of UN Special Rapporteurs, Independent Experts and Working Groups, listed by mandate and mandate holder, with full texts.",
+                          f"UNHRDB holds {n_sp:,} reports of {len(reports)} thematic mandates of the Special Procedures of the Human Rights Council (Special Rapporteurs, Independent Experts and Working Groups)."),
+        **pages}
 
 
 def main():
@@ -803,8 +959,9 @@ def main():
                 encoding="utf-8")
     (out / "static.css").write_text(CSS, encoding="utf-8")
     (out / "index.html").write_text(index_page(docs, targets), encoding="utf-8")
-    states = state_pages(docs, [i for i in docs if paras.get(i)])
-    for path, (page, _) in states.items():
+    have = [i for i in docs if paras.get(i)]
+    lists = {**state_pages(docs, have), **body_pages(docs, have)}
+    for path, (page, _) in lists.items():
         (Path(args.out) / path).mkdir(parents=True, exist_ok=True)
         (Path(args.out) / path / "index.html").write_text(page, encoding="utf-8")
     es_path = DOCS / "corpus.es.json"
@@ -822,7 +979,7 @@ def main():
     mod = lambda i: max(PAGES_CHANGED, docs[i].get("firstAddedAt") or "")
     sm += [f"  <url><loc>{SITE}d/{i}/</loc><lastmod>{mod(i)}</lastmod></url>" for i in targets]
     sm += [f"  <url><loc>{SITE}es/d/{i}/</loc><lastmod>{mod(i)}</lastmod></url>" for i in es_targets]
-    sm += [f"  <url><loc>{SITE}{path}</loc><lastmod>{date}</lastmod></url>" for path, (_, date) in states.items()]
+    sm += [f"  <url><loc>{SITE}{path}</loc><lastmod>{date}</lastmod></url>" for path, (_, date) in lists.items()]
     sm.append("</urlset>")
     (Path(args.out) / "sitemap-docs.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     mb = lambda b: f"{b / 1e6:.1f} MB"
