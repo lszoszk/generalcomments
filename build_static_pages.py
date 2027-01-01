@@ -329,7 +329,7 @@ def head(d, ps, lang="en") -> tuple[str, str]:
         nos = list(dict.fromkeys(re.findall(r"\d+/\d{4}", f"{name} {d.get('communicationNumbers') or ''}")))
         state = d.get("stateParty") or d.get("country") or ""
         state = "" if re.search(r",\S", state) else state
-        outcome = {"violation_found": "violation found", "merits_no_violation": "no violation found", "inadmissible": "inadmissible", "discontinued": "discontinued"}.get(d.get("outcome"))
+        outcome = {"violation_found": "violation found", "merits_no_violation": "no violation found", "inadmissible": "inadmissible", "discontinued": "discontinued", "admissible": "admissible"}.get(d.get("outcome"))
         merits = outcome in ("violation found", "no violation found") and body not in ("CAT", "CERD")
         what = "Document" if not (nos or state) else "Views" if merits else "Decision"
         desc = " ".join(x for x in (
@@ -571,7 +571,7 @@ h3,h4,h5{text-transform:none;letter-spacing:0;font-size:14px}
 .pt p{margin:0}.fn a{text-decoration:none;font-size:.75em}
 .notes{font-size:13px;color:var(--ink2);margin:.4em 0 0;padding-left:1.4em}
 .links{font-size:14px}.links ul{padding-left:1.2em}
-.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.kpi div{border-top:2px solid var(--accent);padding-top:6px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px;margin:20px 0}.kpi div{border-top:2px solid var(--accent);padding-top:6px}
 .kpi dt{font-size:14px;line-height:1.35;color:var(--ink2)}.kpi dd{margin:0;font-size:26px;line-height:1.2}
 .cases{list-style:none;padding:0;margin:8px 0 0}.cases li{border-top:1px solid var(--rule);padding:9px 0;line-height:1.4}
 .cases span{display:block;font-size:14px;color:var(--ink2)}.cases b{font-weight:600;color:var(--ink)}
@@ -614,7 +614,7 @@ def index_page(docs, have):
 STATE = {"Czech Republic": "Czechia", "Ivory Coast": "Côte d’Ivoire",                       # short names, as in UHRI+
          "United Kingdom of Great Britain and Northern Ireland": "United Kingdom"}
 THE = ("Central African", "Democratic ", "Dominican", "Netherlands", "Philippines", "Republic of ", "Russian ", "State of ", "United ")
-OUTCOME = {"violation_found": "Violation found", "merits_no_violation": "No violation found", "inadmissible": "Inadmissible", "discontinued": "Discontinued"}
+OUTCOME = {"violation_found": "Violation found", "merits_no_violation": "No violation found", "inadmissible": "Inadmissible", "discontinued": "Discontinued", "admissible": "Admissible"}
 MONTHS = "January February March April May June July August September October November December".split()
 GAPS = "https://github.com/lszoszk/generalcomments/blob/main/docs/jur-coverage/missing-cases.csv"
 UHRI = "https://lszoszk.github.io/UnitedNations_recommendations/country/"
@@ -726,7 +726,7 @@ def state_page(slug, items) -> str:
         search = f"{SITE}?scope=jur&cy={'|'.join(quote(c) for c in labels)}"
         parts.append(f"<p>UNHRDB holds {plural(len(cases), 'decision')} of UN treaty bodies on complaints (individual communications) against {esc(to)}, {span}.</p>")
         if len(cases) >= 5:                                    # fewer are read faster from the list itself
-            parts += ['<dl class="kpi">' + "".join(f"<div><dt>{o}</dt><dd>{n[o]}</dd></div>" for o in OUTCOME.values()) + "</dl>",
+            parts += ['<dl class="kpi">' + "".join(f"<div><dt>{o}</dt><dd>{n[o]}</dd></div>" for o in OUTCOME.values() if n[o] or o != "Admissible") + "</dl>",  # rare: no tile with a zero
                       f'<p class="meta">{plural(n[None], "decision")} {"is" if n[None] == 1 else "are"} not yet classified by outcome and not included in these figures.</p>' if n[None] else ""]
         parts += [f'<p><a href="{esc(search)}">Search the text of these decisions in UNHRDB</a></p>']
         for b in bodies:
